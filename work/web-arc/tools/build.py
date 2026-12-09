@@ -381,27 +381,14 @@ def favicon_url():
 
 
 def layout(config, page_title, body, depth, active=None, page_path="",
-           page_image=None, page_description=None, absolute=False):
+           page_description=None, absolute=False):
     prefix = base_url(config) + "/" if absolute else "../" * depth
     title = page_title if page_title else config["title"]
     assets = asset_version()
     canonical = base_url(config) + "/" + page_path
     heading = title + " · " + config["title"] if page_title else config["title"]
     description = page_description or config["description"]
-    image = ('<meta property="og:image" content="%s">\n' % esc(page_image)
-             if page_image else "")
-    head_extra = (
-        '<link rel="canonical" href="%s">\n'
-        '<meta property="og:type" content="website">\n'
-        '<meta property="og:site_name" content="%s">\n'
-        '<meta property="og:locale" content="de_DE">\n'
-        '<meta property="og:title" content="%s">\n'
-        '<meta property="og:description" content="%s">\n'
-        '<meta property="og:url" content="%s">\n'
-        '%s'
-        '<meta name="twitter:card" content="summary">\n'
-        % (esc(canonical), esc(config["title"]), esc(heading),
-           esc(description), esc(canonical), image))
+    head_extra = ('<link rel="canonical" href="%s">\n' % esc(canonical))
     return """<!doctype html>
 <html lang="de">
 <head>
@@ -677,10 +664,8 @@ def chapter_page(config, project, parts, links, depth):
         "features": features, "recent": recent,
         "docs": links["docs"], "changelog": links["changelog"], "pager": "".join(pager),
     }
-    icon = ("%s/%s" % (base_url(config), project["icon_url"])
-            if project.get("icon_url") else None)
     return layout(config, project["name"], body, depth, active="contents",
-                  page_path=project["code"] + "/", page_image=icon,
+                  page_path=project["code"] + "/",
                   page_description=project["tagline"])
 
 
@@ -746,11 +731,9 @@ def docs_page(config, project, links, depth):
         "home": links["home"], "chapter": links["chapter"], "name": esc(project["name"]),
         "part": esc(project["part"]), "toc": toc_html, "body": "\n".join(body_parts),
     }
-    icon = ("%s/%s" % (base_url(config), project["icon_url"])
-            if project.get("icon_url") else None)
     return layout(config, "%s – Funktionen und Steuerung" % project["name"],
                   body, depth, active="contents",
-                  page_path=project["code"] + "/funktionen/", page_image=icon,
+                  page_path=project["code"] + "/funktionen/",
                   page_description="%s: Funktionen, Einstellungen und Steuerung im Überblick."
                                    % project["name"])
 
@@ -801,11 +784,9 @@ def changelog_page(config, project, links, depth):
                   if project["history"] else "–"),
         "timeline": "".join(timeline), "longform": longform,
     }
-    icon = ("%s/%s" % (base_url(config), project["icon_url"])
-            if project.get("icon_url") else None)
     return layout(config, "%s – Versionshistorie" % project["name"],
                   body, depth, active="contents",
-                  page_path=project["code"] + "/changelog/", page_image=icon,
+                  page_path=project["code"] + "/changelog/",
                   page_description="%s: Versionshistorie mit %d Einträgen."
                                    % (project["name"], len(project["history"])))
 

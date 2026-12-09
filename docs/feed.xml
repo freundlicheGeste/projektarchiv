@@ -295,7 +295,7 @@
 <guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.8</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <category>Web</category>
-<description><![CDATA[<p>Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, <code>lastBuildDate</code> bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap, robots.txt und Vorschau-Metadaten für geteilte Links.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, <code>lastBuildDate</code> bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap und robots.txt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
 <title>Projektarchiv 0.0.7</title>

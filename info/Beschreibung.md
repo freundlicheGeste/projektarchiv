@@ -13,7 +13,7 @@ Das Projektarchiv ist eine statische Website, die alle Projekte aus dem CodeLab-
 - **Medien-Schalter** – `media` in `work/web-arc/config.json` schaltet Aufmacher, Screenshots und Clips für alle Kapitel ein oder aus; die App-Icons bleiben davon unberührt. Bei `false` erscheinen die Kapitel nur mit Text.
 - **Chronik** – Anhang mit allen Projekten nach dem Datum ihres ersten Eintrags, absteigend sortiert.
 - **RSS-Feed** – `feed.xml` führt die neuesten Versionsnotizen aller Projekte, jede Notiz verlinkt direkt auf ihre Version; der Feed ist im Seitenkopf verlinkt und in der Fußzeile erreichbar. Ohne neue Notiz bleibt die Datei unverändert, sodass ein Lauf ohne Änderung keinen Commit erzeugt.
-- **Auffindbarkeit** – `sitemap.xml` und `robots.txt` listen alle Seiten, jede Seite trägt Vorschau-Metadaten für geteilte Links; fehlende Adressen beantwortet eine eigene 404-Seite im Seitendesign.
+- **Auffindbarkeit** – `sitemap.xml` und `robots.txt` listen alle Seiten; fehlende Adressen beantwortet eine eigene 404-Seite im Seitendesign.
 - **Kacheln und Icons** – vorhandene App-Icons werden übernommen; Mods und Projekte ohne Icon erhalten eine Farbkachel mit ihrem Kürzel, deren Farbton fest aus dem Kürzel abgeleitet wird.
 - **Suche im Inhalt** – das Inhaltsverzeichnis lässt sich filtern, Teile ohne Treffer verschwinden.
 - **Darstellung** – der Kopf bietet einen Umschalter für Automatisch, Hell und Dunkel; die Wahl wird im Browser gespeichert, ohne Wahl folgt die Seite der Systemeinstellung.

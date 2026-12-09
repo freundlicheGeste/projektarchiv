@@ -2,7 +2,7 @@
 
 | Version | Datum | Änderung |
 |---------|-------|----------|
-| 0.0.8 | 09.12.2026 | Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, `lastBuildDate` bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap, robots.txt und Vorschau-Metadaten für geteilte Links. |
+| 0.0.8 | 09.12.2026 | Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, `lastBuildDate` bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap und robots.txt. |
 | 0.0.7 | 09.12.2026 | Schalter `media` in config.json: bei false erscheinen Kapitel ohne Hero, Screenshots und Clips, Icons bleiben; erste Veröffentlichung ohne App-Bilder. |
 | 0.0.6 | 09.12.2026 | build-web.sh legt die fertige Seite direkt in docs/ ab; preview-web.sh öffnet diesen Stand offline im Standardbrowser; deploy-web.sh veröffentlicht nur noch den vorhandenen docs-Stand. |
 | 0.0.5 | 09.12.2026 | Chronik absteigend nach Ersteintrag sortiert; RSS-Feed mit den neuesten Versionsnotizen aller Projekte, im Seitenkopf eingebunden und in der Fußzeile verlinkt. |
