@@ -5,8 +5,288 @@
 <link>https://freundlichegeste.github.io/projektarchiv/</link>
 <description>Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.</description>
 <language>de</language>
-<lastBuildDate>Wed, 09 Dec 2026 13:57:15 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:20:07 +0000</lastBuildDate>
 <atom:link href="https://freundlichegeste.github.io/projektarchiv/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ADB Devices 1.7.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/adb/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/adb/changelog/#1.7.3</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/adb/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>App Manager 2.4.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/apm/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/apm/changelog/#2.4.2</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/apm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>App Mirror 0.8.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/amr/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/amr/changelog/#0.8.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/amr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Audio Slim 0.1.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/asl/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/asl/changelog/#0.1.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/asl/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Bar Stats 0.4.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/bst/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/bst/changelog/#0.4.2</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/bst/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Bitrate Budget 0.0.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/bit/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/bit/changelog/#0.0.5</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/bit/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Blu Ray Builder 0.8.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/brb/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/brb/changelog/#0.8.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/brb/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Caps Key 1.6.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/cpk/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/cpk/changelog/#1.6.2</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/cpk/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Chiffre 0.0.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pwd/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#0.0.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pwd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Cursor Spot 1.4.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/csp/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/csp/changelog/#1.4.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/csp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Cut Compare 0.0.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ccp/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/ccp/changelog/#0.0.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ccp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Disc Forge 0.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/dfg/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/dfg/changelog/#0.3.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dfg/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Disc Slim 0.1.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/dsl/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/dsl/changelog/#0.1.8</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dsl/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Film Budget 0.0.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fbg/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/fbg/changelog/#0.0.3</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fbg/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Film Forge 0.23.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ffg/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/ffg/changelog/#0.23.3</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ffg/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Film Index 0.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fid/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/fid/changelog/#0.3.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fid/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Heat Cost 0.5.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/htc/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/htc/changelog/#0.5.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/htc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>JDownloader Setup 0.2.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/jds/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/jds/changelog/#0.2.9</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jds/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Jellyfin Library Updater 0.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/jlu/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/jlu/changelog/#0.3.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jlu/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Keep Awake 1.7.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/kaw/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/kaw/changelog/#1.7.5</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kaw/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Key Forge 0.3.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/kfg/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/kfg/changelog/#0.3.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kfg/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Keyboard Lock 1.5.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/kbl/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/kbl/changelog/#1.5.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kbl/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Lan Waker 0.3.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/lwk/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/lwk/changelog/#0.3.3</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lwk/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Level Match 0.9.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/lvm/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/lvm/changelog/#0.9.5</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lvm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Luggage Sorter 0.0.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/lgs/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/lgs/changelog/#0.0.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lgs/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#0.8.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Media Standardizer 0.6.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mst/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mst/changelog/#0.6.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mst/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Menu Bar Reference 0.4.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mbr/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mbr/changelog/#0.4.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mbr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Meter Journal 0.2.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mtj/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mtj/changelog/#0.2.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mtj/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mkv Chapter Writer 0.4.10</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mcw/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mcw/changelog/#0.4.10</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mcw/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mkv Structure Check 0.3.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/msc/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/msc/changelog/#0.3.9</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/msc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mkv Subtitle Writer 0.15.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/msw/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/msw/changelog/#0.15.3</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/msw/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mkv Tag Writer 0.2.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mtw/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/mtw/changelog/#0.2.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mtw/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Nfo Tag Cleaner 0.4.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ntc/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/ntc/changelog/#0.4.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ntc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Project Bar 0.3.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pjb/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/pjb/changelog/#0.3.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pjb/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
 <item>
 <title>Projektarchiv 0.0.7</title>
 <link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/</link>
@@ -32,12 +312,60 @@
 <description><![CDATA[<p>Chronik absteigend nach Ersteintrag sortiert; RSS-Feed mit den neuesten Versionsnotizen aller Projekte, im Seitenkopf eingebunden und in der Fußzeile verlinkt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
+<title>Quality Probe 0.0.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/qpr/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/qpr/changelog/#0.0.5</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/qpr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Reconnect 1.9.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rcn/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rcn/changelog/#1.9.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rcn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Repo Manager 0.0.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#0.0.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Shot Studio 0.5.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.5.1</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
 <title>Shot Studio 0.5.0</title>
 <link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
 <guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.5.0</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <category>macOS</category>
 <description><![CDATA[<p>Aufnahme-Panel arbeitet auf dem in der Liste gewählten Projekt: „Öffnen“ startet genau diese App, „Screenshot“ nimmt sie nach dem Herrichten auf, ohne sie zu schließen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Tapo Monitor 1.8.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/tpm/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/tpm/changelog/#1.8.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/tpm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Tweak Bar 0.4.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/twb/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/twb/changelog/#0.4.4</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/twb/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
 <title>VIC Deck 0.0.4</title>
@@ -54,6 +382,30 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <category>Stream Deck</category>
 <description><![CDATA[<p>Property-Inspector-Kit unter <code>src/kit</code> angelegt: Auswahlliste, Felder, Zahlenfeld und Hinweis als gemeinsame Bausteine, Kit-Farben als CSS-Variablen; Oberfläche unverändert.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vdk/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Video Quality Check 0.7.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/vqc/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vqc/changelog/#0.7.7</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vqc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Watch History 0.4.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/whs/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/whs/changelog/#0.4.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>macOS</category>
+<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/whs/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Wuerfelspiel 0.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/knf/changelog/</link>
+<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/knf/changelog/#0.3.6</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mac und Android</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/knf/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
 <title>Ini Studio 0.2.3</title>
@@ -134,358 +486,6 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <category>macOS</category>
 <description><![CDATA[<p>Suchfeld erlaubt ⌘A (Alles markieren) trotz fehlendem Bearbeiten-Menü</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pjb/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#0.0.4</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Web</category>
-<description><![CDATA[<p>Screenshot-Galerie auf einheitliche Höhe umgestellt: Bilder bis 400 px hoch, Breite nach Seitenverhältnis, Captions bündig, Einzelbild zentriert, Lightbox mit Bildunterschrift, Bilder auf 1600 px begrenzt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#0.0.3</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Web</category>
-<description><![CDATA[<p>Projektnamen erscheinen auf der Webseite mit Leerzeichen: zusammengeschriebene Namen werden in Wörter getrennt (ADBDevices wird zu ADB Devices), Akronyme bleiben zusammen.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#0.0.2</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Web</category>
-<description><![CDATA[<p>Veröffentlichung mit einem Klick: doppelklickbares Script „Archiv aktualisieren.command“ baut, spiegelt, committet und pusht das Archiv und meldet das Ergebnis als Mitteilung. Generator bei Multi-Plattformen entschärft. Erkennt neueste Projektversion jetzt unabhängig.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.4.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.4.1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Web-Aufnahme blendet Einblend-Animationen ein, damit die Seite vollständig im Bild steht</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.4.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.4.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Web-Projekte aufnehmen: Seite im WebKit mit 1440 × 900 laden, als <code>website.png</code> speichern und zensieren</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.3.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.3.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Android über ADB: Gerät wählen, APK mit Rückfrage installieren (Versionen und Gerät sichtbar, kein automatisches Deinstallieren), App starten, Bildschirm aufnehmen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.2.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.2.1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Einstellungen um die Schalter für Zensur nach der Aufnahme und Sicherung der Originale ergänzt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.2.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.2.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Bereichsaufnahme über die Maus, Filter „Nur offene“, Protokoll-Ansicht mit Leeren in den Einstellungen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.1.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.1.3</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Zensur-Rechtecke lassen sich verschieben und über die Eckgriffe in der Größe ändern</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.1.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.1.2</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Zensur erkennt zusätzlich ADB-Gerätekennungen; Bildgrößen werden in Pixeln angezeigt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.1.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.1.1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Zensur-Vorschau nicht mehr vertikal gespiegelt; Rechtecke lassen sich auch über bereits markierten Stellen aufziehen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.1.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.1.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Zensur: Rechtecke im Bild aufziehen, pixelieren, weichzeichnen oder deckend füllen, Vorschläge für MAC-Adressen, IP-Adressen, Pfade, E-Mails und Seriennummern per Texterkennung; Originale werden optional gesichert, Protokoll als CSV</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.0.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.0.3</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Aufnahmeliste enthält nur startbare Projekte; kurze Hinweise im Panel; fehlende Bildschirmaufnahme wird erkannt und mit Verweis auf die Systemeinstellungen gemeldet</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.0.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.0.2</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Erstes lauffähiges Gerüst: Projektliste, Start der App, Aufnahme von Fenster und Popover, Speichern mit fortlaufender Nummer, Aufnahme-Panel mit Schalter „Beenden“</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Shot Studio 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/shs/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/shs/changelog/#0.0.1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Projekt angelegt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.41.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.41.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Lokale Stream-Deck-Brücke (HTTP auf 127.0.0.1, Port 8977, optionales Token) mit Fahrzeugstatus, Menü-Deeplinks, Dienstsuche und allen 19 Bool-Schaltern der Fahrzeugfunktionen; zentrale Schalterliste für Menüs und API, gemeinsame Dienst-Suche mit Entfernung sowie neue INI-Schlüssel <code>API ENABLED</code>, <code>API PORT</code> und <code>API TOKEN</code>.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.40.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.40.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Gelöschte Farbschema-Dateien bleiben gelöscht: Der Mod merkt sich in <code>SEEDED THEMES</code>, welche Schemata er bereits ausgeliefert hat, und legt eine fehlende Datei daraus nicht wieder an; neue Schemata aus Updates werden weiterhin ergänzt, das Standardthema „Baustelle“ wird immer wiederhergestellt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.39.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.39.0</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Eingebaute Farbschemata durch die in VicThemeStudio überarbeiteten Themes ersetzt: Baustelle (Standard), Wein, Dienste, Archiv, Frosch, Industrial, Eis, Sonnenuntergang, Gold, Gift, Wald, Monochrom, Ozean, Lava, Blaugrün und Klassisch; Blau, Braun und Neon entfallen, Reihenfolgen und Farben neu gesetzt. Standardthema ist „Baustelle“ (<code>Yellow</code>), auch im Notfall-Standard und in den INI-Vorgaben.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>VIC Deck 0.0.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vdk/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vdk/changelog/#0.0.2</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Stream Deck</category>
-<description><![CDATA[<p>Auswahllisten im Property Inspector als eigenes Dropdown mit goldener Hervorhebung statt systemblauer Auswahl; Tastaturbedienung und Schließen per Klick außerhalb.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vdk/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>VIC Deck 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vdk/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vdk/changelog/#0.0.1</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Stream Deck</category>
-<description><![CDATA[<p>Erstversion: Status-Tasten für Tank, Zustand und Schmutz, GUI-Steuerung, zwölf Menü-Deeplinks, Dienstsuche und Rücksetzen für vier Dienste, alle 19 Fahrzeugfunktionen als Toggle, INI- und Theme-Reload, Fahrt zurücksetzen, Ver- und Entriegeln, Motorsteuerung sowie Diagnose.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vdk/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vic Theme Studio 0.0.10</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vts/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vts/changelog/#0.0.10</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>Icon-Quelle auf das neue 512er-Standardformat umgestellt (Körper 412, Rand 50, Radius 92,5); keine 1024er Quelle mehr nötig.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vts/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vic Theme Studio 0.0.9</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vts/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vts/changelog/#0.0.9</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>Icon-Quelle auf das macOS-Raster gebracht (1024er Leinwand, Körper 824, Rand 100) – das Dock-Icon ist im geöffneten Zustand nicht mehr größer als bei den anderen Apps.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vts/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>App Manager 2.4.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/apm/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/apm/changelog/#2.4.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Rust-Reiter alphabetisch vor Windows einsortiert; Rust-Projekte erkennen den Binärnamen aus <code>[[bin]]</code> in der <code>Cargo.toml</code> (nötig für IniStudio)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/apm/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>App Manager 2.4.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/apm/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/apm/changelog/#2.4.0</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Neuer Reiter Rust: Rust-Projekte (<code>work/rst-*</code> mit <code>build-app.sh</code>) werden mit Version, Crate-Name und Edition aus <code>Cargo.toml</code> gelesen, in der Übersicht geführt und beim Backup um den Ordner <code>target</code> bereinigt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/apm/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Ini Studio 0.1.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#0.1.2</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>Quellordner auf <code>work/rst-ins</code> umgestellt (Rust-Konvention); keine funktionale Änderung.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Project Bar 0.2.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/pjb/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/pjb/changelog/#0.2.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Rust-Projekte (<code>rst-</code>) werden erkannt und in der neuen Gruppe „Rust-Apps“ gelistet</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pjb/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#0.0.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>Web</category>
-<description><![CDATA[<p>Erste Version: Buch-Layout mit Titelblatt, Vorwort, Teilen nach Plattform, Kapitelseiten, Dokumentationsseite, Werkstattbericht und Chronik; Generator liest alle Projektordner.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Repo Manager 0.0.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#0.0.3</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Repository-Liste: größere Status-Symbole, farbige Statuszeile (Privat, Öffentlich, archiviert)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Repo Manager 0.0.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#0.0.2</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Löschen, Archivieren und Sichtbarkeit wiederholen sich automatisch, solange GitHub eine vorige Änderung noch verarbeitet</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Repo Manager 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#0.0.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>macOS</category>
-<description><![CDATA[<p>Erstversion: Repository-Liste, Archivieren, Sichtbarkeit, Löschen, Neuaufbau aus Ordner</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Rust UI Reference 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rui/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/rui/changelog/#0.0.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>Erstversion: Referenz-Oberfläche mit UI-Kit, Akzentfarben, Dialogen, Menü, Fenster- und Werkzeugkachel</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rui/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.38.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.38.0</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Neues Standard-Overlay im dunklen Metallrahmen mit VIC-Schriftzug unten rechts; es ersetzt die bisherige eingebettete Grafik und wird als <code>overlays/vic_overlay.png</code> mitgeliefert. Der Innenbereich ist transparent, die Menüflächen liegen weiterhin im sicheren Bereich des Rahmens.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.37.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.37.0</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Farbschemata liegen als JSON in <code>themes/</code> und lassen sich extern bearbeiten; 19 eingebaute Themes inklusive „Dienste“ und „Archiv“, das Test-Schema „Benutzerdefiniert“ und die INI-Sektion <code>[CUSTOM UI COLOURS]</code> entfallen. Themes können optional ein Overlay aus <code>overlays/</code> vorgeben, mit Rückfall auf das interne Overlay und dem neuen Schalter <code>USE THEME OVERLAY</code>; der Ordner <code>overlay/</code> wird einmalig zu <code>overlays/</code> umbenannt. Neuer Eintrag „Themes neu laden“ im Steuerungsmenü, getrennt von „INI neu laden“.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.36.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.36.0</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Neues Farbschema „Archiv“ im warmen Papierton des Projektarchivs: dunkler Grund, helle Schrift, Akzent in Terrakotta; auswählbar in der Oberflächenfarbe und als INI-Wert <code>Archive</code>.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.35.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.35.0</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Fahrzeuginformationen: Standzeit blendet beim Zurücksetzen mit ab, Höchstgeschwindigkeit bleibt erhalten. Komfortbeleuchtung liest den Lichtzustand vor dem Lichtsensor und schaltet beim Aussteigen sofort ein. Standortdatei enthält nur noch selbst angelegte bzw. verschobene Standorte. Kennzeichen: Trainer-Fahrzeuge mit <code>46EEK572</code> und doppelte Kennzeichen bekommen ein eigenes Kennzeichen statt gelöscht zu werden; Handle-Prüfung gegen neu vergebene Fahrzeughandles. Einheiten, Farbschemata und die Ambientefarben zentralisiert; INI behält Kommentare und legt eine Sicherung an; Lesesperren quarantänisieren keine Profile mehr; Fehlerlogging gedrosselt; 22 unbenutzte Übersetzungen entfernt; Doku korrigiert.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.7</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Übergänge: Oberfläche und Overlay rechnen ihre Position über einen gemeinsamen Versatz, dadurch kein stehenbleibendes Overlay nach einem Positionswechsel; Ausblendung startet dort, wo die Oberfläche steht. Ambientelicht startet mit Helligkeit 0–1 statt 0–100, Routenblip mit Nullprüfung, gespeicherte Positionen werden auf NaN/Unendlich geprüft, gesperrte INI verhindert den Start nicht mehr.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.6</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Gespeicherte Fahrzeuge zeigen den Tankinhalt wie im Fahrzeuginformationsmenü in Litern (bzw. Gallonen) statt in Prozent, passend zur Bezeichnung „Tankinhalt“; neue Eigenschaft <code>FuelVolume</code> in Profil und Fahrzeug.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.5</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.5</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Tankzeile heißt jetzt „Tankinhalt“ (englisch „Fuel level“), damit sie nicht mit der Kraftstoffsorte verwechselt wird; die Zustandszeile behält „Tank“ für den Tankzustand.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.4</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Fahrzeuginformationen: Motor- und Karosseriezeile entfallen zugunsten der Zustandszeile (Karosserie, Motor, Tank); rechte Spalte jetzt Standzeit, Leerzeile, Tank, Schmutz; Standzeit nicht mehr in der Fahrtzeit. Englische Übersetzung „Tank“ statt „Fuel“ für den Benzintank.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.3</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Fahrzeuginformationen: neue Zeile „Zustand“ mit Karosserie, Motor und Tank in Prozent; Syntaxfehler in der Anzeige behoben und Zeile unter den Einzelwerten platziert.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.2</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Gespeicherte Fahrzeuge: Abstand zwischen Kennzeichen und Kilometerstand sowie zwischen Tank und Zone um 50 Prozent verringert; Detailzeilen enden wieder höher über dem Sammeln-Button.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.34.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#0.34.1</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>GTA V</category>
-<description><![CDATA[<p>Lichtsensor (Auto-Light-Control) wird jetzt pro Fahrzeug in der XML gespeichert und beim Laden wiederhergestellt; damit bleibt die Einstellung über Skript-Reload und Spielstand-Laden erhalten. Übrige per-Fahrzeug-Werte geprüft.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vic Theme Studio 0.0.8</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vts/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vts/changelog/#0.0.8</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>App-Icon nach Vorgabe; macOS-Menü nur noch „About“ und „Beenden“; Fenster-/Dock-Icon gesetzt; Farbwähler-Hintergrund wie die Seitenleisten; HEX-Feld im Raster parallel zu den RGB-Feldern.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vts/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vic Theme Studio 0.0.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vts/changelog/</link>
-<guid isPermaLink="false">https://freundlichegeste.github.io/projektarchiv/vts/changelog/#0.0.7</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<category>Rust</category>
-<description><![CDATA[<p>Farbwähler nach Mockup: nahtloser Hintergrund ohne eigenes Panel, großes Sättigungs-/Helligkeitsfeld rechts, links kurze Slider und davor die RGB-/HEX-Felder in gleicher Größe; HEX-Feld mit Beschriftung davor; Trennstreifen über die volle mittlere Spalte.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vts/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 </channel>
 </rss>
