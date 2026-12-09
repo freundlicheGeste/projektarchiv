@@ -4,9 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Projektarchiv – Versionshistorie · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="Projektarchiv: Versionshistorie mit 8 Einträgen.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Projektarchiv – Versionshistorie · Das Archiv">
+<meta property="og:description" content="Projektarchiv: Versionshistorie mit 8 Einträgen.">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
@@ -32,11 +40,11 @@
   <header class="doc-head">
     <p class="kicker">Web · Versionshistorie</p>
     <h1>Projektarchiv</h1>
-    <p class="chapter-sub">7 Versionen seit Dezember 2026</p>
+    <p class="chapter-sub">8 Versionen seit Dezember 2026</p>
   </header>
   <section>
     <h2>Versionshistorie</h2>
-    <ol class="timeline"><li><span class="version">0.0.7</span><span class="date">09.12.2026</span><span class="change">Schalter <code>media</code> in config.json: bei false erscheinen Kapitel ohne Hero, Screenshots und Clips, Icons bleiben; erste Veröffentlichung ohne App-Bilder.</span></li><li><span class="version">0.0.6</span><span class="date">09.12.2026</span><span class="change">build-web.sh legt die fertige Seite direkt in docs/ ab; preview-web.sh öffnet diesen Stand offline im Standardbrowser; deploy-web.sh veröffentlicht nur noch den vorhandenen docs-Stand.</span></li><li><span class="version">0.0.5</span><span class="date">09.12.2026</span><span class="change">Chronik absteigend nach Ersteintrag sortiert; RSS-Feed mit den neuesten Versionsnotizen aller Projekte, im Seitenkopf eingebunden und in der Fußzeile verlinkt.</span></li><li><span class="version">0.0.4</span><span class="date">08.12.2026</span><span class="change">Screenshot-Galerie auf einheitliche Höhe umgestellt: Bilder bis 400 px hoch, Breite nach Seitenverhältnis, Captions bündig, Einzelbild zentriert, Lightbox mit Bildunterschrift, Bilder auf 1600 px begrenzt.</span></li><li><span class="version">0.0.3</span><span class="date">08.12.2026</span><span class="change">Projektnamen erscheinen auf der Webseite mit Leerzeichen: zusammengeschriebene Namen werden in Wörter getrennt (ADBDevices wird zu ADB Devices), Akronyme bleiben zusammen.</span></li><li><span class="version">0.0.2</span><span class="date">08.12.2026</span><span class="change">Veröffentlichung mit einem Klick: doppelklickbares Script „Archiv aktualisieren.command“ baut, spiegelt, committet und pusht das Archiv und meldet das Ergebnis als Mitteilung. Generator bei Multi-Plattformen entschärft. Erkennt neueste Projektversion jetzt unabhängig.</span></li><li><span class="version">0.0.1</span><span class="date">07.12.2026</span><span class="change">Erste Version: Buch-Layout mit Titelblatt, Vorwort, Teilen nach Plattform, Kapitelseiten, Dokumentationsseite, Werkstattbericht und Chronik; Generator liest alle Projektordner.</span></li></ol>
+    <ol class="timeline"><li id="v0.0.8"><span class="version">0.0.8</span><span class="date">09.12.2026</span><span class="change">Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, <code>lastBuildDate</code> bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap, robots.txt und Vorschau-Metadaten für geteilte Links.</span></li><li id="v0.0.7"><span class="version">0.0.7</span><span class="date">09.12.2026</span><span class="change">Schalter <code>media</code> in config.json: bei false erscheinen Kapitel ohne Hero, Screenshots und Clips, Icons bleiben; erste Veröffentlichung ohne App-Bilder.</span></li><li id="v0.0.6"><span class="version">0.0.6</span><span class="date">09.12.2026</span><span class="change">build-web.sh legt die fertige Seite direkt in docs/ ab; preview-web.sh öffnet diesen Stand offline im Standardbrowser; deploy-web.sh veröffentlicht nur noch den vorhandenen docs-Stand.</span></li><li id="v0.0.5"><span class="version">0.0.5</span><span class="date">09.12.2026</span><span class="change">Chronik absteigend nach Ersteintrag sortiert; RSS-Feed mit den neuesten Versionsnotizen aller Projekte, im Seitenkopf eingebunden und in der Fußzeile verlinkt.</span></li><li id="v0.0.4"><span class="version">0.0.4</span><span class="date">08.12.2026</span><span class="change">Screenshot-Galerie auf einheitliche Höhe umgestellt: Bilder bis 400 px hoch, Breite nach Seitenverhältnis, Captions bündig, Einzelbild zentriert, Lightbox mit Bildunterschrift, Bilder auf 1600 px begrenzt.</span></li><li id="v0.0.3"><span class="version">0.0.3</span><span class="date">08.12.2026</span><span class="change">Projektnamen erscheinen auf der Webseite mit Leerzeichen: zusammengeschriebene Namen werden in Wörter getrennt (ADBDevices wird zu ADB Devices), Akronyme bleiben zusammen.</span></li><li id="v0.0.2"><span class="version">0.0.2</span><span class="date">08.12.2026</span><span class="change">Veröffentlichung mit einem Klick: doppelklickbares Script „Archiv aktualisieren.command“ baut, spiegelt, committet und pusht das Archiv und meldet das Ergebnis als Mitteilung. Generator bei Multi-Plattformen entschärft. Erkennt neueste Projektversion jetzt unabhängig.</span></li><li id="v0.0.1"><span class="version">0.0.1</span><span class="date">07.12.2026</span><span class="change">Erste Version: Buch-Layout mit Titelblatt, Vorwort, Teilen nach Plattform, Kapitelseiten, Dokumentationsseite, Werkstattbericht und Chronik; Generator liest alle Projektordner.</span></li></ol>
   </section>
   
   <p class="back"><a href="../../arc/index.html">← Zurück zum Kapitel</a></p>

@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Film Catalog · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="FilmCatalog ist eine Konsolen-App (.NET 8), die für einen Filmordner eine Textdatei mit der Filmreihenfolge nach Jahr erzeugt – optional mit …">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fct/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Film Catalog · Das Archiv">
+<meta property="og:description" content="FilmCatalog ist eine Konsolen-App (.NET 8), die für einen Filmordner eine Textdatei mit der Filmreihenfolge nach Jahr erzeugt – optional mit …">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/fct/">
+<meta property="og:image" content="https://freundlichegeste.github.io/projektarchiv/assets/icons/fct.png?v=b1d52e1e">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
@@ -35,7 +44,7 @@
       <h1>Film Catalog</h1>
       <p class="chapter-sub">Windows und .NET · Version 0.0.2 · seit Oktober 2026</p>
     </div>
-    <span class="tile tile-large tile-icon"><img src="../assets/icons/fct.png" alt=""></span>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/fct.png?v=b1d52e1e" alt=""></span>
   </header>
   <div class="lead"><p>FilmCatalog ist eine Konsolen-App (.NET 8), die für einen Filmordner eine Textdatei mit der Filmreihenfolge nach Jahr erzeugt – optional mit Vollständigkeitsprüfung gegen Wikidata, wobei fehlende Filme in der Datei aufgelistet werden. Sie liest die Unterverzeichnisse eines Filmordners wie <code>COLLECTION Arnold Schwarzenegger</code>, ermittelt Titel, Originaltitel und Jahr aus der <code>movie.nfo</code> bzw. aus dem Ordnernamen und sortiert die Filme nach Jahr. Das Ergebnis schreibt sie als <code>Filmreihenfolge nach Jahr.txt</code> in den Filmordner. Beim Vergleich mit Wikidata werden die Filme eines Darstellers oder einer Filmreihe abgefragt und mit den Ordnern abgeglichen; was fehlt, steht im Abschnitt <code>Nicht in der Collection</code>. Der Vergleich ist abschaltbar (<code>--ohne-wikipedia</code>), dann entsteht nur die sortierte Liste.</p></div>
   

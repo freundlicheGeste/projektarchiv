@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Film Catalog – Versionshistorie · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="Film Catalog: Versionshistorie mit 2 Einträgen.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fct/changelog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Film Catalog – Versionshistorie · Das Archiv">
+<meta property="og:description" content="Film Catalog: Versionshistorie mit 2 Einträgen.">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/fct/changelog/">
+<meta property="og:image" content="https://freundlichegeste.github.io/projektarchiv/assets/icons/fct.png?v=b1d52e1e">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
@@ -36,7 +45,7 @@
   </header>
   <section>
     <h2>Versionshistorie</h2>
-    <ol class="timeline"><li><span class="version">0.0.2</span><span class="date">10.10.2026</span><span class="change">Neue Option --diagnose schreibt Vergleichsdiagnose.txt (Ordner- und Wikidata-Zuordnung), zweistufiger Titelabgleich (exakte Treffer zuerst, danach Ähnlichkeit) mit festgelegter Reihenfolge, Schwelle für die Titelähnlichkeit von 0,86 auf 86 Prozent korrigiert, automatische Wiederholung mit Wartezeit bei HTTP 429 (Wikidata-Rate-Limit), Wikidata-Suche zuerst auf Deutsch und danach auf Englisch, Kandidatenreihenfolge passend zum Vergleichstyp (Filmreihe vor Franchise, Schauspieler vor anderen Personen), Ausnahmen achten auf das Jahr und ausgeschlossene Filme erscheinen nicht mehr als fehlend, Titelabgleich behandelt römische Ziffern wie Ziffern (Rocky II = Rocky 2), damit Bestandteile aus dem Ordner und aus Wikidata nicht doppelt als fehlend erscheinen, Sammlungsnamen in der TXT-Datei ohne COLLECTION-Präfix, Kompilierfehler bei der Datumserkennung behoben</span></li><li><span class="version">0.0.1</span><span class="date">10.10.2026</span><span class="change">Erstversion: erzeugt eine Filmreihenfolge nach Jahr für einen Filmordner (movie.nfo + Ordnernamen), sortiert nach Jahr und Kinostart, optionaler Vollständigkeitsvergleich über Wikidata (Besetzung oder Filmreihe), Zuordnung in Sammlungen.txt, Ausnahmen pro Sammlung, Schreiben der TXT-Datei in den Filmordner</span></li></ol>
+    <ol class="timeline"><li id="v0.0.2"><span class="version">0.0.2</span><span class="date">10.10.2026</span><span class="change">Neue Option --diagnose schreibt Vergleichsdiagnose.txt (Ordner- und Wikidata-Zuordnung), zweistufiger Titelabgleich (exakte Treffer zuerst, danach Ähnlichkeit) mit festgelegter Reihenfolge, Schwelle für die Titelähnlichkeit von 0,86 auf 86 Prozent korrigiert, automatische Wiederholung mit Wartezeit bei HTTP 429 (Wikidata-Rate-Limit), Wikidata-Suche zuerst auf Deutsch und danach auf Englisch, Kandidatenreihenfolge passend zum Vergleichstyp (Filmreihe vor Franchise, Schauspieler vor anderen Personen), Ausnahmen achten auf das Jahr und ausgeschlossene Filme erscheinen nicht mehr als fehlend, Titelabgleich behandelt römische Ziffern wie Ziffern (Rocky II = Rocky 2), damit Bestandteile aus dem Ordner und aus Wikidata nicht doppelt als fehlend erscheinen, Sammlungsnamen in der TXT-Datei ohne COLLECTION-Präfix, Kompilierfehler bei der Datumserkennung behoben</span></li><li id="v0.0.1"><span class="version">0.0.1</span><span class="date">10.10.2026</span><span class="change">Erstversion: erzeugt eine Filmreihenfolge nach Jahr für einen Filmordner (movie.nfo + Ordnernamen), sortiert nach Jahr und Kinostart, optionaler Vollständigkeitsvergleich über Wikidata (Besetzung oder Filmreihe), Zuordnung in Sammlungen.txt, Ausnahmen pro Sammlung, Schreiben der TXT-Datei in den Filmordner</span></li></ol>
   </section>
   
   <p class="back"><a href="../../fct/index.html">← Zurück zum Kapitel</a></p>

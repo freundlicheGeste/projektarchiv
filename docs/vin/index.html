@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Video Inspector · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="VideoInspector ist eine Konsolen-App (.NET 8), die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p …">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Video Inspector · Das Archiv">
+<meta property="og:description" content="VideoInspector ist eine Konsolen-App (.NET 8), die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p …">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/vin/">
+<meta property="og:image" content="https://freundlichegeste.github.io/projektarchiv/assets/icons/vin.png?v=b1d52e1e">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
@@ -35,7 +44,7 @@
       <h1>Video Inspector</h1>
       <p class="chapter-sub">Windows und .NET · Version 0.3.2 · seit Oktober 2026</p>
     </div>
-    <span class="tile tile-large tile-icon"><img src="../assets/icons/vin.png" alt=""></span>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/vin.png?v=b1d52e1e" alt=""></span>
   </header>
   <div class="lead"><p>VideoInspector ist eine Konsolen-App (.NET 8), die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p entspricht. Zusätzlich prüft sie die Videotitel gegen die <code>movie.nfo</code> und kann sie auf Wunsch korrigieren. Die App wandert rekursiv durch einen Filmordner und liest von jeder Videodatei die native Auflösung, den Videotrack-Titel und die tatsächliche Dateidauer über <code>mediainfo</code> aus. Berichte schreibt sie als Textdateien mit Zeitstempel in den App-Ordner. Als 1080p gelten auch beschnittene Rips (z. B. 1920x800 bei 2,35:1) und Videos mit 1080 Pixeln Höhe (z. B. 1792x1080); 4K/UHD, 720p, DVD-Qualitäten und sehr niedrige Auflösungen fallen heraus.</p></div>
   

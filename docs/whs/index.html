@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Watch History · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="WatchHistory ist eine macOS-Fenster-App (SwiftUI), die anzeigt, welche Filme in den letzten 3 Tagen, der letzten Woche oder in einem bestimmten …">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/whs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Watch History · Das Archiv">
+<meta property="og:description" content="WatchHistory ist eine macOS-Fenster-App (SwiftUI), die anzeigt, welche Filme in den letzten 3 Tagen, der letzten Woche oder in einem bestimmten …">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/whs/">
+<meta property="og:image" content="https://freundlichegeste.github.io/projektarchiv/assets/icons/whs.png?v=1e76a58f">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
@@ -35,7 +44,7 @@
       <h1>Watch History</h1>
       <p class="chapter-sub">macOS · Version 0.4.6 · seit Oktober 2026</p>
     </div>
-    <span class="tile tile-large tile-icon"><img src="../assets/icons/whs.png" alt=""></span>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/whs.png?v=1e76a58f" alt=""></span>
   </header>
   <div class="lead"><p><strong>WatchHistory</strong> ist eine macOS-Fenster-App (SwiftUI), die anzeigt, welche Filme in den letzten 3 Tagen, der letzten Woche oder in einem bestimmten Kalendermonat gesehen wurden. Ausgewertet wird der <code>lastplayed</code>-Tag aus den <code>movie.nfo</code>-Dateien der Filmbibliothek (Kodi-/Jellyfin-Format).</p>
 <p>Im <strong>Sync-Reiter</strong> vergleicht die App den Gesehen-Status aus der <strong>Jellyfin-Datenbank</strong> mit den NFO-Tags (<code>watched</code>, <code>playcount</code>, <code>lastplayed</code>) und schreibt Abweichungen auf Wunsch in die <code>movie.nfo</code> zurück – denn Jellyfin pflegt Playstate standardmäßig nur in der eigenen DB, nicht in den NFO-Dateien.</p>

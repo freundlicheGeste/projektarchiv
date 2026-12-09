@@ -12,7 +12,8 @@ Das Projektarchiv ist eine statische Website, die alle Projekte aus dem CodeLab-
 - **Screenshots** – je Kapitel eine Galerie aus `info/web/media/screenshots/`: alle Bilder in gleicher Höhe (bis 400 px), die Breite folgt dem Seitenverhältnis; ein Klick öffnet die Vollansicht mit Bildunterschrift.
 - **Medien-Schalter** – `media` in `work/web-arc/config.json` schaltet Aufmacher, Screenshots und Clips für alle Kapitel ein oder aus; die App-Icons bleiben davon unberührt. Bei `false` erscheinen die Kapitel nur mit Text.
 - **Chronik** – Anhang mit allen Projekten nach dem Datum ihres ersten Eintrags, absteigend sortiert.
-- **RSS-Feed** – `feed.xml` führt die neuesten Versionsnotizen aller Projekte; der Feed ist im Seitenkopf verlinkt und in der Fußzeile erreichbar.
+- **RSS-Feed** – `feed.xml` führt die neuesten Versionsnotizen aller Projekte, jede Notiz verlinkt direkt auf ihre Version; der Feed ist im Seitenkopf verlinkt und in der Fußzeile erreichbar. Ohne neue Notiz bleibt die Datei unverändert, sodass ein Lauf ohne Änderung keinen Commit erzeugt.
+- **Auffindbarkeit** – `sitemap.xml` und `robots.txt` listen alle Seiten, jede Seite trägt Vorschau-Metadaten für geteilte Links; fehlende Adressen beantwortet eine eigene 404-Seite im Seitendesign.
 - **Kacheln und Icons** – vorhandene App-Icons werden übernommen; Mods und Projekte ohne Icon erhalten eine Farbkachel mit ihrem Kürzel, deren Farbton fest aus dem Kürzel abgeleitet wird.
 - **Suche im Inhalt** – das Inhaltsverzeichnis lässt sich filtern, Teile ohne Treffer verschwinden.
 - **Darstellung** – der Kopf bietet einen Umschalter für Automatisch, Hell und Dunkel; die Wahl wird im Browser gespeichert, ohne Wahl folgt die Seite der Systemeinstellung.
@@ -36,7 +37,7 @@ Fehlt `info/web/`, erscheint das Kapitel trotzdem mit Einleitung, Funktionen und
 
 ## Technik
 
-Reines HTML, CSS und JavaScript ohne Framework und ohne externe Abhängigkeiten. Der Generator `work/web-arc/tools/build.py` nutzt ausschließlich die Python-Standardbibliothek; Bilder werden mit `sips`, Videos mit `ffmpeg` aufbereitet, sofern vorhanden. Die Seiten verwenden relative Pfade und laufen deshalb auch unter einem Unterpfad wie `freundlichegeste.github.io/projektarchiv/`.
+Reines HTML, CSS und JavaScript ohne Framework und ohne externe Abhängigkeiten. Der Generator `work/web-arc/tools/build.py` nutzt ausschließlich die Python-Standardbibliothek; Bilder werden mit `sips`, Videos mit `ffmpeg` aufbereitet, sofern vorhanden. Die Seiten verwenden relative Pfade und laufen deshalb auch unter einem Unterpfad wie `freundlichegeste.github.io/projektarchiv/`. Adressen von Icons, Favicon und Medienbildern tragen einen kurzen Inhalts-Hash; ein geändertes Bild erhält damit eine neue Adresse und erscheint sofort statt aus dem Browser-Cache.
 
 ## Start & Bau
 

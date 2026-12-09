@@ -4,9 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unicode Name Fixer · Das Archiv</title>
-<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="description" content="Konsolen-App (.NET 8), die Datei- und Ordnernamen von einer einheitlichen Unicode-Schreibweise auf Unicode Form C normalisiert und zusätzlich …">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/unf/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Das Archiv">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Unicode Name Fixer · Das Archiv">
+<meta property="og:description" content="Konsolen-App (.NET 8), die Datei- und Ordnernamen von einer einheitlichen Unicode-Schreibweise auf Unicode Form C normalisiert und zusätzlich …">
+<meta property="og:url" content="https://freundlichegeste.github.io/projektarchiv/unf/">
+<meta property="og:image" content="https://freundlichegeste.github.io/projektarchiv/assets/icons/unf.png?v=b1d52e1e">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
@@ -35,7 +44,7 @@
       <h1>Unicode Name Fixer</h1>
       <p class="chapter-sub">Windows und .NET · Version 0.0.3 · seit Oktober 2026</p>
     </div>
-    <span class="tile tile-large tile-icon"><img src="../assets/icons/unf.png" alt=""></span>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/unf.png?v=b1d52e1e" alt=""></span>
   </header>
   <div class="lead"><p>Konsolen-App (.NET 8), die Datei- und Ordnernamen von einer einheitlichen Unicode-Schreibweise auf <strong>Unicode Form C</strong> normalisiert und zusätzlich <code>movie.nfo</code>-Inhalte prüft.</p>
 <p>UnicodeNameFixer durchsucht einen angegebenen Ordner rekursiv und findet Einträge, die in <em>zerlegter</em> Unicode-Schreibweise (NFD) gespeichert sind – optisch identisch zu <code>ä</code>, in Wahrheit aber <code>a</code> plus kombinierendes Trema; solche Namen normalisiert die App auf Unicode Form C (NFC). Dabei prüft sie auch die Inhalte von <code>movie.nfo</code>-Dateien und zeigt standardmäßig nur an, was geändert werden würde (Dry-Run); erst mit <code>--fix</code> werden Änderungen ausgeführt. Das ist besonders hilfreich, wenn Dateien zwischen macOS, Windows, NAS-Systemen oder Medienservern hin- und herwandern, denn dort können Umlaute und Sonderzeichen optisch gleich aussehen, intern aber unterschiedlich gespeichert sein – manche Programme finden solche Dateien dann nicht wieder, erkennen Doppelungen oder behandeln Pfade anders. Typische Fälle sind <code>Affäre</code>, <code>Tödlich</code> und <code>Entführung</code> in Filmordnern.</p></div>

@@ -186,12 +186,15 @@ def media_manifest(project, code):
 
     target_dir = OUT / "assets" / "media" / code
 
+    def url(final):
+        return versioned("assets/media/%s/%s" % (code, final), target_dir / final)
+
     for name in ("hero.mp4", "hero.webm"):
         candidate = source / name
         if candidate.is_file():
             target_dir.mkdir(parents=True, exist_ok=True)
             final = media.prepare_video(candidate, target_dir / candidate.name)
-            manifest["hero_video"] = "assets/media/%s/%s" % (code, final)
+            manifest["hero_video"] = url(final)
             break
 
     for name in ("hero.jpg", "hero.png", "hero.webp"):
@@ -199,7 +202,7 @@ def media_manifest(project, code):
         if candidate.is_file():
             target_dir.mkdir(parents=True, exist_ok=True)
             final = media.prepare_image(candidate, target_dir / candidate.name)
-            manifest["hero_poster"] = "assets/media/%s/%s" % (code, final)
+            manifest["hero_poster"] = url(final)
             break
 
     shots = source / "screenshots"
@@ -210,7 +213,7 @@ def media_manifest(project, code):
             target_dir.mkdir(parents=True, exist_ok=True)
             final = media.prepare_image(candidate, target_dir / candidate.name)
             manifest["screenshots"].append({
-                "src": "assets/media/%s/%s" % (code, final),
+                "src": url(final),
                 "caption": humanize(candidate.name),
             })
 
@@ -222,7 +225,7 @@ def media_manifest(project, code):
             target_dir.mkdir(parents=True, exist_ok=True)
             final = media.prepare_video(candidate, target_dir / candidate.name)
             manifest["clips"].append({
-                "src": "assets/media/%s/%s" % (code, final),
+                "src": url(final),
                 "caption": humanize(candidate.name),
             })
 
@@ -354,10 +357,51 @@ def asset_version():
     return digest.hexdigest()[:8]
 
 
-def layout(config, page_title, body, depth, active=None):
-    prefix = "../" * depth
+def base_url(config):
+    return (config.get("base_url") or
+            "https://freundlichegeste.github.io/projektarchiv").rstrip("/")
+
+
+def file_hash(path):
+    digest = hashlib.md5()
+    with open(path, "rb") as handle:
+        for chunk in iter(lambda: handle.read(65536), b""):
+            digest.update(chunk)
+    return digest.hexdigest()[:8]
+
+
+def versioned(url, path):
+    return "%s?v=%s" % (url, file_hash(path))
+
+
+def favicon_url():
+    path = OUT / "assets" / "img" / "favicon.svg"
+    return versioned("assets/img/favicon.svg", path) if path.is_file() \
+        else "assets/img/favicon.svg"
+
+
+def layout(config, page_title, body, depth, active=None, page_path="",
+           page_image=None, page_description=None, absolute=False):
+    prefix = base_url(config) + "/" if absolute else "../" * depth
     title = page_title if page_title else config["title"]
     assets = asset_version()
+    canonical = base_url(config) + "/" + page_path
+    heading = title + " · " + config["title"] if page_title else config["title"]
+    description = page_description or config["description"]
+    image = ('<meta property="og:image" content="%s">\n' % esc(page_image)
+             if page_image else "")
+    head_extra = (
+        '<link rel="canonical" href="%s">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="%s">\n'
+        '<meta property="og:locale" content="de_DE">\n'
+        '<meta property="og:title" content="%s">\n'
+        '<meta property="og:description" content="%s">\n'
+        '<meta property="og:url" content="%s">\n'
+        '%s'
+        '<meta name="twitter:card" content="summary">\n'
+        % (esc(canonical), esc(config["title"]), esc(heading),
+           esc(description), esc(canonical), image))
     return """<!doctype html>
 <html lang="de">
 <head>
@@ -366,7 +410,7 @@ def layout(config, page_title, body, depth, active=None):
 <title>%s</title>
 <meta name="description" content="%s">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="%sassets/img/favicon.svg" type="image/svg+xml">
+%s<link rel="icon" href="%s%s" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="%s – RSS-Feed" href="%sfeed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
 <link rel="stylesheet" href="%sassets/css/site.css?v=%s">
@@ -400,9 +444,9 @@ def layout(config, page_title, body, depth, active=None):
 </body>
 </html>
 """ % (
-        esc(title + " · " + config["title"]) if page_title else esc(config["title"]),
-        esc(config["description"]),
-        prefix, esc(config["title"]), prefix, prefix, assets,
+        esc(heading),
+        esc(description),
+        head_extra, prefix, favicon_url(), esc(config["title"]), prefix, prefix, assets,
         prefix, esc(config["title"]),
         prefix, ' class="is-active"' if active == "contents" else "",
         prefix, ' class="is-active"' if active == "chronik" else "",
@@ -633,7 +677,11 @@ def chapter_page(config, project, parts, links, depth):
         "features": features, "recent": recent,
         "docs": links["docs"], "changelog": links["changelog"], "pager": "".join(pager),
     }
-    return layout(config, project["name"], body, depth, active="contents")
+    icon = ("%s/%s" % (base_url(config), project["icon_url"])
+            if project.get("icon_url") else None)
+    return layout(config, project["name"], body, depth, active="contents",
+                  page_path=project["code"] + "/", page_image=icon,
+                  page_description=project["tagline"])
 
 
 def neighbours(project, parts):
@@ -698,8 +746,13 @@ def docs_page(config, project, links, depth):
         "home": links["home"], "chapter": links["chapter"], "name": esc(project["name"]),
         "part": esc(project["part"]), "toc": toc_html, "body": "\n".join(body_parts),
     }
+    icon = ("%s/%s" % (base_url(config), project["icon_url"])
+            if project.get("icon_url") else None)
     return layout(config, "%s – Funktionen und Steuerung" % project["name"],
-                  body, depth, active="contents")
+                  body, depth, active="contents",
+                  page_path=project["code"] + "/funktionen/", page_image=icon,
+                  page_description="%s: Funktionen, Einstellungen und Steuerung im Überblick."
+                                   % project["name"])
 
 
 def changelog_page(config, project, links, depth):
@@ -708,10 +761,11 @@ def changelog_page(config, project, links, depth):
 
     timeline = []
     for row in project["history"]:
-        timeline.append('<li><span class="version">%s</span>'
+        timeline.append('<li id="%s"><span class="version">%s</span>'
                         '<span class="date">%s</span>'
                         '<span class="change">%s</span></li>'
-                        % (esc(row["version"]), row["date"].strftime("%d.%m.%Y"),
+                        % (esc(version_anchor(row["version"])), esc(row["version"]),
+                           row["date"].strftime("%d.%m.%Y"),
                            renderer.inline(row["change"])))
 
     changelog = project["dir"] / "info" / "Changelog.md"
@@ -747,8 +801,13 @@ def changelog_page(config, project, links, depth):
                   if project["history"] else "–"),
         "timeline": "".join(timeline), "longform": longform,
     }
+    icon = ("%s/%s" % (base_url(config), project["icon_url"])
+            if project.get("icon_url") else None)
     return layout(config, "%s – Versionshistorie" % project["name"],
-                  body, depth, active="contents")
+                  body, depth, active="contents",
+                  page_path=project["code"] + "/changelog/", page_image=icon,
+                  page_description="%s: Versionshistorie mit %d Einträgen."
+                                   % (project["name"], len(project["history"])))
 
 
 def chronik_page(config, projects, parts, depth):
@@ -786,13 +845,17 @@ def chronik_page(config, projects, parts, depth):
         out.append('</ul>')
 
     out.append('</article>')
-    return layout(config, "Chronik", "\n".join(out), depth, active="chronik")
+    return layout(config, "Chronik", "\n".join(out), depth, active="chronik",
+                  page_path="chronik/")
+
+
+def version_anchor(version):
+    return "v" + re.sub(r"[^A-Za-z0-9._-]+", "-", str(version)).strip("-")
 
 
 def feed_page(config, projects):
     """Build an RSS feed with the newest version notes across all projects."""
-    base = (config.get("base_url") or
-            "https://freundlichegeste.github.io/projektarchiv").rstrip("/")
+    base = base_url(config)
     renderer = Renderer(lambda href: href
                         if href.startswith(("http://", "https://", "mailto:")) else None)
 
@@ -805,18 +868,25 @@ def feed_page(config, projects):
 
     items = []
     for when, _, project, row in entries[:60]:
-        link = "%s/%s/changelog/" % (base, project["code"])
+        link = "%s/%s/changelog/#%s" % (base, project["code"],
+                                        version_anchor(row["version"]))
+        page = "%s/%s/changelog/" % (base, project["code"])
         published = datetime(when.year, when.month, when.day, tzinfo=timezone.utc)
         items.append("""<item>
 <title>%s %s</title>
 <link>%s</link>
-<guid isPermaLink="false">%s#%s</guid>
+<guid isPermaLink="true">%s</guid>
 <pubDate>%s</pubDate>
 <category>%s</category>
 <description><![CDATA[<p>%s</p><p><a href="%s">Zur Versionshistorie</a></p>]]></description>
 </item>""" % (esc(project["name"]), esc(row["version"]), esc(link), esc(link),
-              esc(row["version"]), format_datetime(published),
-              esc(project["part"]), renderer.inline(row["change"]), esc(link)))
+              format_datetime(published), esc(project["part"]),
+              renderer.inline(row["change"]), esc(page)))
+
+    # Keep the feed file stable between builds that add no version note.
+    newest = (datetime(entries[0][0].year, entries[0][0].month, entries[0][0].day,
+                       tzinfo=timezone.utc) if entries
+              else datetime.now(timezone.utc))
 
     return """<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -825,13 +895,48 @@ def feed_page(config, projects):
 <link>%s/</link>
 <description>%s</description>
 <language>de</language>
+<generator>Das Archiv</generator>
+<ttl>1440</ttl>
 <lastBuildDate>%s</lastBuildDate>
 <atom:link href="%s/feed.xml" rel="self" type="application/rss+xml"/>
 %s
 </channel>
 </rss>
 """ % (esc(config["title"]), base, esc(config["description"]),
-       format_datetime(datetime.now(timezone.utc)), base, "\n".join(items))
+       format_datetime(newest), base, "\n".join(items))
+
+
+def not_found_page(config):
+    base = base_url(config)
+    body = """<section class="cover">
+  <p class="kicker">Fehler 404</p>
+  <h1>Nicht gefunden</h1>
+  <p class="subtitle">Diese Seite gibt es nicht.</p>
+</section>
+<section class="foreword">
+  <p>Der gesuchte Eintrag liegt vielleicht unter <a href="%s/">Inhalt</a>
+  oder in der <a href="%s/chronik/">Chronik</a>.</p>
+</section>""" % (base, base)
+    return layout(config, "Nicht gefunden", body, 0, page_path="404.html",
+                  absolute=True)
+
+
+def sitemap_page(config, projects):
+    base = base_url(config)
+    urls = ["%s/" % base, "%s/chronik/" % base]
+    for project in projects:
+        code = project["code"]
+        urls.append("%s/%s/" % (base, code))
+        urls.append("%s/%s/funktionen/" % (base, code))
+        urls.append("%s/%s/changelog/" % (base, code))
+    return ('<?xml version="1.0" encoding="utf-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join("  <url><loc>%s</loc></url>\n" % esc(url) for url in urls)
+            + "</urlset>\n")
+
+
+def robots_text(config):
+    return "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % base_url(config)
 
 
 def copy_assets(config, projects):
@@ -853,7 +958,7 @@ def copy_assets(config, projects):
         target = icons / (project["code"] + ".png")
         if not target.exists() or project["icon"].stat().st_mtime > target.stat().st_mtime:
             media.prepare_icon(project["icon"], target)
-        project["icon_url"] = "assets/icons/%s.png" % project["code"]
+        project["icon_url"] = versioned("assets/icons/%s.png" % project["code"], target)
 
 
 def main():
@@ -884,6 +989,9 @@ def main():
         chronik_page(config, projects, parts, 1), encoding="utf-8")
 
     (OUT / "feed.xml").write_text(feed_page(config, projects), encoding="utf-8")
+    (OUT / "404.html").write_text(not_found_page(config), encoding="utf-8")
+    (OUT / "sitemap.xml").write_text(sitemap_page(config, projects), encoding="utf-8")
+    (OUT / "robots.txt").write_text(robots_text(config), encoding="utf-8")
 
     for project in projects:
         folder = OUT / project["code"]
