@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vic Theme Studio – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../vts/index.html">Vic Theme Studio</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Vic Theme Studio</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Rust</p>
+      <h1>Vic Theme Studio</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Ausgabe</th><th>Mindestversion</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Ausgabe"><code>VicThemeStudio.app</code> (Universal)</td><td data-label="Mindestversion">macOS 12 Monterey</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Ausgabe"><code>VicThemeStudio.exe</code> (64 Bit)</td><td data-label="Mindestversion">Windows 10</td></tr></tbody></table></div>
+<h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Themes laden</strong> – Liest alle <code>*.json</code> aus <code>themes/</code>, sortiert nach <code>order</code>, Anzeigename und Kennung und zeigt sie mit Farbstreifen und Reihenfolge an.</li><li><strong>Vorschau</strong> – Zeigt das 480 × 280 große Menü auf einem 500 × 300 großen Overlay: Titel, fünf Zeilen, ausgewählte Schaltfläche, Systemtexte, Fußleiste und animierte Formen. Die Überschrift ist wie in vic fest hellgrau und gehört nicht zu den acht Farben; das Overlay liegt wie im Spiel vor der Oberfläche.</li><li><strong>Overlay-Vorschau</strong> – Ein Theme kann ein PNG aus <code>overlays/</code> nennen. Fehlt die Datei, zeigt die Vorschau das interne <code>vic_overlay.png</code>; ohne Zuordnung gilt das feste Overlay aus der INI.</li><li><strong>Farben bearbeiten</strong> – Acht Farbrollen; ein Klick auf ein Farbfeld öffnet den Farbwähler nahtlos unter der Vorschau: links die RGB-/HEX-Felder mit kurzen Reglern, rechts ein großes interaktives Sättigungs-/Helligkeitsfeld. Die Vorschau behält dabei ihre Größe. Jede Änderung erscheint sofort.</li><li><strong>Namen und Reihenfolge</strong> – Deutsche und englische Anzeigenamen sowie die Position im Spielmenü bearbeiten; doppelte <code>order</code>-Werte werden markiert und lassen sich mit einem Klick normalisieren.</li><li><strong>Themes verwalten</strong> – Neues Theme anlegen, vorhandenes duplizieren und eigene Themes löschen; eingebaute Themes sind bearbeitbar, aber nicht löschbar.</li><li><strong>Sicheres Speichern</strong> – Schreibt nur geänderte Dateien, atomar über eine temporäre Datei, UTF-8 ohne BOM und mit stabiler Schlüsselreihenfolge. Unbekannte Felder bleiben erhalten.</li><li><strong>Ungespeicherte Änderungen</strong> – Markiert geänderte Themes, fragt beim Wechsel des Ordners, beim Neuladen und beim Beenden nach und bietet Speichern, Verwerfen oder Abbrechen.</li><li><strong>Ordner merken</strong> – Der zuletzt verwendete Theme-Ordner wird beim nächsten Start automatisch geladen.</li><li><strong>Dateiprüfung</strong> – Beschädigte JSON-Dateien werden als fehlerhaft markiert und nicht überschrieben; fehlende Overlays werden gemeldet.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Bedienung</th></tr></thead><tbody><tr><td data-label="Aktion">Theme auswählen</td><td data-label="Bedienung">Eintrag in der linken Liste anklicken</td></tr><tr><td data-label="Aktion">Farbe ändern</td><td data-label="Bedienung">Farbfeld anklicken (Farbwähler unter der Vorschau) oder Hex-Wert im Textfeld eingeben</td></tr><tr><td data-label="Aktion">Overlay zuordnen</td><td data-label="Bedienung">Auswahl „Overlay“ im rechten Bereich</td></tr><tr><td data-label="Aktion">Neues Theme</td><td data-label="Bedienung">Schaltfläche „Neues Theme“</td></tr><tr><td data-label="Aktion">Theme kopieren</td><td data-label="Bedienung">Schaltfläche „Duplizieren“</td></tr><tr><td data-label="Aktion">Theme löschen</td><td data-label="Bedienung">Schaltfläche „Löschen“; eingebaute Themes sind gesperrt</td></tr><tr><td data-label="Aktion">Speichern</td><td data-label="Bedienung">Schaltfläche „Speichern“ in der Kopfzeile</td></tr><tr><td data-label="Aktion">Neu laden</td><td data-label="Bedienung">Schaltfläche „Neu laden“; liest Ordner, JSON und INI erneut</td></tr><tr><td data-label="Aktion">Ordner wählen</td><td data-label="Bedienung">Schaltfläche „Ordner wählen“; akzeptiert den Mod-Ordner, den <code>themes</code>-Ordner oder die Projektwurzel</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<p>Die App speichert ausschließlich den zuletzt gewählten Ordner in einer kleinen INI:</p>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Wert</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Einstellung"><code>ThemeFolder</code></td><td data-label="Wert">Pfad</td><td data-label="Wirkung">Zuletzt geladener Theme- oder Mod-Ordner</td></tr></tbody></table></div>
+<p>Unter macOS liegt die Datei unter <code>~/Library/Application Support/VicThemeStudio/VicThemeStudio.ini</code>, unter Windows unter <code>%APPDATA%\VicThemeStudio\VicThemeStudio.ini</code>.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer bzw. Windows 10 oder neuer.</li><li>Keine zusätzliche Laufzeitumgebung; App und EXE sind eigenständig.</li><li>Für das Bearbeiten einer Live-Installation muss der Theme-Ordner von VehicleInfoConsole erreichbar sein.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Dateien und Ordner (Dokumente)</td><td data-label="Kennung">–</td><td data-label="Wird benötigt für">Lesen und Schreiben des gewählten Theme-Ordners, üblicherweise unter „Dokumente“</td><td data-label="Ohne Freigabe">Die App kann den Ordner nicht öffnen oder Änderungen nicht speichern.</td></tr></tbody></table></div>
+<p>Der Zugriff erfolgt ausschließlich auf den vom Nutzer gewählten Ordner und die davon abgeleiteten <code>overlays/</code>- und <code>themes/</code>-Pfade.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Rust mit <code>eframe</code>/<code>egui</code> (Glow-Backend) und <code>rfd</code> für native Ordnerdialoge.</li><li>JSON-Verarbeitung mit <code>serde</code>/<code>serde_json</code>; unbekannte Felder werden beim Speichern erhalten.</li><li>Overlay-Vorschau mit <code>image</code>; das interne Overlay ist als Asset eingebettet.</li><li>Atomares Speichern über eine temporäre Datei im Zielordner.</li><li>macOS-App als Universal-Binary für Apple Silicon und Intel, Windows-EXE mit eingebettetem Symbol und Versionsinformationen.</li><li>Die App ändert nur Theme-Dateien; das aktive Theme und der Schalter <code>USE THEME OVERLAY</code> bleiben Aufgabe von VehicleInfoConsole.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>VicThemeStudio (vts)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── resources/
+│   └── vts_icon.png
+├── work/
+│   └── rst-vts/
+│       ├── Cargo.toml
+│       ├── build.rs
+│       ├── build-app.sh
+│       ├── assets/
+│       └── src/
+└── outputs/
+    ├── VicThemeStudio.app
+    └── VicThemeStudio.exe</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Eingebaute Themes tragen <code>"builtin": true</code>. Sie lassen sich bearbeiten, aber nicht löschen; fehlt eine Datei, legt VehicleInfoConsole sie beim nächsten Start aus der DLL neu an.</li><li>Ein Theme-Overlay wird nur verwendet, wenn die Datei im aufgelösten <code>overlays/</code>-Ordner liegt; sonst greift das interne Overlay.</li><li>Beim Bearbeiten der Quelle unter <code>work/win-vic/Sources/Themes</code> muss VehicleInfoConsole anschließend neu gebaut werden, damit <code>outputs/VehicleInfoConsole/themes/</code> den neuen Stand enthält.</li><li>Für einen schnellen Test im Spiel kann die App direkt auf den Live-Ordner <code>scripts/VehicleInfoConsole</code> zeigen; „Themes neu laden“ im Steuerungsmenü übernimmt die Änderungen ohne Skript-Neustart.</li><li>Die Vorschau ist eine Annäherung; die echte Oberfläche nutzt die GTA-Schrift und die Overlay-Grafik in voller Auflösung.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelle liegt in <code>resources/vts_icon.png</code>. Daraus entstehen beim Bauen <code>assets/vts.ico</code> für die Windows-EXE und <code>AppIcon.icns</code> für das macOS-Bundle.</p>
+    <p class="back"><a href="../../vts/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tapo Monitor – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../tpm/index.html">Tapo Monitor</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Tapo Monitor</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Mac und Android</p>
+      <h1>Tapo Monitor</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Technologie</th><th>Mindestversion</th><th>Codeordner</th><th>Artefakt</th></tr></thead><tbody><tr><td data-label="Plattform">Android</td><td data-label="Technologie">Kotlin, Jetpack Compose</td><td data-label="Mindestversion">Android 8.0 (API 26)</td><td data-label="Codeordner"><code>work/android-tpm/</code></td><td data-label="Artefakt"><code>outputs/tapomonitor-tpm-debug.apk</code></td></tr><tr><td data-label="Plattform">macOS</td><td data-label="Technologie">SwiftUI (Build per swiftc)</td><td data-label="Mindestversion">macOS 12.0 (Monterey)</td><td data-label="Codeordner"><code>work/mac-tpm/</code></td><td data-label="Artefakt"><code>outputs/TapoMonitor.app</code></td></tr></tbody></table></div>
+<h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Gesamtverbrauch</strong> – Segmentierter Ring-Gauge, wahlweise als Kreis oder Balken (Leiste).</li><li><strong>Geräte-Discovery</strong> – Automatische Suche (UDP + HTTP) oder manuelle IP-Eingabe.</li><li><strong>Energieverbrauch</strong> – Echtzeit-Anzeige (Watt), Tages- und Monatsverbrauch (Wh).</li><li><strong>Verbrauch-Wächter</strong> – Benachrichtigung, wenn der Watt-Wert unter einen Schwellwert fällt.</li><li><strong>Menüleiste</strong> – Gesamtverbrauch oder eine einzelne Steckdose dauerhaft in der Menüleiste anzeigen.</li><li><strong>Schalten</strong> – Ein-/Ausschalten über die App (optional).</li><li><strong>Focus-Modus</strong> – Echtzeit-Messung einer einzelnen Steckdose mit Sparkline.</li><li><strong>Erscheinungsbild</strong> – System, Hell, Dunkel sowie wählbare Akzentfarben (wie NfoTagCleaner).</li><li><strong>Widgets</strong> – Android-Gesamt- und Einzelgeräte-Widgets.</li><li><strong>Export/Import</strong> – Gerätekonfiguration sichern und wiederherstellen.</li><li><strong>Sortierung</strong> – Reihenfolge der Steckdosen im Dashboard.</li><li><strong>Anzeige</strong> – Steckdosen wahlweise eine oder zwei pro Reihe.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<ol><li>Tapo-App auf dem Smartphone öffnen.</li><li>Einstellungen → Drittanbieter-Kompatibilität / Lokaler Zugang → aktivieren.</li><li>In TapoMonitor die Zugangsdaten eingeben.</li><li>IPs der Steckdosen eingeben oder automatisch suchen lassen.</li></ol>
+<p>Die Karte „Fenster“ setzt Breite und Höhe des App-Fensters in Punkten. Die Vorgaben „Desktop“, „Minimal“ und „Standard“ füllen die Felder, „Setzen“ übernimmt die Größe und zentriert das Fenster.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>TP-Link Tapo P110 Steckdosen mit aktiviertem lokalen API-Zugang.</li><li>Geräte müssen im selben lokalen Netzwerk erreichbar sein.</li><li>TP-Link-Konto (wird nur lokal für die Authentifizierung verwendet).</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Internet</td><td data-label="Kennung"><code>INTERNET</code></td><td data-label="Wird benötigt für">Verbindung zu Tapo-Kameras</td><td data-label="Ohne Freigabe">Keine Verbindung möglich</td></tr><tr><td data-label="Berechtigung">Mitteilungen</td><td data-label="Kennung"><code>POST_NOTIFICATIONS</code></td><td data-label="Wird benötigt für">Ereignisbenachrichtigungen</td><td data-label="Ohne Freigabe">Keine Benachrichtigungen</td></tr></tbody></table></div>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>NSLocalNetworkUsageDescription</code></td><td data-label="Wird benötigt für">Verbindung zu Tapo-Kameras im LAN</td><td data-label="Ohne Freigabe">Geräte nicht auffindbar</td></tr><tr><td data-label="Berechtigung">Mitteilungen</td><td data-label="Kennung"><code>UNUserNotificationCenter</code></td><td data-label="Wird benötigt für">Ereignisbenachrichtigungen</td><td data-label="Ohne Freigabe">Keine Benachrichtigungen</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<ul><li>Kotlin Multiplatform (gemeinsame Business-Logik, Android).</li><li>Swift-Kern für macOS (KLAP-Client, Discovery) unter <code>work/mac-tpm/Sources/</code>.</li><li>KLAP-v1+v2-Protokoll (Auth-Hash-Kandidaten).</li><li>100 % lokales Netzwerk – keine Cloud-Abhängigkeit.</li></ul>
+    <p class="back"><a href="../../tpm/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

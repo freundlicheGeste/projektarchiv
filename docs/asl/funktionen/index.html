@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audio Slim – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../asl/index.html">Audio Slim</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Audio Slim</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Audio Slim</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<h3 id="ablauf">Ablauf</h3>
+<ol><li>Dateien über den Knopf „Dateien wählen“ oder per Ziehen auf die Ablagefläche aufnehmen (MKV, MP4, M4V, MOV). Jede Datei wird sofort mit ffprobe gelesen.</li><li>In der Liste eine Datei anklicken, darunter je Tonspur das Ziel wählen. „Vorschlag“ setzt verlustfreie und DTS-Spuren auf AC-3 (5.1/7.1 → 448, 2.0 → 224, mono → 192), vorhandenes AC-3 bleibt kopiert.</li><li>„Umwandeln“ (oder ⌘U) schreibt je Datei eine neue Fassung. Die Fußzeile zeigt die Summe vorher → nachher und die Ersparnis.</li></ol>
+<h3 id="regeln">Regeln</h3>
+<div class="table-wrap"><table><thead><tr><th>Thema</th><th>Verhalten</th></tr></thead><tbody><tr><td data-label="Thema">Bild</td><td data-label="Verhalten">immer <code>-c:v copy</code>, nie neu kodiert</td></tr><tr><td data-label="Thema">Untertitel</td><td data-label="Verhalten">immer <code>-c:s copy</code></td></tr><tr><td data-label="Thema">Kapitel und globale Tags</td><td data-label="Verhalten">werden übernommen (<code>-map_chapters 0</code>, <code>-map_metadata 0</code>)</td></tr><tr><td data-label="Thema">Tonspur-Ziele</td><td data-label="Verhalten">kopieren, AC-3 640/448/320/224/192, entfernen</td></tr><tr><td data-label="Thema">Sprache</td><td data-label="Verhalten">aus der Quelle übernommen</td></tr><tr><td data-label="Thema">Standardkennung</td><td data-label="Verhalten">aus der Quelle übernommen (genau eine Spur bleibt Standard)</td></tr><tr><td data-label="Thema">Titel</td><td data-label="Verhalten">wählbar in den Einstellungen („Spurtitel“): Codec im Titel ersetzen, Codec ersetzen und Zielrate anhängen oder Originaltitel unverändert; alte Codec-Namen (DTS, TrueHD, Dolby Digital, E-AC-3, AAC, …) und alte Raten werden dabei erkannt, z. B. „English Dolby Digital 5.1 (UHD Blu-ray)“ → „English AC-3 5.1 (UHD Blu-ray)“</td></tr><tr><td data-label="Thema">Bitrate ohne Angabe</td><td data-label="Verhalten">DTS-HD und PCM tragen in MKV oft keine Rate; für die Schätzung gilt ein Erfahrungswert (DTS-HD 5.1 ≈ 3000, PCM ≈ 768 je Kanal) und wird mit „≈“ gekennzeichnet</td></tr></tbody></table></div>
+<h3 id="groessenrechnung">Größenrechnung</h3>
+<p>Die neue Dateigröße wird geschätzt als Dateigröße minus alte Tonbytes plus neue Tonbytes; die Tonbytes ergeben sich aus Bitrate × Laufzeit. Nach dem Lauf zeigt die Liste die tatsächlich geschriebene Größe.</p>
+<h3 id="ausgabe">Ausgabe</h3>
+<ul><li>Ohne Ausgabeordner liegt die neue Datei neben der Quelle.</li><li>Der Namenszusatz steht vor der Endung, Vorgabe <code> [slim]</code>.</li><li>Optional wandert die Quelldatei nach erfolgreichem Schreiben in den Papierkorb.</li></ul>
+<h3 id="einstellungen">Einstellungen</h3>
+<div class="table-wrap"><table><thead><tr><th>Karte</th><th>Inhalt</th></tr></thead><tbody><tr><td data-label="Karte">Erscheinungsbild</td><td data-label="Inhalt">System, Hell, Dunkel</td></tr><tr><td data-label="Karte">Akzentfarbe</td><td data-label="Inhalt">acht Vorgaben und eigene Farbe</td></tr><tr><td data-label="Karte">Ausgabe</td><td data-label="Inhalt">Ausgabeordner, Namenszusatz, Original in den Papierkorb</td></tr><tr><td data-label="Karte">Spurtitel</td><td data-label="Inhalt">Codec ersetzen, Rate anhängen oder Originaltitel unverändert</td></tr><tr><td data-label="Karte">Fenster</td><td data-label="Inhalt">Größe und Vorgaben</td></tr><tr><td data-label="Karte">Werkzeuge</td><td data-label="Inhalt">ffmpeg und ffprobe mit Status und Ordnerauswahl</td></tr><tr><td data-label="Karte">Über</td><td data-label="Inhalt">Version, Kurzbeschreibung, Hinweis</td></tr></tbody></table></div>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Zweck</th><th>Vergeben durch</th><th>Pflicht</th></tr></thead><tbody><tr><td data-label="Berechtigung">Dateizugriff auf gewählte Dateien und Ordner</td><td data-label="Zweck">Quellen lesen, Ergebnis schreiben</td><td data-label="Vergeben durch">macOS-Dateiauswahl (Open Panel) und Ziehen auf die Ablagefläche, kein Systemdialog</td><td data-label="Pflicht">ja</td></tr><tr><td data-label="Berechtigung">Keine weiteren</td><td data-label="Zweck">–</td><td data-label="Vergeben durch">–</td><td data-label="Pflicht">–</td></tr></tbody></table></div>
+<p>Die App nutzt kein Netzwerk, keine Kamera, kein Mikrofon, keine Eingabehilfen und keine Automatisierung. Sie ist mit dem Zertifikat „freundlicheGeste“ signiert.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Swift/SwiftUI, macOS 12 oder neuer, arm64.</li><li>ffmpeg und ffprobe werden über <code>/opt/homebrew/bin</code>, <code>/usr/local/bin</code>, <code>/usr/bin</code> oder einen in den Einstellungen gewählten Ordner gefunden.</li><li>Einstellungen liegen in den Systemeinstellungen der App (UserDefaults), das Protokoll nur im Fenster.</li></ul>
+    <p class="back"><a href="../../asl/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

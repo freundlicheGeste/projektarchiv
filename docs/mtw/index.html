@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mkv Tag Writer · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 13 · macOS</p>
+      <h1>Mkv Tag Writer</h1>
+      <p class="chapter-sub">macOS · Version 0.2.6 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/mtw.png" alt=""></span>
+  </header>
+  <div class="lead"><p>MkvTagWriter ist eine kleine macOS-App, die globale Tags in die Kopfzeile (Segment-Info) einer MKV-Datei schreibt. Damit lassen sich konvertierte Filmdateien dauerhaft markieren, etwa mit dem Preset und der HandBrake-Version, mit der sie erzeugt wurden. Die Tags bleiben beim Umbenennen und Verschieben der Datei erhalten und können von anderen Programmen wie <code>ffprobe</code> oder <code>mediainfo</code> ausgelesen werden. Gleichnamige Tags werden ersetzt, andere globale Tags und alle Track-Tags bleiben unangetastet. Nach dem Schreiben liest eine Kontrolllesung jeden Wert erneut und bestätigt ihn im Protokoll.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Globale Tags schreiben</strong> – schreibt Tags wie Preset, HandBrake-Version oder Datum in die Kopfzeile (Segment-Info) einer MKV-Datei.</li><li><strong>Tags lesen</strong> – zeigt die tatsächlich in der Datei stehenden globalen Tags an.</li><li><strong>Vorhandene Tags behalten</strong> – gleichnamige Tags werden ersetzt, andere globale Tags und alle Track-Tags bleiben unangetastet; alternativ werden alle globalen Tags ersetzt.</li><li><strong>Kontrolllesung</strong> – nach dem Schreiben liest die App die Tags erneut und bestätigt jeden Wert im Protokoll.</li><li><strong>Protokoll</strong> – Meldungen von <code>mkvextract</code> und <code>mkvpropedit</code> mit Zeitstempel.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.2.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.2.4</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li></ol><p class="more"><a href="../mtw/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../mtw/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../mtw/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../whs/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Watch History</span></a><a class="pager-next" href="../ffg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Forge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

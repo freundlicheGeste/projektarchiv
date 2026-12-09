@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Mirror – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../amr/index.html">App Mirror</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">App Mirror</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>App Mirror</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Neu einlesen</strong> (auch über Menü und ⌘R) – rescant Projekte, Outputs und den Installationsordner. Bleibt das Einlesen länger als 20 Sekunden ohne Ergebnis, zeigt die Tabelle statt des Endlos-Ladezeichens einen Hinweis auf eine vom System blockierte Ordnerfreigabe.</li><li><strong>Alle aktualisieren (n)</strong> – ersetzt nach Bestätigungsdialog alle veralteten bzw. fehlenden Apps auf einen Schlag:</li><li>laufende Instanzen der jeweiligen App in <code>/Applications/freundlicheGeste</code> werden beendet (SIGTERM, max. 3 s Warten),</li><li>Kopie <code>outputs/&lt;App&gt;.app</code> → <code>&lt;App&gt;.app.sync</code> per <code>ditto</code>,</li><li>Versionsnachprüfung der Kopie,</li><li>Austausch der alten App atomar via <code>replaceItemAt</code> (ohne Fenster, in dem keine App existiert) bzw. Verschieben, wenn noch keine installiert war,</li><li>Verifikation der installierten Version.</li><li><strong>Update-Abbruch</strong> – während des Updates wird der Button zum <strong>Abbrechen</strong>; bereits ersetzte Apps bleiben ersetzt, der Rest wird nicht angefasst.</li><li><strong>Abschlussmeldung</strong> – die Meldung (inkl. Fehlerursachen) bleibt in der Statuszeile, bis der Nutzer manuell neu einliest.</li><li><strong>Beenden</strong> – bei laufendem Update ist eine ausdrückliche Bestätigung erforderlich.</li><li><strong>Fremd-Apps</strong> – Apps in <code>/Applications/freundlicheGeste</code> ohne Projekt (z. B. Fremd-Apps) werden nur angezeigt und nie verändert.</li><li><strong>Automatisches Beenden</strong> – das Tool beendet sich automatisch beim Schließen des Fensters.</li><li><strong>Protokoll</strong> – alle Schritte (Einlesen, Ersetzen, Selbst-Update, Fehler) laufen mit Zeitstempel in ein Fensterprotokoll, das sich leeren lässt.</li><li><strong>Menüleiste</strong> – <code>Über AppMirror</code>, <code>Neu einlesen</code> (⌘R) und <code>Beenden</code> (⌘Q).</li><li><strong>Nachfrage beim Schließen</strong> – beim Schließen während einer laufenden Aktualisierung wird nachgefragt.</li></ul>
+<p><strong>Selbst-Aktualisieren</strong></p>
+<ul><li><strong>Eigene Tabelle</strong> – AppMirror erscheint nicht in der eigenen Tabelle und kann deshalb von <code>Alle aktualisieren</code> nie selbst ersetzt werden.</li><li><strong>Versionsvergleich</strong> – beim Start und nach <code>Neu einlesen</code> vergleicht AppMirror seine installierte Version mit <code>outputs/AppMirror.app</code>:</li><li>Neuer Build vorhanden → Popup <code>Neue AppMirror-Version verfügbar</code> mit <code>Installieren</code> (Ersetzen aus outputs wie bei anderen Apps, danach Start der neuen Version und Beenden der alten) oder <code>Später</code>.</li><li>Installierte Version aktuell, laufende Instanz aber veraltet → Popup <code>läuft aber noch als …</code> mit <code>Jetzt neu starten</code> oder <code>Später</code>.</li><li><strong>Manuell installieren</strong> – beides lässt sich weiterhin manuell machen: App schließen und <code>outputs/AppMirror.app</code> selbst nach <code>/Applications/freundlicheGeste</code> kopieren.</li></ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Standard</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Standard">System</td><td data-label="Beschreibung">Umschalter System / Hell / Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Standard">Blau (<code>2173ED</code>)</td><td data-label="Beschreibung">Presets sowie eigener Farbwähler</td></tr><tr><td data-label="Einstellung">Fenster</td><td data-label="Standard">Vorgaben</td><td data-label="Beschreibung">Breite, Höhe, Vorgaben und „Setzen“</td></tr><tr><td data-label="Einstellung">CodeLab-Ordner</td><td data-label="Standard"><code>~/Documents/CodeLab</code></td><td data-label="Beschreibung">Projektwurzel für die Suche</td></tr><tr><td data-label="Einstellung">Installationsordner</td><td data-label="Standard"><code>/Applications/freundlicheGeste</code></td><td data-label="Beschreibung">Ziel der Spiegelung</td></tr></tbody></table></div>
+<p>Alle Einstellungen liegen in den Systemeinstellungen der App (UserDefaults); die App legt keine eigene Konfigurationsdatei an.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Ordner „Dokumente“</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Standardpfad <code>~/Documents/CodeLab</code> lesen/schreiben</td><td data-label="Ohne Freigabe">Ohne Freigabe ist der Standardpfad nicht zugänglich</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<p><strong>Statuswerte</strong></p>
+<p>Der Status entsteht aus dem Vergleich der drei Versionsspalten (Quelle, Outputs, Installiert) plus einem Bytevergleich der ausführbaren Datei.</p>
+<div class="table-wrap"><table><thead><tr><th>Status</th><th>Bedeutung</th><th>Verhalten</th></tr></thead><tbody><tr><td data-label="Status"><code>aktuell</code></td><td data-label="Bedeutung">Installierte Version und outputs-Version sind gleich, die ausführbare Datei ist byte-identisch (Größe und Inhalt).</td><td data-label="Verhalten">Grün, keine Aktion nötig.</td></tr><tr><td data-label="Status"><code>veraltet: a → b</code></td><td data-label="Bedeutung">Die installierte App hat eine ältere Version als der Build in outputs; ein neuerer Stand liegt bereit.</td><td data-label="Verhalten">Orange, wird beim Aktualisieren ersetzt.</td></tr><tr><td data-label="Status"><code>nicht installiert</code></td><td data-label="Bedeutung">Die App fehlt in <code>/Applications/freundlicheGeste</code>, in outputs liegt aber ein Build.</td><td data-label="Verhalten">Rot, wird beim Aktualisieren installiert.</td></tr><tr><td data-label="Status"><code>Info.plist unlesbar</code></td><td data-label="Bedeutung">Die App ist im Installationsordner vorhanden, ihre <code>Info.plist</code> lässt sich aber nicht lesen – der Eintrag gilt als defekt.</td><td data-label="Verhalten">Rot, wird beim Aktualisieren ersetzt.</td></tr><tr><td data-label="Status"><code>Build verschieden</code></td><td data-label="Bedeutung">Beide Versionen sind gleich, die ausführbare Datei weicht aber ab: Die installierte App stammt aus einem anderen Build mit derselben Versionsnummer (typisch, wenn nach einer Code-Änderung die Version nicht erhöht wurde).</td><td data-label="Verhalten">Rot, wird beim Aktualisieren durch den outputs-Build ersetzt; danach steht der Status auf <code>aktuell</code>, ohne dass sich die Versionsnummer ändert.</td></tr><tr><td data-label="Status"><code>kein Build in outputs</code></td><td data-label="Bedeutung">Für das Projekt existiert eine Quell-<code>Info.plist</code>, in <code>outputs/</code> liegt aber keine App – es wurde noch nicht gebaut.</td><td data-label="Verhalten">Rot, AppMirror baut nichts selbst; der Build muss über <code>build-app.sh</code> des Projekts laufen.</td></tr><tr><td data-label="Status"><code>· Build nötig</code></td><td data-label="Bedeutung">Zusatz zur Zeile: Die Quellversion ist höher als die Version in outputs, der vorhandene Build ist also älter als der Quellstand.</td><td data-label="Verhalten">Orange, Hinweis auf einen ausstehenden Build; wird an den Hauptstatus angehängt.</td></tr><tr><td data-label="Status"><code>installiert neuer als outputs (x)</code></td><td data-label="Bedeutung">Die installierte App ist neuer als der Build in outputs – meist ein veraltetes <code>outputs/</code>-Verzeichnis.</td><td data-label="Verhalten">Orange, nur Anzeige, wird nie angefasst.</td></tr><tr><td data-label="Status"><code>ohne Projekt</code></td><td data-label="Bedeutung">Die App liegt in <code>/Applications/freundlicheGeste</code>, es gibt aber keinen passenden Projektordner (z. B. Fremd-App).</td><td data-label="Verhalten">Grau, nur Anzeige, wird nie verändert.</td></tr><tr><td data-label="Status"><code>· .sync-Rest</code></td><td data-label="Bedeutung">Zusatz zur Zeile: Neben der App liegt noch eine <code>&lt;App&gt;.app.sync</code>-Kopie, also der Rest einer abgebrochenen Aktualisierung.</td><td data-label="Verhalten">Wird an den Status angehängt; der Rest lässt sich gefahrlos löschen.</td></tr></tbody></table></div>
+<p>Farbsemantik: grün = aktuell, orange = veraltet/Build nötig, rot = fehlend/defekt/Build verschieden, grau = ohne Projekt.</p>
+<p><strong>Oberfläche</strong></p>
+<ul><li>Fenster im Referenzdesign von NfoTagCleaner (SwiftUI, helles/dunkles Design), oben Kopfzeile mit App-Icon, Titel und Umschalter <code>App</code> / <code>Einstellungen</code>.</li><li><strong>Übersicht</strong> – Tabelle (App | Quelle | Outputs | Installiert | Status | Aktion) mit farbigen Statuswerten; über den Button in der letzten Spalte lässt sich eine einzelne App direkt installieren/aktualisieren (anschließend mit Bestätigungsdialog), darunter das Protokoll und die Schaltflächen <code>Neu einlesen</code>/<code>Abbrechen</code> und <code>Alle aktualisieren</code>.</li></ul>
+<ul><li>Swift/SwiftUI/AppKit im Referenzaufbau von NfoTagCleaner: <code>Sources/app</code> (AppDelegate, AppState, ContentView), <code>Sources/core</code> (Modell und Logik), <code>Sources/ui</code> (Theme und Views) und <code>Sources/storage</code> (UserDefaults).</li><li>Versionsvergleich numerisch punktweise, Binärvergleich über Dateigröße und memory-mapped Byte-Gleichheit der ausführbaren Datei.</li><li>Alle UI-Texte deutsch, kein CLI-Modus, keine Konfigurationsdatei.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<p><code>/Applications/freundlicheGeste</code> gehört dem Benutzer – das Ersetzen funktioniert ohne Administrator-Prompt.</p>
+    <p class="back"><a href="../../amr/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

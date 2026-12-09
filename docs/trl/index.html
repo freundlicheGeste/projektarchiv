@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trail Tracker · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#android">Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 42 · Android</p>
+      <h1>Trail Tracker</h1>
+      <p class="chapter-sub">Android · Version 1.3.6 · seit August 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/trl.png" alt=""></span>
+  </header>
+  <div class="lead"><p>Android-App zur Verwaltung eigener GPS-Touren (Wandern, Radfahren, Spaziergänge), Package <code>de.freundlichegeste.trl</code>. Touren werden als GPX importiert – einzeln oder als Sammelauswahl – und dabei auf Dubletten geprüft. Auf der Karte (MapLibre, online oder offline über MBTILES) lassen sich die Touren anzeigen, in einer Liste mit Favoriten, alphabetischer Sortierung und Volltextsuche wiederfinden und in einer Detailansicht mit Distanz, Dauer, Höhenmetern, Geschwindigkeit und Höhenprofil auswerten; zwei Touren lassen sich direkt vergleichen. Wegpunkte und Notizen können erfasst und pro Wegpunkt-Typ eingefärbt werden. Touren lassen sich als GPX/PDF und Notizen als JSON/CSV exportieren, dazu stehen mehrere Designs inklusive Custom-Farben zur Wahl.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>GPX-Import</strong> – importiert einzelne Dateien oder eine Sammelauswahl mit Dublettenerkennung.</li><li><strong>Kartenansicht</strong> – MapLibre, online oder offline via MBTILES.</li><li><strong>Tourenliste</strong> – mit Favoriten, alphabetischer Sortierung und Volltextsuche.</li><li><strong>Detailansicht</strong> – mit Statistiken (Distanz, Dauer, Höhenmeter, Geschwindigkeit), Höhenprofil und Vergleich zweier Touren.</li><li><strong>Wegpunkte und Notizen</strong> – optional pro Wegpunkt-Typ einfärbbar.</li><li><strong>Export</strong> – von Touren als GPX/PDF und Notizen als JSON/CSV.</li><li><strong>Designs</strong> – mehrere Designs inkl. Custom-Farben.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.3.6</span><span class="date">26.09.2026</span><span class="change">Splash-Icon nutzt natives Attribut (ab Android 12 wirksam) und wird in den Schutzkreis des Systems (2/3 der Icon-Box) skaliert – kein blauer Kasten, kein Beschnitt</span></li><li><span class="version">1.3.5</span><span class="date">26.09.2026</span><span class="change">Splash-Screen-Icon zeigt künftig die unveränderte Quell-PNG aus resources/; iconColor gilt nur noch für den Launcher-Hintergrund</span></li><li><span class="version">1.3.4</span><span class="date">26.09.2026</span><span class="change">Build-Skript: bei Signatur-Konflikt wird nicht mehr automatisch deinstalliert – App-Daten bleiben erhalten</span></li></ol><p class="more"><a href="../trl/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../trl/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../trl/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../uno/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Kartenspiel</span></a><a class="pager-next" href="../kla/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Kleinanzeigen</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

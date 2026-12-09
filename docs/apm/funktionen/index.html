@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Manager – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../apm/index.html">App Manager</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">App Manager</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>App Manager</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Tab-Register Android / GUI / Konsole / macOS / Rust / Windows</strong> – zeigt alle Projekte der jeweiligen Plattform alphabetisch sortiert (GUI-Tab: Avalonia-Projekte aus <code>work/gui-*</code>, Rust-Tab: Rust-Projekte aus <code>work/rst-*</code>)</li><li><strong>Ordner durchsuchen</strong> – durchsucht einen wählbaren Ordner (Default: CodeLab-Root) nach Android-Projekten (<code>work/android-*/build-apk.sh</code>), GUI-Projekten (<code>work/gui-*/build-app.sh</code>), Konsolen-Projekten (<code>work/con-*/build-app.sh</code>), macOS-Projekten (<code>work/mac-*/build-app.sh</code>), Rust-Projekten (<code>work/rst-*/build-app.sh</code>) und Windows-Projekten (<code>work/win-*/build-app.sh</code>); bleibt das Einlesen länger als 20 Sekunden ohne Ergebnis, erscheint statt des Endlos-Ladezeichens ein Hinweis auf eine vom System blockierte Ordnerfreigabe.</li><li><strong>Oberfläche</strong> – SwiftUI-Oberfläche nach der ntc-Referenz; Umschalter <strong>App | Einstellungen</strong> am oberen Rand; Menü nur mit „Über AppManager", „Aktualisieren" (⌘R) und „Beenden" (⌘Q); gedämpftes helles Theme.</li><li><strong>Einstellungen</strong> – als Karten: <strong>Erscheinungsbild</strong> (System / Hell / Dunkel), <strong>Akzentfarbe</strong> (acht Vorgaben + eigener Farbwähler, gilt für Schaltflächen und Hervorhebungen), <strong>Ordner</strong> (Standardordner), <strong>Protokollbereich</strong>, <strong>Aktiver Reiter beim Start</strong>, <strong>Fenster</strong> (Breite, Höhe, Vorgaben und „Setzen“) und <strong>Über</strong> (Version + Kurzbeschreibung).</li><li><strong>Kachel-Raster</strong> – responsiv: so viele Spalten wie Platz haben, alle Kacheln einer Reihe bündig.</li><li><strong>Kopfbereich</strong> – Projektpfad + Anzahl gefundener Projekte, Geräte-Pill mit Verbindungsstatus (aktualisiert sich alle 15 Sekunden automatisch; unterscheidet „offline" und „wartet auf Freigabe am Gerät"), Ordner- und Aktualisieren-Button.</li><li><strong>Leere Tabs</strong> – zeigen einen Hinweis („Keine Android-/GUI-/Konsolen-/macOS-/Rust-/Windows-Projekte gefunden").</li><li><strong>App-Kachel</strong> – je App Icon, Versions-Badge und Status-Badge („aktuell" grün, „Code" orange, „Kein APK"/„Keine App"/„Kein Build" rot), Paketname bzw. Bundle-ID; zwei ausgerichtete Infospalten: „Gebaut / Code" über „Debug / Release" (macOS-Kacheln „App / macOS", Konsole „macOS / Windows", Windows „EXE / Framework", GUI „App / Windows", Rust „Binär / Edition").</li><li><strong>Aktionen je App</strong> – erscheinen auf Klick auf die Kachel: <strong>Bauen (orange)</strong> = <code>./build-apk.sh</code> bzw. <code>./build-app.sh</code>, <strong>Senden (grün)</strong> = <code>adb install -r</code> (nur Android; bei mehreren Geräten erscheint eine Geräteauswahl), <strong>Info (blau)</strong> = Versions-/SDK-Infos ins Protokoll, <strong>Backup</strong> = Junk-Dateien (build/.gradle/dist/target/__pycache__/.DS_Store) mit Vorschau und Bestätigung löschen, dann ZIP-Backup nach <code>ProjektBackups/</code> (neben dem Projektordner) erstellen; erneuter Klick blendet die Aktionen wieder aus.</li><li><strong>Protokoll</strong> – Live-Build-/Installations-Protokoll im unteren Bereich; solange ein Job läuft, erscheint ein <strong>Abbrechen</strong>-Button neben dem Spinner, der laufende Prozesse beendet; der Button <strong>Protokoll einblenden/ausblenden</strong> in der Fußleiste klappt den Protokollbereich ein und aus.</li><li><strong>Weitere Einstellungen</strong> – die Karten <strong>Protokollbereich</strong> (legt fest, ob das Protokoll beim Öffnen „Sichtbar“ oder „Ausgeblendet“ ist – der Fußleisten-Button schaltet unabhängig davon) und <strong>Aktiver Reiter beim Start</strong> (Android / GUI / Konsole / macOS / Rust / Windows, Default macOS).</li><li><strong>Übersicht</strong> – in der Fußleiste zeigt eine formatierte Projektübersicht aller Apps (Android + GUI + Konsole + macOS + Rust + Windows) mit Versions-, SDK- und Bundle-ID-Informationen und bietet einen Button zum Speichern als Markdown</li><li><strong>Textbefehle</strong> – im Textfeld (⌘X/⌘C/⌘V/⌘A/⌘Z/⌘⇧Z) funktionieren ohne Menüeintrag, Klick außerhalb beendet die Texteingabe.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Ordner „Dokumente“</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Backup-Ordner unter <code>~/Documents/CodeLab</code> anlegen/lesen</td><td data-label="Ohne Freigabe">Ohne Freigabe lassen sich Backups nicht in diesem Standardordner ablegen</td></tr></tbody></table></div>
+    <p class="back"><a href="../../apm/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

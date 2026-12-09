@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coord Saver – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../crd/index.html">Coord Saver</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Coord Saver</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">GTA V</p>
+      <h1>Coord Saver</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Koordinatenanzeige</strong> – zeigt dauerhaft X, Y, Z und die Richtung der Spielfigur oben links im Bild, ein- und ausschaltbar über die INI.</li><li><strong>Namensfenster per F5</strong> – öffnet ein abgedunkeltes Eingabefeld mit den Koordinaten der aktuellen Position; die Spielfigur wird während der Eingabe nicht gesteuert.</li><li><strong>Speichern mit Enter</strong> – schreibt Name, Koordinaten, Richtung und Zeitstempel als neue Zeile in die Textdatei; die Datei wird angelegt, falls sie noch nicht existiert.</li><li><strong>Koordinatenliste per Shift+F5</strong> – lädt die gespeicherten Punkte aus der Textdatei und zeigt sie als auswählbare Liste mit Name, Koordinaten und Richtung.</li><li><strong>Teleport mit Enter</strong> – springt zur ausgewählten Position und setzt die Spielfigur sauber auf den Boden; sitzt sie in einem Fahrzeug, wird das Fahrzeug mit versetzt und aufgesetzt, sofern <code>TeleportWithVehicle</code> aktiv ist. Liegt das Ziel in einem Innenraum, bleibt das Fahrzeug mit einem Hinweis in der Liste zurück.</li><li><strong>Abbrechen mit Esc</strong> – schließt das Fenster oder die Liste, ohne etwas zu speichern, und öffnet dabei nicht das Pause-Menü.</li><li><strong>Freie Tastenzuordnung</strong> – die Öffnungstaste wird in der INI festgelegt (z. B. <code>F5</code>, <code>F6</code>, <code>Insert</code>).</li><li><strong>Freier Zielpfad</strong> – Ordner und Dateiname der Textdatei stehen in der INI; relative Pfade beziehen sich auf den GTA-V-Spielordner.</li><li><strong>Nachfassen fehlender INI-Schlüssel</strong> – eine vorhandene INI aus einer älteren Version wird beim Start automatisch um fehlende Schlüssel ergänzt, ohne eigene Kommentare zu verändern.</li><li><strong>Protokoll</strong> – Hinweise und Fehler beim Laden der INI oder beim Schreiben der Datei landen in <code>CoordSaver.log</code> neben der DLL.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Taste</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Taste">F5 (änderbar)</td><td data-label="Wirkung">Namensfenster öffnen bzw. ohne Speichern schließen</td></tr><tr><td data-label="Taste">Shift + F5 (änderbar)</td><td data-label="Wirkung">Liste der gespeicherten Koordinaten öffnen bzw. schließen</td></tr><tr><td data-label="Taste">Enter</td><td data-label="Wirkung">im Namensfenster speichern; in der Liste zur ausgewählten Position teleportieren</td></tr><tr><td data-label="Taste">Pfeil hoch/runter</td><td data-label="Wirkung">Auswahl in der Liste bewegen</td></tr><tr><td data-label="Taste">Bild hoch/runter, Pos1, Ende</td><td data-label="Wirkung">in der Liste seitenweise bzw. an den Anfang oder ans Ende springen</td></tr><tr><td data-label="Taste">Esc</td><td data-label="Wirkung">Eingabe oder Liste verwerfen und schließen</td></tr><tr><td data-label="Taste">Backspace</td><td data-label="Wirkung">letztes Zeichen im Namensfenster löschen</td></tr></tbody></table></div>
+<p>Während Namensfenster oder Liste offen sind, sind die Spielsteuerung und die Maus deaktiviert. Der Name darf bis zu 60 Zeichen lang sein; Umlaute und ß werden über die aktuelle Tastaturbelegung übernommen. Leere Namen werden nicht gespeichert, stattdessen erscheint ein Hinweis. Ist die Textdatei leer oder fehlt sie, meldet die Liste „Keine gespeicherten Koordinaten gefunden“.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<p>Alle Einstellungen stehen in <code>CoordSaver.ini</code> im <code>scripts</code>-Ordner von GTA V. Die Datei wird beim ersten Start automatisch mit Standardwerten angelegt. Werte in der Spalte „Standard“ gelten, wenn der Schlüssel fehlt oder leer ist.</p>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Einstellung"><code>ToggleKey</code></td><td data-label="Standard"><code>F5</code></td><td data-label="Bedeutung">Taste zum Öffnen des Namensfensters und – zusammen mit Shift – der Koordinatenliste; <code>None</code> schaltet beides ab</td></tr><tr><td data-label="Einstellung"><code>ShowCoordinates</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung">Koordinatenanzeige oben links ein- oder ausblenden</td></tr><tr><td data-label="Einstellung"><code>OutputFolder</code></td><td data-label="Standard"><code>.</code></td><td data-label="Bedeutung">Zielordner der Textdatei; <code>.</code> ist der Spielordner, relative Pfade beziehen sich darauf, absolute Pfade und Umgebungsvariablen wie <code>%USERPROFILE%</code> sind erlaubt</td></tr><tr><td data-label="Einstellung"><code>OutputFileName</code></td><td data-label="Standard"><code>coordinates.txt</code></td><td data-label="Bedeutung">Dateiname der Textdatei</td></tr><tr><td data-label="Einstellung"><code>TeleportWithVehicle</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung">Fahrzeug beim Teleport mitnehmen (<code>true</code>) oder die Spielfigur immer ohne Fahrzeug teleportieren (<code>false</code>)</td></tr></tbody></table></div>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<h3 id="abschnitt-allgemein">Abschnitt [Allgemein]</h3>
+<ul><li><code>ToggleKey</code> – Name einer Windows-Taste, z. B. <code>F5</code>, <code>F6</code>, <code>F7</code>, <code>Insert</code>, <code>Home</code> oder <code>None</code>.</li></ul>
+<h3 id="abschnitt-anzeige">Abschnitt [Anzeige]</h3>
+<ul><li><code>ShowCoordinates</code> – <code>true</code> oder <code>false</code> (auch <code>1</code>/<code>0</code>, <code>ja</code>/<code>nein</code>).</li></ul>
+<h3 id="abschnitt-ausgabe">Abschnitt [Ausgabe]</h3>
+<ul><li><code>OutputFolder</code> – Zielordner, relativ zum Spielordner oder absolut.</li><li><code>OutputFileName</code> – Name der Textdatei; ungültige Zeichen werden durch <code>_</code> ersetzt.</li></ul>
+<h3 id="abschnitt-teleport">Abschnitt [Teleport]</h3>
+<ul><li><code>TeleportWithVehicle</code> – <code>true</code> nimmt ein Fahrzeug mit, in dem die Spielfigur sitzt; <code>false</code> teleportiert immer ohne Fahrzeug. In einem erkannten Innenraum bleibt das Fahrzeug unabhängig davon zurück.</li></ul>
+<p>Fehlt ein Schlüssel, ergänzt der Mod ihn beim nächsten Start an der passenden Stelle und schreibt dazu eine Zeile ins Protokoll. Ein zweiter Start ändert die Datei nicht mehr.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>GTA V (Story-Modus) auf Windows – Legacy oder Enhanced.</li><li>ScriptHookV passend zur installierten GTA-V-Version.</li><li>ScriptHookVDotNet 3.6.0 (<code>ScriptHookVDotNet.asi</code>, <code>ScriptHookVDotNet3.dll</code>, <code>ScriptHookVDotNet.ini</code>) für die Legacy-Version.</li><li>Alternativ ScriptHookVDotNet Enhanced 1.1.0.6 oder neuer (<code>ScriptHookVDotNet.asi</code>, <code>ScriptHookVDotNet2.dll</code>, <code>ScriptHookVDotNet3.dll</code>, <code>ScriptHookVDotNet.ini</code>, <code>MinHook.x64.dll</code>) für Legacy und Enhanced.</li><li>.NET Framework 4.8 (in Windows 10 und Windows 11 enthalten).</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Der Mod läuft im Spielprozess und schreibt nur in den in der INI angegebenen Ordner.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>C#-Klassenbibliothek für .NET Framework 4.8, geladen von ScriptHookVDotNet 3.</li><li>Anzeige, Namensfenster und Koordinatenliste werden mit <code>GTA.UI.ContainerElement</code> und <code>GTA.UI.TextElement</code> gezeichnet; die Positionen skalieren mit der Bildschirmbreite.</li><li>Die Tastatureingabe wird über <code>ToUnicodeEx</code> der aktuellen Windows-Tastaturbelegung übersetzt, damit auch ä, ö, ü und ß funktionieren.</li><li>Der Teleport bestimmt die Bodenhöhe über <code>World.GetGroundHeight</code>, setzt die Spielfigur leicht darüber ab und nullt die Geschwindigkeit; sitzt die Figur in einem Fahrzeug, versetzt <code>SET_PED_COORDS_KEEP_VEHICLE</code> Figur und Fahrzeug gemeinsam, danach werden Richtung und Aufsetzen (<code>Vehicle.PlaceOnGround</code>) gesetzt. Liegt das Ziel laut <code>GET_INTERIOR_AT_COORDS</code> in einem Innenraum oder ist <code>TeleportWithVehicle</code> aus, wird nur die Spielfigur versetzt und das Fahrzeug bleibt am alten Ort.</li><li>Esc schließt Namensfenster und Liste; die Pause-Steuerung (<code>FrontendPause</code>, <code>FrontendPauseAlternate</code>) wird dabei kurz blockiert und ein bereits geöffnetes Pause-Menü über <code>SET_PAUSE_MENU_ACTIVE</code> geschlossen.</li><li>Die Textdatei wird als UTF-8 mit BOM geschrieben, tabgetrennt und mit einer Kopfzeile versehen; neue Einträge werden angehängt, bestehende nie verändert. Der Zeitstempel hat das Format <code>yyyy-mm-dd hh:mm:ss</code>.</li><li>Die Build-Referenz <code>ScriptHookVDotNet3.dll</code> liegt unter <code>work/win-crd/lib</code> und wird nicht mit ausgeliefert.</li><li>Version und Metadaten stehen ausschließlich in <code>CoordSaver.csproj</code>.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>CoordSaver (crd)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── work/
+│   └── win-crd/
+│       ├── CoordSaver.csproj
+│       ├── build-app.sh
+│       ├── lib/
+│       │   └── ScriptHookVDotNet3.dll
+│       └── Sources/
+│           ├── Main.cs
+│           ├── ModSettings.cs
+│           ├── IniFile.cs
+│           ├── CoordinateEntry.cs
+│           ├── CoordinateStore.cs
+│           ├── KeyboardText.cs
+│           ├── Overlay.cs
+│           ├── Teleporter.cs
+│           └── ModLog.cs
+└── outputs/
+    ├── CoordSaver.dll
+    └── CoordSaver - Installation.txt</code></pre>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<p><code>coordinates.txt</code> im GTA-V-Spielordner:</p>
+<pre><code># CoordSaver – gespeicherte Koordinaten
+# Name    X    Y    Z    Richtung    Gespeichert
+Häuser östlich    123.46    -234.57    12.35    350.0    2026-11-28 22:45:10
+Werkstatt Tor    -1043.21    -2745.68    21.36    87.5    2026-11-28 22:47:02</code></pre>
+<p>Die Spalten sind durch Tabulatoren getrennt; die Kopfzeile wird nur angelegt, wenn die Datei neu oder leer ist. Ältere Dateien mit der bisherigen Kopfzeile und dem bisherigen Datumsformat lassen sich weiterhin laden; neue Zeilen werden im aktuellen Format angehängt.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Beim ersten Start entstehen <code>CoordSaver.ini</code> und bei Bedarf <code>CoordSaver.log</code> im <code>scripts</code>-Ordner.</li><li>Wird der Zielordner in der INI geändert, legt der Mod ihn beim ersten Speichern an.</li><li>Die Koordinatenliste wird bei jedem Öffnen neu aus der Textdatei gelesen; manuelle Ergänzungen oder Löschungen sind damit sofort sichtbar.</li><li>Die Taste aus der INI gilt global im Spiel; ist sie gleichzeitig eine Spieltaste, wird diese während des offenen Fensters unterdrückt.</li><li>Der Mod speichert nur im Story-Modus zuverlässig; in GTA Online ist ScriptHookV gesperrt.</li><li>Für GTA V Enhanced läuft der Mod über ScriptHookVDotNet Enhanced; die DLL ist gegen die v3-API von ScriptHookVDotNet 3.6 gebaut und funktioniert mit beiden Varianten.</li></ul>
+    <p class="back"><a href="../../crd/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

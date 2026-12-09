@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../ptf/index.html">Portfolio</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Portfolio</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#struktur">Struktur</a></li><li><a href="#wartung-erweiterung">Wartung &amp; Erweiterung</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Web</p>
+      <h1>Portfolio</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Projektgalerie</strong> – stellt alle Projekte des Projektordners vor.</li><li><strong>Leistungen und Preise</strong> – erklärt Leistungen, Zahlungsmodelle und Support-Pakete.</li><li><strong>Kontaktformular</strong> – Formspree-Endpunkt mit automatischem <code>mailto:</code>-Fallback.</li><li><strong>Theme-Umschaltung</strong> – Hell/Dunkel über <code>localStorage</code> und <code>prefers-color-scheme</code>.</li><li><strong>Suche und Filter</strong> – filtert die Projektgalerie und öffnet Projekt-Details als Modal.</li><li><strong>App-Icons</strong> – werden beim Bauen automatisch aus den Projektordnern übernommen.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<p>Reines HTML/CSS/JavaScript ohne Framework und ohne externe Abhängigkeiten. Die Theme-Umschaltung hell/dunkel nutzt <code>localStorage</code> und <code>prefers-color-scheme</code>.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Header, Footer, Navigation und Theme liegen zentral in <code>assets/js/layout.js</code>; die Projektdaten in <code>assets/js/projects.js</code>.</li><li>Fehlt einem Projekt ein Icon, erscheint automatisch ein Buchstaben-Platzhalter.</li><li>Ohne eingetragenen Formspree-Endpunkt greift das Kontaktformular auf den <code>mailto:</code>-Fallback zurück.</li></ul>
+<h2 id="struktur">Struktur</h2>
+<pre><code>Portfolio (ptf)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── work/web-ptf/
+│   ├── build-web.sh          # baut nach outputs/website/
+│   └── site/                 # Quellcode der Website
+│       ├── index.html        # Startseite
+│       ├── projekte.html     # Projektgalerie
+│       ├── preise.html       # Zahlungsmodelle &amp; Lizenzen
+│       ├── support.html      # Support- &amp; Wartungspakete
+│       ├── ueber-mich.html   # Profil, Skills, Technologien
+│       ├── kontakt.html      # Kontaktformular
+│       ├── impressum.html
+│       ├── datenschutz.html
+│       └── assets/
+│           ├── css/style.css
+│           ├── js/layout.js  # Header, Footer, Navigation, Theme (Single Source)
+│           ├── js/projects.js# Daten aller Projekte (Single Source)
+│           ├── js/main.js    # Reveal, Filter, Suche, Modals, Formular
+│           └── img/apps/     # App-Icons (vom build-web.sh erzeugt)
+└── outputs/website/          # deploy-fertige Website</code></pre>
+<h2 id="wartung-erweiterung">Wartung &amp; Erweiterung</h2>
+<ul><li><strong>Neue Seite:</strong> Datei in <code>site/</code> anlegen und den Eintrag in <code>NAV</code> in <code>assets/js/layout.js</code> ergänzen – Header und Footer erscheinen überall automatisch.</li><li><strong>Neues Projekt:</strong> Ein Objekt in <code>assets/js/projects.js</code> ergänzen. Das Icon wird von <code>build-web.sh</code> automatisch aus <code>resources/&lt;code&gt;_icon.png</code> des Projekts kopiert (ohne Icon erscheint automatisch ein Buchstaben-Platzhalter).</li><li><strong>Design:</strong> Alle Farben, Radien und Abstände liegen als CSS-Variablen in <code>assets/css/style.css</code> (hell/dunkel getrennt).</li><li><strong>Kontaktformular:</strong> Formspree-Endpunkt in <code>kontakt.html</code> eintragen (<code>action="https://formspree.io/f/DEINE_ID"</code>); ohne Endpunkt greift automatisch der <code>mailto:</code>-Fallback.</li></ul>
+    <p class="back"><a href="../../ptf/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

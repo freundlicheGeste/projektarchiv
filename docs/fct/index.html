@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Catalog · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#win">Windows und .NET</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 64 · Windows und .NET</p>
+      <h1>Film Catalog</h1>
+      <p class="chapter-sub">Windows und .NET · Version 0.0.2 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/fct.png" alt=""></span>
+  </header>
+  <div class="lead"><p>FilmCatalog ist eine Konsolen-App (.NET 8), die für einen Filmordner eine Textdatei mit der Filmreihenfolge nach Jahr erzeugt – optional mit Vollständigkeitsprüfung gegen Wikidata, wobei fehlende Filme in der Datei aufgelistet werden. Sie liest die Unterverzeichnisse eines Filmordners wie <code>COLLECTION Arnold Schwarzenegger</code>, ermittelt Titel, Originaltitel und Jahr aus der <code>movie.nfo</code> bzw. aus dem Ordnernamen und sortiert die Filme nach Jahr. Das Ergebnis schreibt sie als <code>Filmreihenfolge nach Jahr.txt</code> in den Filmordner. Beim Vergleich mit Wikidata werden die Filme eines Darstellers oder einer Filmreihe abgefragt und mit den Ordnern abgeglichen; was fehlt, steht im Abschnitt <code>Nicht in der Collection</code>. Der Vergleich ist abschaltbar (<code>--ohne-wikipedia</code>), dann entsteht nur die sortierte Liste.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ablauf</strong> – prüft den Ordner (unter macOS wird die NAS-Freigabe bei Bedarf automatisch eingehängt), liest jedes Unterverzeichnis als Filmordner und schreibt die TXT-Datei.</li><li>Jahr aus <code>&lt;year&gt;</code>, sonst <code>(&lt;Jahr&gt;)</code> am Ende des Ordnernamens; Originaltitel aus <code>&lt;originaltitle&gt;</code>; Kinostart aus <code>&lt;releasedate&gt;</code> bzw. <code>&lt;premiered&gt;</code>.</li><li>Sortierung: Jahr, bei gleichem Jahr der Kinostart, sonst der Ordnername.</li><li>Abweichungen zwischen Ordnernamen-Jahr und <code>movie.nfo</code> werden als <code>HINWEIS:</code> gemeldet, die Sortierung folgt der <code>movie.nfo</code>.</li><li><strong>Wikidata-Vergleich</strong> – Suchbegriff → Entität, Filme des Darstellers bzw. der Reihe, deutsche Titel aus der deutschen Wikipedia; fehlende Filme erscheinen im Abschnitt <code>Nicht in der Collection</code>.</li><li><strong>Vergleichsdiagnose (<code>--diagnose</code>)</strong> – die Datei <code>Vergleichsdiagnose.txt</code> im Filmordner zeigt jede Zuordnung einzeln: welchem Ordner welches Wikidata-Objekt zugeordnet wurde (<code>=&gt; Q-ID</code>) und welche Einträge der Vergleichsquelle ohne Treffer bleiben (<code>=&gt; –</code>); so lässt sich nachvollziehen, warum ein Film als fehlend gilt.</li><li><strong>Sortierte Liste</strong> – mit <code>--ohne-wikipedia</code> entsteht nur die Liste nach Jahr, ohne Vollständigkeitsvergleich.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.2</span><span class="date">10.10.2026</span><span class="change">Neue Option --diagnose schreibt Vergleichsdiagnose.txt (Ordner- und Wikidata-Zuordnung), zweistufiger Titelabgleich (exakte Treffer zuerst, danach Ähnlichkeit) mit festgelegter Reihenfolge, Schwelle für die Titelähnlichkeit von 0,86 auf 86 Prozent korrigiert, automatische Wiederholung mit Wartezeit bei HTTP 429 (Wikidata-Rate-Limit), Wikidata-Suche zuerst auf Deutsch und danach auf Englisch, Kandidatenreihenfolge passend zum Vergleichstyp (Filmreihe vor Franchise, Schauspieler vor anderen Personen), Ausnahmen achten auf das Jahr und ausgeschlossene Filme erscheinen nicht mehr als fehlend, Titelabgleich behandelt römische Ziffern wie Ziffern (Rocky II = Rocky 2), damit Bestandteile aus dem Ordner und aus Wikidata nicht doppelt als fehlend erscheinen, Sammlungsnamen in der TXT-Datei ohne COLLECTION-Präfix, Kompilierfehler bei der Datumserkennung behoben</span></li><li><span class="version">0.0.1</span><span class="date">10.10.2026</span><span class="change">Erstversion: erzeugt eine Filmreihenfolge nach Jahr für einen Filmordner (movie.nfo + Ordnernamen), sortiert nach Jahr und Kinostart, optionaler Vollständigkeitsvergleich über Wikidata (Besetzung oder Filmreihe), Zuordnung in Sammlungen.txt, Ausnahmen pro Sammlung, Schreiben der TXT-Datei in den Filmordner</span></li></ol><p class="more"><a href="../fct/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fct/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fct/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../qnt/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Quick Notes</span></a><a class="pager-next" href="../cdk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Color Deck</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

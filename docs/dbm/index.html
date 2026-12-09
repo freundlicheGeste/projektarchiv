@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Beam · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#cross">Mac und Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 52 · Mac und Android</p>
+      <h1>Data Beam</h1>
+      <p class="chapter-sub">Mac und Android · Version 1.4.4 · seit September 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/dbm.png" alt=""></span>
+  </header>
+  <div class="lead"><p>DataBeam ist eine Cross-Platform-App zum drahtlosen Senden und Empfangen von Dateien und Ordnern über das lokale Netzwerk – ähnlich wie AirDrop, aber plattformübergreifend für Android, macOS und Windows. Kein Internet, kein Server, keine Datenabgabe: Die Übertragung erfolgt direkt zwischen den Geräten. Andere DataBeam-Geräte erscheinen automatisch per UDP-Broadcast, die Übertragung selbst läuft TLS-verschlüsselt über HTTPS. Drei Modi regeln die Zustimmung des Empfängers: Bestätigung, Quick Send oder ein vierstelliger PIN. Zielordner, Ports, Alias und Kollisionsbehandlung lassen sich in den Einstellungen anpassen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Automatische Geräteerkennung</strong> – Andere DataBeam-Geräte im Netzwerk werden automatisch per UDP-Broadcast angezeigt.</li><li><strong>TLS-Verschlüsselung</strong> – Alle HTTP-Verbindungen sind TLS-verschlüsselt. Jedes Gerät erzeugt beim Start ein selbstsigniertes Zertifikat; der SHA-256-Fingerprint wird im Discovery-Broadcast mitgesendet.</li><li><strong>Dateien &amp; Ordner senden</strong> – Wähle beliebige Dateien oder Ordner aus und sende sie per Tipp auf das Zielgerät.</li><li><strong>Drei Übertragungsmodi:</strong></li><li><strong>Bestätigung</strong> (Standard) – Empfänger muss jede Übertragung freigeben.</li><li><strong>Quick Send</strong> – Senden ohne Nachfrage beim Empfänger.</li><li><strong>PIN</strong> – Sender gibt einen 4-stelligen Code ein; Empfänger akzeptiert automatisch.</li><li><strong>Konfigurierbarer Zielordner</strong> – Standard: <code>Downloads/SND</code> (optional änderbar).</li><li><strong>Alias-Name</strong> – Optional eigener Name, der auf anderen Geräten angezeigt wird.</li><li><strong>PIN-Code</strong> – Bei App-Start wird automatisch ein zufälliger 4-stelliger PIN generiert; optional eigener Code einstellbar.</li><li><strong>Kollisionsbehandlung</strong> – Bei bestehenden Dateien: Umbenennen, Überschreiben oder Überspringen; Konfiguration als Modus oder Einzelfall-Abfrage.</li><li><strong>Konfigurierbare Ports</strong> – HTTPS- und Discovery-Port in den Einstellungen änderbar (Defaults: 48765/48766).</li><li><strong>Moderne UI</strong> – Dark-Theme mit Glasoptik-Elementen und sanften Animationen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.4.4</span><span class="date">11.10.2026</span><span class="change">Windows/macOS: TLS-Fix – die Extended-Key-Usage-Extension des Zertifikats wurde leer erzeugt, dadurch konnte das andere Gerät keine Verbindung aufbauen (Mac→Windows schlug mit „SSL connection could not be established" fehl); EKU wird jetzt korrekt kodiert und fehlerhafte Zertifikate beim Start automatisch neu erzeugt; Fingerprint in der INI folgt automatisch dem aktuellen Zertifikat</span></li><li><span class="version">1.4.3</span><span class="date">10.10.2026</span><span class="change">Windows/macOS: Empfangsdialog erscheint jetzt immer (automatischer Tab-Wechsel); TLS 1.2; Zertifikat aus P12 statt Windows-Store; TLS-Fingerprint-Logging; alle Icons als SVG; UI: Reiter gleichmäßig, ComboBox-Akzentfarbe, ToggleSwitch ThemeFarbe, Geräte-Icons zentriert, PIN-Icon SVG; Systemvoraussetzungen in Beschreibung.md</span></li><li><span class="version">1.4.2</span><span class="date">10.10.2026</span><span class="change">Windows/macOS: Single-EXE wiederhergestellt; app.manifest mit type="win32" und 4-teiliger assemblyIdentity-Version (behebt „side by side configuration is incorrect" 0x800736B3)</span></li></ol><p class="more"><a href="../dbm/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dbm/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dbm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../tpm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Tapo Monitor</span></a><a class="pager-next" href="../jlu/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Jellyfin Library Updater</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blu Ray Builder – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../brb/index.html">Blu Ray Builder</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Blu Ray Builder</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Blu Ray Builder</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Quellprüfung</strong> – liest Dauer, Bildformat, Bildrate, Spuren, Sprachen, Kapitel und Datenmengen über MKVToolNix und ffprobe.</li><li><strong>Flag-Übernahme</strong> – eine als Standard markierte Tonspur wird zur Startspur der Disc; Untertitelspuren lassen sich je Spur auf „Aus“, „Standard“ oder „Forced“ stellen.</li><li><strong>Forced-Untertitel</strong> – „Forced“ setzt im tsMuxeR-Meta-File <code>default=forced</code>, „Standard“ setzt <code>default=all</code>. Der Player blendet Forced-Spuren auch bei ausgeschalteten Untertiteln ein.</li><li><strong>Duplikaterkennung</strong> – DTS-Core-Spuren, deren Inhalt bereits im DTS-HD-MA-Track steckt, werden per Bitstromvergleich erkannt und abgewählt.</li><li><strong>Platzrechnung</strong> – rechnet aus der eingegebenen Zielgröße, den Tonspuren und Untertiteln die mögliche Bildbitrate aus. Was eingegeben ist, gilt: kein pauschaler Abzug, der gemessene m2ts-Überhang von 5,6 % (192-Byte-Pakete samt 4 Byte Kopf, PES- und Füllbytes) wird nur dort gerechnet, wo er hingehört – beim Weg von der Elementarspur zur fertigen Paketierung. Die Vorgaben BD25 und BD50 lassen 1 GB Reserve; die Karte zeigt Ziel und Ergebnis binär (GiB) und dezimal (GB) sowie den Platz, der auf BD25 und BD50 frei bleibt.</li><li><strong>Reserve-Anzeige</strong> – nennt für beide Rohlinge den freien Platz zur aktuellen Einstellung (rot, wenn die Einstellung nicht mehr passt) und zusätzlich die Maximalwerte ohne Reserve (23.835 MB für BD25, 47.701 MB für BD50).</li><li><strong>Neukodierung</strong> – kodiert bei Bedarf zweistufig mit H.264 (Blu-ray-kompatibel, GOP 1 s, VBV) und behält Interlacing bei.</li><li><strong>Authoring</strong> – erzeugt mit tsMuxeR die Blu-ray-Struktur (BDMV-Ordner) mit Startspur, Kapitelmarken und Disc-Label.</li><li><strong>Disc-Name</strong> – schreibt den gewählten Namen in die UDF-Beschreibungen des Abbilds (PVD, IUVD, LVD, FSD samt Reserve-Kopie, mit Tag-Prüfsumme und CRC). MakeMKV und macOS zeigen ihn als Datenträger-Namen.</li><li><strong>Disc-Titel</strong> – legt <code>BDMV/META/DL/bdmt_eng.xml</code> und <code>bdmt_deu.xml</code> mit dem Filmtitel an. MakeMKV zeigt ihn als Titelnamen und benennt den Rip <code>&lt;Titel&gt;_t00.mkv</code>.</li><li><strong>Certificate</strong> – legt den Pflichtordner <code>CERTIFICATE</code> mit <code>id.bdmv</code> und der Sicherungskopie unter <code>CERTIFICATE/BACKUP/id.bdmv</code> an (tsMuxeR erzeugt ihn nicht); er steht im Abbild und wird bei „BDMV-Ordner“ neben den BDMV-Ordner gelegt.</li><li><strong>Abbild schreiben</strong> – ein eigener UDF-2.50-Schreiber (aus DiscForge übernommen) baut das ISO aus dem BDMV-Ordner und schreibt dabei die bdmt-Dateien mit.</li><li><strong>Prüfung</strong> – bindet das Abbild ein und kontrolliert Struktur, Spurenzahl und den Startspur-Befehl im MovieObject.</li><li><strong>Ausgabe</strong> – BDMV-Ordner und/oder ISO, wahlweise beides. Bei „BDMV-Ordner“ entsteht kein Abbild; ein ISO wird nur für „Ordner + ISO“, „Nur ISO“ oder das automatische Brennen geschrieben.</li><li><strong>Brennen (optional)</strong> – erkennt Laufwerk und Rohling, prüft die Kapazität und brennt auf Befehl mit wählbarer Geschwindigkeit.</li><li><strong>Vorhandenes Abbild</strong> – ein bereits erzeugtes ISO lässt sich öffnen, prüfen und ohne neuen Authoring-Lauf brennen; die App zeigt Dauer, Spuren und Startspur an.</li><li><strong>Wiedergabetest</strong> – startet das Abbild in VLC über libbluray und prüft damit die Navigation, nicht nur die Dateistruktur.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Schritt</th><th>Aktion</th></tr></thead><tbody><tr><td data-label="Schritt">1</td><td data-label="Aktion">MKV-Datei über „Datei wählen“ oder per Pfad eingeben, danach „Prüfen“.</td></tr><tr><td data-label="Schritt">2</td><td data-label="Aktion">Spuren in der Tabelle abwählen, die nicht auf die Disc sollen; bei Untertitelspuren zusätzlich „Aus“, „Standard“ oder „Forced“ wählen.</td></tr><tr><td data-label="Schritt">3</td><td data-label="Aktion">Ziel wählen: BD25 (22.913 MB), BD50 (46.779 MB) oder „Eigene“ mit freier Eingabe. Die Zahl ist in MB zu 1.048.576 Bytes; das Feld bleibt immer sichtbar und lässt sich direkt überschreiben. BD25/BD50 lassen 1 GB auf dem Rohling frei; „Eigene“ merkt sich die letzte eigene Eingabe und zeigt beim ersten Start 23.390 MB (BD25 mit 500 MB Reserve). Wird das Feld geleert und danach außerhalb angeklickt, steht der Startwert wieder darin.</td></tr><tr><td data-label="Schritt">4</td><td data-label="Aktion">Zielordner, Disc-Name (Datenträger), Disc-Titel (Anzeige in MakeMKV) und Behalte-Optionen festlegen.</td></tr><tr><td data-label="Schritt">5</td><td data-label="Aktion">„Authoring starten“ – die Fußleiste zeigt Phase und Fortschritt.</td></tr><tr><td data-label="Schritt">6</td><td data-label="Aktion">Bei Bedarf „Jetzt brennen“; ohne Rohling bleibt das geprüfte ISO liegen.</td></tr><tr><td data-label="Schritt">7</td><td data-label="Aktion">Fremdes Abbild: „ISO öffnen“ wählt eine vorhandene <code>.iso</code> (oder die Datei per „Öffnen mit“ an die App geben), die App prüft sie und gibt sie zum Brennen frei.</td></tr><tr><td data-label="Schritt">8</td><td data-label="Aktion">„In VLC prüfen“ startet die Wiedergabe über libbluray – der beste Test ohne Standalone-Player.</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Bedeutung">System, Hell oder Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Bedeutung">acht Vorgaben oder eigene Farbe</td></tr><tr><td data-label="Einstellung">Fenster</td><td data-label="Bedeutung">Breite, Höhe, Vorgaben und „Setzen“</td></tr><tr><td data-label="Einstellung">Nach dem Authoring automatisch brennen</td><td data-label="Bedeutung">startet den Brennvorgang direkt im Anschluss (Standard: aus)</td></tr><tr><td data-label="Einstellung">Geschwindigkeit</td><td data-label="Bedeutung">2×, 4× oder 6×; das Laufwerk begrenzt zusätzlich</td></tr><tr><td data-label="Einstellung">Werkzeuge</td><td data-label="Bedeutung">abweichende Ordner für ffmpeg, ffprobe und mkvmerge</td></tr></tbody></table></div>
+<p>Die Karte „Fenster“ setzt Breite und Höhe des App-Fensters in Punkten. Die Vorgaben „Desktop“, „Minimal“ und „Standard“ füllen die Felder, „Setzen“ übernimmt die Größe und zentriert das Fenster.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer, Apple Silicon.</li><li>ffmpeg und ffprobe (<code>brew install ffmpeg</code>), mkvmerge (<code>brew install mkvtoolnix</code>).</li><li>tsMuxeR ist im App-Bundle enthalten.</li><li>Für das Brennen ein BD-R/BD-RE-fähiges Laufwerk und ein passender Rohling.</li><li>Für den Wiedergabetest VLC (<code>/Applications/VLC.app</code>, bringt libbluray mit).</li><li>Freier Speicher in Höhe von Quelle, Zwischenkodierung, BDMV-Ordner und Abbild (bei einem 30-GB-Film etwa 120 GB).</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Die App läuft ohne Sandbox, startet die genannten Programme als Unterprozesse und schreibt ausschließlich in den gewählten Zielordner.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>SwiftUI-Fenster-App mit dem gemeinsamen UI-Kit der Referenz <code>MacUIReference</code>.</li><li>Analyse über <code>mkvmerge -J</code> und <code>ffprobe</code>, Kodierung über <code>ffmpeg</code> mit libx264.</li><li>Authoring: tsMuxeR schreibt den BDMV-Ordner, BluRayBuilder ergänzt <code>BDMV/META/DL</code> sowie <code>CERTIFICATE</code> und schreibt das ISO mit dem eigenen UDF-2.50-Schreiber (<code>UdfVolume.swift</code> und <code>UdfWriter.swift</code> – aus <code>DiscForge (dfg)</code> übernommen, nur Label- und Ausschluss-Aufrufe angepasst). Prüfung über <code>hdiutil</code> und ffprobe.</li><li>Rechnung: Die eingegebene Größe ist das Ziel der fertigen Disc-Daten (m2ts) – 1 MB sind 1.048.576 Bytes. Der Platz für das Bild ergibt sich aus Ziel minus Ton und Untertitel, wobei alle Elementarspuren mit dem gemessenen Paketüberhang von 5,6 % (an eigenen Muxen ermittelt: 1,0557 und 1,0562) auf m2ts-Größe umgerechnet werden. Für die Reserve werden 32 MB für BDMV-Dateien und Verzeichnisse abgezogen; die nutzbare Kapazität eines BD25 ist 25.025.314.816 Byte (23,31 GiB), die einer BD50 50.050.629.632 Byte (46,61 GiB).</li><li>Einstellungen liegen in <code>UserDefaults</code>, es gibt keine Konfigurationsdatei.</li></ul>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<pre><code>~/Movies/BluRayBuilder/CLIFFHANGER/
+├── CLIFFHANGER.iso        # brennfertiges Abbild (UDF 2.50)
+├── CERTIFICATE/           # Pflichtordner der Blu-ray-Struktur
+│   ├── id.bdmv
+│   └── BACKUP/id.bdmv
+└── BDMV/                  # Blu-ray-Ordnerstruktur
+    ├── index.bdmv
+    ├── MovieObject.bdmv
+    ├── META/DL/bdmt_eng.xml   # Disc-Titel für MakeMKV
+    ├── PLAYLIST/00000.mpls
+    ├── CLIPINF/00000.clpi
+    └── STREAM/00000.m2ts</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Blu-ray wählt die Startspur über Befehle im <code>MovieObject.bdmv</code>; zusätzlich trägt die STN-Tabelle je Untertitelspur die Kennzeichnung „Standard“ (<code>default=all</code>) oder „Forced“ (<code>default=forced</code>). Forced-Spuren zeigt der Player auch bei ausgeschalteten Untertiteln.</li><li>VLC zeigt die Videospur als „und“. Blu-ray führt keine Sprachkennung für Video; tsMuxeR schreibt <code>lang</code> nur bei Ton- und Untertitelspuren. Das ist kein Fehler des Abbilds.</li><li>MakeMKV führt jede PGS-Spur zusätzlich als „… (forced only)“ auf. Das ist die Ansicht der im PGS-Bitstrom als forced markierten Zeilen, keine zweite Spur der Disc – auch Original-Blu-rays erscheinen so.</li><li>Ohne Auswahl („Aus“) enthält der Startbefehl im <code>MovieObject.bdmv</code> keine Untertitelspur (<code>pg = 0</code>): Die Disc startet ohne Untertitel. VLC kann je nach eigener Spracheinstellung (Einstellungen → Untertitel → bevorzugte Sprache) trotzdem eine Spur aktivieren; das ist dann keine Kennzeichnung der Disc. „Standard“ setzt die Startspur (<code>0xC0xx</code>), „Forced“ die Forced-Startspur (<code>0x80xx</code>).</li><li>Der Anzeigename in MakeMKV kommt aus <code>BDMV/META/DL/bdmt_*.xml</code> (Feld <code>&lt;di:name&gt;</code>), der Datenträger-Name aus dem UDF-Identifier. BluRayBuilder schreibt beides: den Titel in bdmt_eng/bdmt_deu, den Namen in die UDF-Beschreibungen. Ohne Disc-Titel bleibt MakeMKV beim Dateinamen <code>title_t00.mkv</code>.</li><li>Größenangaben sind oft binär gemeint: ein „22,95 GB“ großer Titel belegt 23.500 MB zu 1.048.576 Bytes, also 22,95 GiB oder 24,64 GB dezimal. BluRayBuilder schreibt genau die eingegebene Größe, solange neu kodiert werden muss; passt der Film unverändert, bleibt seine Größe erhalten und die Reserve wächst entsprechend.</li><li>Kapitelnamen gehen verloren, die Kapitelmarken selbst bleiben erhalten.</li><li>Untertitel müssen als PGS vorliegen; SRT- oder ASS-Spuren werden nicht gewandelt.</li><li>VC-1-Quellen liegen in MKV meist als <code>V_MS/VFW/FOURCC</code> mit dem FourCC <code>WVC1</code> vor; die App erkennt sie als VC-1 und übernimmt sie ohne Neukodierung.</li><li>HEVC-Quellen sind für BD25/BD50 nicht zulässig und werden abgelehnt.</li><li>Meldet macOS den Brenner als nicht unterstützt, brennt die App nicht; das geprüfte ISO bleibt erhalten und kann mit einem anderen Programm geschrieben werden.</li><li><strong>Reicht ein Test ohne Player?</strong> Die App prüft drei Ebenen: BDMV-Struktur samt <code>index.bdmv</code>/<code>MovieObject.bdmv</code>, die Spuren im m2ts (Codec, Anzahl, Dauer) und den Startspur-Befehl. Das fängt Aufbau- und Flag-Fehler ab. Ob ein echter Standalone-Player die Disc annimmt, zeigt erst die Wiedergabe: VLC mit libbluray kommt dem am nächsten (Menü, Startspur, Spulen), ein Prüflauf auf einem BD-Player bleibt die letzte Sicherheit.</li><li>Gemessene Laufzeiten auf einem M5 Pro (18 Kerne): Housebound (19,5 GB, keine Neukodierung) 2:34 min bis brennbereit; Cliffhanger (30,3 GB, Neukodierung auf 17,2 Mbit/s) 24:55 min bis brennbereit, davon rund 10 min erster und 13 min zweiter Durchlauf. Das Brennen einer BD25 dauert bei 6× zusätzlich etwa 13–15 min.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Quelle ist <code>resources/brb_icon.png</code>; <code>build-app.sh</code> erzeugt daraus bei jedem Lauf das <code>AppIcon.icns</code> im Bundle.</p>
+    <p class="back"><a href="../../brb/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

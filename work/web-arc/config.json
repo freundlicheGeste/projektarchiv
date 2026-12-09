@@ -1,0 +1,23 @@
+{
+  "title": "Das Archiv",
+  "subtitle": "Projekte und ihre Entwicklung",
+  "author": "freundlicheGeste",
+  "description": "Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.",
+  "base_url": "https://freundlichegeste.github.io/projektarchiv",
+  "exclude": [],
+  "media": false,
+  "themes": [
+    { "id": "mac", "label": "macOS" },
+    { "id": "android", "label": "Android" },
+    { "id": "cross", "label": "Mac und Android" },
+    { "id": "win", "label": "Windows und .NET" },
+    { "id": "gui", "label": "Mac und Windows" },
+    { "id": "rust", "label": "Rust" },
+    { "id": "web", "label": "Web" },
+    { "id": "gta", "label": "GTA V" },
+    { "id": "ets", "label": "Euro Truck Simulator" },
+    { "id": "streamdeck", "label": "Stream Deck" },
+    { "id": "touchportal", "label": "Touch Portal" },
+    { "id": "other", "label": "Weitere" }
+  ]
+}

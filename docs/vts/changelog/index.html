@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vic Theme Studio – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../vts/index.html">Vic Theme Studio</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">Rust · Versionshistorie</p>
+    <h1>Vic Theme Studio</h1>
+    <p class="chapter-sub">10 Versionen seit Dezember 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">0.0.10</span><span class="date">08.12.2026</span><span class="change">Icon-Quelle auf das neue 512er-Standardformat umgestellt (Körper 412, Rand 50, Radius 92,5); keine 1024er Quelle mehr nötig.</span></li><li><span class="version">0.0.9</span><span class="date">08.12.2026</span><span class="change">Icon-Quelle auf das macOS-Raster gebracht (1024er Leinwand, Körper 824, Rand 100) – das Dock-Icon ist im geöffneten Zustand nicht mehr größer als bei den anderen Apps.</span></li><li><span class="version">0.0.8</span><span class="date">07.12.2026</span><span class="change">App-Icon nach Vorgabe; macOS-Menü nur noch „About“ und „Beenden“; Fenster-/Dock-Icon gesetzt; Farbwähler-Hintergrund wie die Seitenleisten; HEX-Feld im Raster parallel zu den RGB-Feldern.</span></li><li><span class="version">0.0.7</span><span class="date">07.12.2026</span><span class="change">Farbwähler nach Mockup: nahtloser Hintergrund ohne eigenes Panel, großes Sättigungs-/Helligkeitsfeld rechts, links kurze Slider und davor die RGB-/HEX-Felder in gleicher Größe; HEX-Feld mit Beschriftung davor; Trennstreifen über die volle mittlere Spalte.</span></li><li><span class="version">0.0.6</span><span class="date">07.12.2026</span><span class="change">Einheitliche Feldbasis für Name, Hex, RGB und Reihenfolge (gleiche Höhe, Rahmen, Fokus; Hex/RGB/Reihenfolge 98 px breit); alle Buttons mit 1-px-Graurahmen in jedem Zustand; Dialogtext und Dialogbuttons zentriert; Farbwähler mit interaktivem Sättigungs-/Helligkeitsfeld und vertikaler Hue-Leiste; Trennstreifen über die volle mittlere Spalte.</span></li><li><span class="version">0.0.5</span><span class="date">07.12.2026</span><span class="change">Rechte Spalte auf 260 px; Eigenschaften oben fest, nur die Farben scrollbar, „Verwerfen“ fest unten mit sichtbarem Rahmen; Namensfelder im Stil der Hex-Felder; Farbwähler als kompakte Karte mit Farbvorschau und RGB-Reglern, Vorschau behält ihre Größe; Dialogbuttons zentriert; Vorschau-Buttons mittig.</span></li><li><span class="version">0.0.4</span><span class="date">07.12.2026</span><span class="change">Rechte Spalte auf 300 px verschmälert und scrollbar; Farbwähler als vollständig sichtbare, zentrierte Karte unter der Vorschau; Hex-Felder größer und eckiger; Aktionsbuttons gestapelt und zentriert; Hauptmenü 6 px tiefer.</span></li><li><span class="version">0.0.3</span><span class="date">07.12.2026</span><span class="change">Rechte Spalte auf 340 px fixiert; Farbwähler öffnet nicht mehr als Popup, sondern mittig unter der Vorschau; Vorschau zentriert und auf 680 px begrenzt; aktive Farbrolle wird hervorgehoben.</span></li><li><span class="version">0.0.2</span><span class="date">07.12.2026</span><span class="change">Abstand zwischen Farbfeldern und Theme-Namen vergrößert; Aktionsbuttons sichtbar über der Liste und zentriert; Akzentfarbe von Blau auf Gelb umgestellt; Vorschau zeichnet das Overlay wie vic vor der Oberfläche; „HAUPTMENÜ“ tiefer und fest silbern.</span></li><li><span class="version">0.0.1</span><span class="date">07.12.2026</span><span class="change">Erste Fassung: Themes aus <code>themes/</code> laden, sortieren und bearbeiten; Farbwähler und Hex-Felder; Vorschau im vic-Layout mit optionalem Theme-Overlay und internem Rückfall; Reihenfolge normalisieren; neue Themes anlegen, duplizieren und löschen; atomisches Speichern; macOS-Universal-App und Windows-EXE.</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../vts/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

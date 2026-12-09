@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workout Timer – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../wkt/index.html">Workout Timer</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">Android · Versionshistorie</p>
+    <h1>Workout Timer</h1>
+    <p class="chapter-sub">15 Versionen seit Oktober 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">0.7.1</span><span class="date">20.10.2026</span><span class="change">Fehler behoben: Bei gleicher Darstellung (z. B. System hell und Hell) blieb die Auswahl im Umschalter System/Hell/Dunkel stehen; sie springt jetzt sofort auf den gewählten Eintrag, ohne dass erst Dunkel gewählt werden muss</span></li><li><span class="version">0.7.0</span><span class="date">20.10.2026</span><span class="change">Darstellung: Umschalter System/Hell/Dunkel (folgt standardmäßig dem System) und wählbare Akzentfarbe aus acht Vorgaben oder eigene Hex-Farbe (z. B. #4E93CE) mit Vorschau; die Akzentfarbe färbt Hauptknopf, Fortschrittsring, Schalter, Regler, Textfelder, Vorgabe-Knöpfe und den Ablauf-Schirm, die Schriftfarbe auf der Akzentfläche wird automatisch hell oder dunkel gewählt. Launcher-Kurzbefehle (Start, Pause/Weiter, Stopp) lösen die Aktion direkt aus, ohne die App zu öffnen</span></li><li><span class="version">0.6.0</span><span class="date">20.10.2026</span><span class="change">Intervallpläne: Übung und Pause im Wechsel, z. B. Tabata (20/10 s × 8) oder 30/15 s × 5, mit frei einstellbaren Werten und bis zu 30 Runden; der Plan läuft nach dem Start automatisch durch alle Intervalle, am Ende jeder Übung ertönt das Automatik-Signal, die Ansage meldet „Pause, 15 Sekunden“ und die Rundennummer; neuer Abschnitt „Intervallplan“ ersetzt währenddessen den Abschnitt „Dauer“, App, Benachrichtigung und Kachel zeigen Übung bzw. Pause mit Runde x von y und die Gesamtrestzeit, der Ablauf-Schirm meldet „Plan geschafft“</span></li><li><span class="version">0.5.0</span><span class="date">20.10.2026</span><span class="change">Neuer Schalter „Tick alle 10 Sekunden“: kurzer Tick bei jedem vollen 10-Sekunden-Schritt der Runde, unabhängig vom Tick in den letzten drei Sekunden; die letzten vier Sekunden bleiben frei, damit der Schluss nicht doppelt tickt</span></li><li><span class="version">0.4.0</span><span class="date">20.10.2026</span><span class="change">Sprachansage auf Deutsch: zu Beginn jeder Runde sagt die App die Rundennummer an („Runde 3“, mit Übungsname „Runde 3, Ausfallschritte“) – über den Wecker-Stream, also auch bei „Nicht stören“ hörbar; neuer Schalter unter Signale. Neues Feld „Übung“ für den Namen der Übung, der als Titel in der Benachrichtigung erscheint und mitgesprochen wird</span></li><li><span class="version">0.3.1</span><span class="date">20.10.2026</span><span class="change">Tick in den letzten drei Sekunden jeder Runde (eigener Schalter unter Signale, Lautstärke folgt dem Automatik-Ton); leiser Tick auch bei aktivem Bildschirmschoner bzw. im Hintergrund, im Tiefschlaf kann das System einzelne Ticks auslassen</span></li><li><span class="version">0.3.0</span><span class="date">20.10.2026</span><span class="change">Pause und Weiter vom Sperrbildschirm: während eines Laufs bietet die Benachrichtigung neben Stopp jetzt auch Pause, in der App erscheint dafür ein zusätzlicher Knopf; der Countdown friert ein und läuft mit Weiter exakt dort weiter. Neuer Rundenzähler: Benachrichtigung, App-Kopf im Ring, Kachel und Ablauf-Schirm zeigen die aktuelle Runde, die beim Start einer neuen Einheit wieder bei 1 beginnt</span></li><li><span class="version">0.2.4</span><span class="date">18.10.2026</span><span class="change">Anzeigename der App von „Trainingstimer“ auf „Timer“ geändert (Startbildschirm, App-Kopfzeile, Benachrichtigungskanäle und Schnelleinstellungs-Kachel); Ablauf-Schirm zeigt keinen Hinweistext mehr, die Stopp-Schaltfläche sitzt größer in der Bildmitte</span></li><li><span class="version">0.2.3</span><span class="date">18.10.2026</span><span class="change">Dauer-Vorgaben im Stil der SetTimer-App: fünf gleich große Knöpfe je Reihe (30/60/90/120/180 s) mit Akzentfarbe als Auswahlmarkierung, eigene Vorgaben in einer zweiten Reihe darunter; Ton-Vorschau endet nach zwei Sekunden (der Wecker-Ton lief beim Lautstärkeregler vorher endlos); ±5 s und Vorgaben sind während eines Laufs gesperrt und der Ring rechnet mit der gestarteten Dauer</span></li><li><span class="version">0.2.2</span><span class="date">18.10.2026</span><span class="change">Signaltöne spielen wieder ab (die fehlende WAKE_LOCK-Berechtigung ließ den Ablauf abstürzen und unterdrückte jeden Ton); Lautstärke-Regler spielen beim Loslassen eine Vorschau des Tons; Dauer-Vorgaben ohne Häkchen und in einheitlicher Breite, nur die Akzentfarbe zeigt die Auswahl; „Als Vorgabe speichern“ ist nur noch aktiv, wenn die eingestellte Dauer noch keine Vorgabe ist; neue eigene Vorgaben werden rechts angehängt</span></li><li><span class="version">0.2.1</span><span class="date">18.10.2026</span><span class="change">Benachrichtigungs-Kanäle erneuert: neue Kanal-IDs für die Ablauf- und Intervall-Signale, damit die Importance korrekt gesetzt wird (Android lässt die Bedeutung bestehender Kanäle nicht mehr ändern); die alten Kanäle werden beim Start entfernt</span></li><li><span class="version">0.2.0</span><span class="date">18.10.2026</span><span class="change">Signaltöne werden jetzt von der App selbst abgespielt und sind damit auch bei aktivem „Nicht stören“ zu hören; Ton und Lautstärke für Ablauf und Automatik getrennt wählbar, Vorschau beim Auswählen; Dauer-Vorgaben 30/60/90/120/180 s plus bis zu fünf eigene, gespeicherte Vorgaben; Countdown-Ring im Layout nicht mehr abgeschnitten und Countdown zählt direkt nach dem Start; ±5-Sektion über die volle Breite; neue System-Karte mit direkten Sprüngen zu den Benachrichtigungs- und den Akkuoptimierungs-Einstellungen</span></li><li><span class="version">0.1.0</span><span class="date">18.10.2026</span><span class="change">Neuer Automatikbetrieb: Nach jedem Signal startet die nächste Runde von selbst, bis Stopp gedrückt wird – ohne Tippen auf „Nochmal“. Dafür kurzer Doppelton mit kurzer Vibration (eigene Intervall-Kanäle), Sperrbildschirm zeigt „Automatik läuft“ mit Countdown, Stopp-Schirm erscheint dabei nicht</span></li><li><span class="version">0.0.2</span><span class="date">18.10.2026</span><span class="change">Ablauf-Alarm schaltet den Bildschirm selbst ein und öffnet den Stopp-Schirm zusätzlich direkt (nicht mehr nur über die Vollbild-Benachrichtigung), App-Aufgabe bleibt dabei erhalten; Status-Benachrichtigung als regulärer Hinweis statt als stummer Hinweis eingestuft, damit sie auf dem Sperrbildschirm erscheint</span></li><li><span class="version">0.0.1</span><span class="date">18.10.2026</span><span class="change">Erstversion</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../wkt/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

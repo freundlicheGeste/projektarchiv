@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kleinanzeigen · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#android">Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 43 · Android</p>
+      <h1>Kleinanzeigen</h1>
+      <p class="chapter-sub">Android · Version 1.1.0 · seit August 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/kla.png" alt=""></span>
+  </header>
+  <div class="lead"><p>Kleinanzeigen ist eine Android-WebView-App für <strong>kleinanzeigen.de</strong> mit integriertem <strong>Werbeblocker</strong> und <strong>Favoriten-Funktion</strong> – ohne Login und ohne Werbung. Sie lädt die Seite in einer mobilen Ansicht und blockiert Werbung über mehr als 5.000 Ad-Hosts; gesponserte Anzeigenkarten werden zusätzlich per CSS ausgeblendet, ohne das DOM der Seite zu verändern. Anzeigen lassen sich mit dem +-Button samt Titel, Preis, Ort und Bild lokal als Favoriten speichern. Eine Bottom-Bar bietet Zurück, Vorwärts, Aktualisieren, Startseite, Favoriten, Merken und Suche, und Telefon-, E-Mail-, SMS- und Karten-Links öffnen die passende App. App-Chrome und Splash-Screen folgen dem System-Design (hell/dunkel).</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kernfunktion:</strong> Lädt kleinanzeigen.de in einem WebView und blockiert automatisch Werbung (über 5.000 Ad-Hosts inkl. Google Ads, Facebook, Taboola, Idealo etc.).</li><li><strong>Anzeigen-Badge:</strong> Sponsored-Anzeigen (mit "Anzeige"-Badge) werden per CSS ausgeblendet – ganze Anzeigenkarten werden dabei über <code>:has()</code>-Selektoren ausgeblendet, das DOM der Seite bleibt unangetastet.</li><li><strong>Favoriten:</strong> Anzeigen können mit dem +-Button gespeichert werden (inkl. Titel, Preis, Ort, Bild) – komplett lokal, kein Login nötig.</li><li><strong>Navigation:</strong> Bottom-Bar mit Zurück, Vorwärts, Aktualisieren, Startseite, Favoriten, Merken, Suche – auf Anzeigenseiten werden Vorwärts und Suche durch Startseite und Merken ersetzt (siehe Tabelle unten).</li><li><strong>Startseite:</strong> Lädt direkt die Kleinanzeigen-Startseite.</li><li><strong>Mobile Ansicht:</strong> Nutzt den mobilen User-Agent des Systems (ohne „wv"-Kennung) für optimale Darstellung auf dem Smartphone.</li><li><strong>Links:</strong> Telefon-, E-Mail-, SMS- und Karten-Links (<code>tel:</code>, <code>mailto:</code>, <code>sms:</code>, <code>geo:</code>) öffnen die passende App.</li><li><strong>Dark Mode:</strong> App-Chrome und Splash-Screen folgen dem System-Design (hell/dunkel).</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.1.0</span><span class="date">09.10.2026</span><span class="change">Stabilität: WebView-Renderer-Absturz wird überlebt, Favoritenbilder mit Speicherlimit und ohne Falschbilder bei recycelten Einträgen; Ad-Blocking nur noch per CSS (kein Eingriff ins Seiten-DOM); einheitliche Favoriten-IDs ohne Duplikate; tel:/mailto:/sms:/geo:-Links öffnen die passende App; Offline-Hinweis, Seitenzustand wird wiederhergestellt, dynamischer User-Agent; Dark Mode; UI-Texte in strings.xml; Beschreibung korrigiert (APK-Pfad, Button-Verhalten, Favoriten-Löschen); tote ProGuard-Regel und ungenutzte Farbe entfernt</span></li><li><span class="version">1.0.7</span><span class="date">26.09.2026</span><span class="change">Splash-Icon nutzt natives Attribut (ab Android 12 wirksam) und wird in den Schutzkreis des Systems (2/3 der Icon-Box) skaliert – kein blauer Kasten, kein Beschnitt</span></li><li><span class="version">1.0.6</span><span class="date">26.09.2026</span><span class="change">Splash-Screen-Icon zeigt künftig die unveränderte Quell-PNG aus resources/; iconColor gilt nur noch für den Launcher-Hintergrund</span></li></ol><p class="more"><a href="../kla/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../kla/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../kla/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../trl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Trail Tracker</span></a><a class="pager-next" href="../fts/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Fotos App</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

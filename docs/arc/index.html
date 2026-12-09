@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projektarchiv · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#web">Web</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 74 · Web</p>
+      <h1>Projektarchiv</h1>
+      <p class="chapter-sub">Web · Version 0.0.7 · seit Dezember 2026</p>
+    </div>
+    <span class="tile tile-large"><span>arc</span></span>
+  </header>
+  <div class="lead"><p>Das Projektarchiv ist eine statische Website, die alle Projekte aus dem CodeLab-Ordner als fortlaufendes Buch darstellt. Jedes Projekt wird ein Kapitel mit Erzähltext, Funktionen, Screenshots, vollständiger Dokumentation und einer Versionshistorie aus Changelog und Versionshistorie. Die Kapitel sind nach Plattform geordnet; Themenbereiche wie GTA V, Euro Truck Simulator, Stream Deck oder Touch Portal stehen am Ende. Ein Generator liest die vorhandenen Projektordner, erzeugt alle Seiten und schreibt sie nach <code>outputs/website/</code>; veröffentlicht wird derselbe Stand über GitHub Pages. Es gibt keine Downloads, keine Analysedienste und keine externen Ressourcen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kapitel aus Projektordnern</strong> – jedes Projekt mit <code>info/Beschreibung.md</code> wird automatisch ein Kapitel; eine zentrale Liste muss nicht gepflegt werden.</li><li><strong>Teile nach Plattform</strong> – macOS, Android, Mac und Android, Windows und .NET, Mac und Windows, Web; danach die thematischen Bereiche und zuletzt „Weitere“.</li><li><strong>Erzähltext je Kapitel</strong> – optionaler Text aus <code>info/web/kapitel.md</code>; fehlt er, tritt die Einleitung der Beschreibung an seine Stelle.</li><li><strong>Vollständige Dokumentation</strong> – eine Seite je Projekt mit allen Abschnitten der Beschreibung, der Tastenbelegung und den Abhängigkeiten.</li><li><strong>Versionshistorie</strong> – Changelog und Versionshistorie als Zeitleiste mit Version, Datum und Änderung.</li><li><strong>Screenshots</strong> – je Kapitel eine Galerie aus <code>info/web/media/screenshots/</code>: alle Bilder in gleicher Höhe (bis 400 px), die Breite folgt dem Seitenverhältnis; ein Klick öffnet die Vollansicht mit Bildunterschrift.</li><li><strong>Medien-Schalter</strong> – <code>media</code> in <code>work/web-arc/config.json</code> schaltet Aufmacher, Screenshots und Clips für alle Kapitel ein oder aus; die App-Icons bleiben davon unberührt. Bei <code>false</code> erscheinen die Kapitel nur mit Text.</li><li><strong>Chronik</strong> – Anhang mit allen Projekten nach dem Datum ihres ersten Eintrags, absteigend sortiert.</li><li><strong>RSS-Feed</strong> – <code>feed.xml</code> führt die neuesten Versionsnotizen aller Projekte; der Feed ist im Seitenkopf verlinkt und in der Fußzeile erreichbar.</li><li><strong>Kacheln und Icons</strong> – vorhandene App-Icons werden übernommen; Mods und Projekte ohne Icon erhalten eine Farbkachel mit ihrem Kürzel, deren Farbton fest aus dem Kürzel abgeleitet wird.</li><li><strong>Suche im Inhalt</strong> – das Inhaltsverzeichnis lässt sich filtern, Teile ohne Treffer verschwinden.</li><li><strong>Darstellung</strong> – der Kopf bietet einen Umschalter für Automatisch, Hell und Dunkel; die Wahl wird im Browser gespeichert, ohne Wahl folgt die Seite der Systemeinstellung.</li><li><strong>Offline-Vorschau</strong> – <code>build-web.sh</code> erzeugt <code>outputs/website/</code> und legt denselben Stand in <code>docs/</code> ab; <code>preview-web.sh</code> öffnet <code>docs/index.html</code> im Standardbrowser. <code>deploy-web.sh</code> veröffentlicht ausschließlich den bereits vorhandenen Stand.</li><li><strong>Veröffentlichung mit einem Klick</strong> – das doppelklickbare Script <code>Archiv aktualisieren.command</code> baut die Seite, legt sie in <code>docs/</code> ab, committet, pusht zu GitHub und meldet das Ergebnis als Mitteilung.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.7</span><span class="date">09.12.2026</span><span class="change">Schalter <code>media</code> in config.json: bei false erscheinen Kapitel ohne Hero, Screenshots und Clips, Icons bleiben; erste Veröffentlichung ohne App-Bilder.</span></li><li><span class="version">0.0.6</span><span class="date">09.12.2026</span><span class="change">build-web.sh legt die fertige Seite direkt in docs/ ab; preview-web.sh öffnet diesen Stand offline im Standardbrowser; deploy-web.sh veröffentlicht nur noch den vorhandenen docs-Stand.</span></li><li><span class="version">0.0.5</span><span class="date">09.12.2026</span><span class="change">Chronik absteigend nach Ersteintrag sortiert; RSS-Feed mit den neuesten Versionsnotizen aller Projekte, im Seitenkopf eingebunden und in der Fußzeile verlinkt.</span></li></ol><p class="more"><a href="../arc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../arc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../arc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ptf/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Portfolio</span></a><a class="pager-next" href="../crd/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Coord Saver</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

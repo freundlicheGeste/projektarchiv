@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fotos App – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fts/index.html">Fotos App</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Fotos App</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Android</p>
+      <h1>Fotos App</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Foto-Grid-Ansicht:</strong> Alle Fotos aus den gewählten Ordnern werden als quadratische Thumbnails in einem 3-Spalten-Grid angezeigt, sortiert nach Aufnahmedatum (neueste zuerst, bei fehlendem Aufnahmedatum nach dem Datum des Hinzufügens).</li><li><strong>Ordner-Auswahl:</strong> Per Toolbar-Menü-Icon (⚙) lassen sich die Ordner auswählen, aus denen Fotos geladen werden. Standard: <code>DCIM/Camera</code> und <code>Pictures/Screenshots</code>.</li><li><strong>Mehrfachauswahl:</strong> Long-Click auf ein Foto aktiviert den Auswahl-Modus. Weitere Klicks markieren/entfernen weitere Fotos. Die Toolbar zeigt "X ausgewählt" mit Aktionen:</li><li><strong>Teilen:</strong> Ausgewählte Fotos über Android-Share-Sheet teilen (auch mehrere gleichzeitig).</li><li><strong>Favorit:</strong> Favorit-Status der ausgewählten Fotos umschalten.</li><li><strong>Papierkorb:</strong> Ausgewählte Fotos in den Papierkorb-Ordner verschieben.</li><li><strong>Detailansicht:</strong> Tipp auf ein Foto öffnet es im Vollbild-Swipe-Viewer (links/rechts wischen). Oben links zeigt eine Seitenanzeige die Position ("X von Y").</li><li><strong>Bottom-Bar</strong> in der Detailansicht mit fünf sichtbaren Buttons – im Werkzeug-Modus werden Teilen, Favorit und Info durch die Werkzeuge ersetzt:</li><li><strong>Teilen:</strong> Foto über Android-Share-Sheet teilen.</li><li><strong>Favorit:</strong> Foto als Favorit markieren (Herz-Icon wechselt zwischen leer und gefüllt). Favoriten werden in SharedPreferences gespeichert.</li><li><strong>Info:</strong> BottomSheet mit Metadaten (Name, Datum, Größe, Abmessungen, MIME-Typ, Pfad).</li><li><strong>Papierkorb:</strong> Foto in den gewählten Papierkorb-Ordner verschieben und danach aus MediaStore löschen. Die dazu nötigen Löschrechte werden erst beim Löschen angefragt, nicht beim Start.</li><li><strong>Werkzeuge:</strong> Wechselt in den Werkzeug-Modus:</li><li><strong>Drehen:</strong> Foto um 90° im Uhrzeigersinn drehen und als <strong>Kopie</strong> speichern (das Original bleibt unverändert).</li><li><strong>Zuschneiden:</strong> Foto zuschneiden (eigene Crop-UI mit Handles und Drittel-Grid) und als Kopie speichern.</li><li><strong>Komprimieren:</strong> Foto in drei Qualitätsstufen (30%/60%/80%) komprimieren und als JPEG-Kopie speichern.</li><li><strong>Favoriten-Filter:</strong> Ein Klick auf den Toolbar-Titel wechselt zwischen "Fotos" und "Favoriten".</li><li><strong>Favoriten-Import/Export:</strong> In den Einstellungen können Favoriten als JSON-Datei exportiert und importiert werden (mit Hinzufügen- oder Ersetzen-Option).</li><li><strong>Papierkorb-Ordner:</strong> In den Einstellungen per Android-Ordner-Wähler (SAF) auswählen. Die App erhält persistente Schreibrechte für diesen Ordner.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<p><strong>Hauptansicht</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Element</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Element">3-Spalten-Grid</td><td data-label="Funktion">Zeigt alle Fotos aus den gewählten Ordnern</td></tr><tr><td data-label="Element">Long-Click</td><td data-label="Funktion">Mehrfachauswahl aktivieren</td></tr><tr><td data-label="Element">⚙ (Toolbar-Menü)</td><td data-label="Funktion">Einstellungen öffnen</td></tr><tr><td data-label="Element">Toolbar-Titel</td><td data-label="Funktion">Zwischen "Alle" und "Favoriten" wechseln</td></tr></tbody></table></div>
+<p><strong>Detailansicht (Bottom-Bar)</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Button</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Button">Teilen</td><td data-label="Funktion">Foto teilen (Android Share-Sheet)</td></tr><tr><td data-label="Button">Herz</td><td data-label="Funktion">Favorit ein-/ausschalten</td></tr><tr><td data-label="Button">ℹ</td><td data-label="Funktion">Metadaten-BottomSheet</td></tr><tr><td data-label="Button">Papierkorb</td><td data-label="Funktion">Foto in Papierkorb-Ordner kopieren und das Original löschen</td></tr><tr><td data-label="Button">Werkzeuge</td><td data-label="Funktion">Werkzeug-Modus: Drehen, Zuschneiden, Komprimieren (jeweils als Kopie)</td></tr></tbody></table></div>
+<p><strong>Einstellungen</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Bereich</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Bereich">Papierkorb-Ordner</td><td data-label="Funktion">Ordner per SAF-Auswahl wählen (Schreibrechte werden angefordert)</td></tr><tr><td data-label="Bereich">Favoriten exportieren</td><td data-label="Funktion">Favoriten als JSON-Datei speichern</td></tr><tr><td data-label="Bereich">Favoriten importieren</td><td data-label="Funktion">Favoriten aus JSON-Datei laden (Hinzufügen oder Ersetzen)</td></tr><tr><td data-label="Bereich">Angezeigte Ordner</td><td data-label="Funktion">Checkbox-Liste aller Ordner mit Fotos auf dem Gerät inklusive Fotoanzahl</td></tr><tr><td data-label="Bereich">Speichern</td><td data-label="Funktion">Ordner-Auswahl speichern</td></tr></tbody></table></div>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Alle Dateien verwalten</td><td data-label="Kennung"><code>MANAGE_EXTERNAL_STORAGE</code></td><td data-label="Wird benötigt für">Auf alle Mediendateien zugreifen (gerätespezifische Funktion)</td><td data-label="Ohne Freigabe">Kein vollständiger Zugriff auf Mediendateien</td></tr><tr><td data-label="Berechtigung">Medien (Bilder) lesen</td><td data-label="Kennung"><code>READ_MEDIA_IMAGES</code></td><td data-label="Wird benötigt für">Fotos/Videos im Medienbereich auflisten</td><td data-label="Ohne Freigabe">Liste leer, keine Vorschau</td></tr><tr><td data-label="Berechtigung">Externer Speicher (Lesen)</td><td data-label="Kennung"><code>READ_EXTERNAL_STORAGE</code></td><td data-label="Wird benötigt für">Fallback für ältere Android-Versionen</td><td data-label="Ohne Freigabe">Einschränkter Zugriff</td></tr><tr><td data-label="Berechtigung">Externer Speicher (Schreiben)</td><td data-label="Kennung"><code>WRITE_EXTERNAL_STORAGE</code></td><td data-label="Wird benötigt für">Bearbeitungen/Export (nur bis Android 9)</td><td data-label="Ohne Freigabe">Export eingeschränkt</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Plattform:</strong> Android (min. SDK 26 / Android 8.0, Ziel-SDK 34, Compile-SDK 36).</li><li><strong>Sprache:</strong> Kotlin mit ViewBinding.</li><li><strong>Bilder:</strong> Glide für performantes Laden und Caching.</li><li><strong>EXIF-Orientierung:</strong> <code>androidx.exifinterface</code> – Fotos werden beim Laden in die richtige Drehung gebracht, deshalb wirken Drehen, Zuschneiden und Komprimieren korrekt.</li><li><strong>Threads:</strong> Laden, Speichern und Löschen laufen über <code>lifecycleScope</code> mit <code>Dispatchers.IO</code>, die Oberfläche bleibt reaktiv.</li><li><strong>Kopien statt Überschreiben:</strong> Werkzeuge schreiben ausschließlich neue Dateien (<code>_rotated</code>, <code>_cropped</code>, <code>_compressed</code>) und prüfen jeden Schreibvorgang; ein Fehlschlag löscht nur die unvollständige Kopie.</li><li><strong>Favoriten:</strong> SharedPreferences (zuverlässiger als MediaStore IS_FAVORITE auf vielen Geräten).</li><li><strong>Favoriten-Import/Export:</strong> JSON-Datei mit <code>{"version":1,"ids":["id1","id2"]}</code>.</li><li><strong>Papierkorb:</strong> SAF (Storage Access Framework) mit <code>DocumentFile.fromTreeUri()</code> – die Kopie wird vor dem Löschen der Originaldatei bytegenau geprüft.</li><li><strong>Medienzugriff:</strong> <code>READ_MEDIA_IMAGES</code> (Android 13+) / <code>READ_EXTERNAL_STORAGE</code> (älter), <code>WRITE_EXTERNAL_STORAGE</code> bis Android 10. <code>MANAGE_EXTERNAL_STORAGE</code> wird nur angefragt, wenn tatsächlich gelöscht werden soll.</li><li><strong>Sortierung:</strong> Aufnahmedatum (<code>DATE_TAKEN</code>), Rückfall auf Hinzufügedatum.</li><li><strong>Package:</strong> <code>de.freundlichegeste.fts</code></li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Beim ersten Start fragt die App nach Zugriffsberechtigung auf die Fotos.</li><li>Der Papierkorb-Ordner muss einmalig in den Einstellungen gewählt werden.</li><li>Beim ersten Löschen fragt Android ab Version 11 einmalig nach "Alle Dateien verwalten".</li><li>Drehen, Zuschneiden und Komprimieren legen neue Dateien an – die Originale bleiben unverändert.</li><li>Favoriten werden lokal gespeichert und können per JSON exportiert/importiert werden.</li><li>APK bauen: <code>./work/android-fts/build-apk.sh</code> (Debug-Build, installiert automatisch auf gekoppeltem Gerät).</li></ul>
+    <p class="back"><a href="../../fts/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

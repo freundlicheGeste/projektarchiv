@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mkv Subtitle Writer · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 23 · macOS</p>
+      <h1>Mkv Subtitle Writer</h1>
+      <p class="chapter-sub">macOS · Version 0.15.2 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/msw.png" alt=""></span>
+  </header>
+  <div class="lead"><p>MkvSubtitleWriter ist eine macOS-App zum Erstellen und Bearbeiten erzwungener Untertitel in MKV-Dateien. Beim Öffnen lässt sich eine vorhandene Untertitelspur aus der Filmdatei einlesen: Textspuren werden direkt übernommen, PGS-Bildspuren mit Apple Vision erkannt, sodass Position, Dauer und Text bestehender Untertitel bearbeitet und einzelne Einträge ergänzt werden können. Der Filmton läuft bei der Wiedergabe mit, damit sich die Untertitelzeit an die Rededauer anpassen lässt. Geschrieben wird ausschließlich eine PGS-Bildspur, die der Fernseher ohne installierte Schrift anzeigt; die bisherige Custom-Spur wird dabei ersetzt, vorhandene Spuren und Anhänge bleiben erhalten, und gleichsprachige Spuren werden auf Wunsch von ihren Standard- und Erzwungen-Flags befreit, damit nicht zwei Untertitel gleichzeitig erscheinen. Die Bearbeitung lässt sich zusätzlich als SRT oder SUP sichern.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Untertitelspur einlesen</strong> – Nach dem Öffnen der Filmdatei erscheint eine Auswahl aller Untertitelspuren. Textspuren (ASS, SSA, SRT, VTT) werden direkt übernommen; PGS-Bildspuren liest die App mit Apple Vision als Text ein. Damit lassen sich vorhandene Untertitel direkt bearbeiten statt neu abzutippen. Über „Aus Datei“ lassen sich zudem SRT- und SUP-Dateien einlesen, um an einer früher gesicherten Bearbeitung weiterzuarbeiten.</li><li><strong>PGS-Vorlage</strong> – Eine PGS-Untertitelspur wird im Programm gelesen und über das Vorschaubild gelegt, um Bildposition und Timing zu kontrollieren. Die PGS-Leinwand wird dabei auf die Bildgröße des Films skaliert.</li><li><strong>Filmton</strong> – Die gewählte Tonspur wird im Hintergrund für die Wiedergabe vorbereitet und läuft beim Start der Wiedergabe synchron mit. Lautstärke und Stummschaltung stehen in der Vorschau bereit, die Tonspur ist dort auch wählbar; darunter zeigt die App „Ton wird vorbereitet …“ oder „Ton bereit.“ samt Spurbezeichnung.</li><li><strong>Untertitelverwaltung</strong> – Einträge lassen sich an der aktuellen Bildposition anlegen, auswählen, bearbeiten und entfernen. Start und Ende werden auf das aktuelle Bild gesetzt; jede Zeile zeigt Startzeit, Ende, Dauer und Farbe. Mit ⌘-Klick wird die Auswahl um weitere Einträge ergänzt, mit ⇧-Klick ein ganzer Bereich gewählt.</li><li><strong>Farben pro Eintrag</strong> – Neben der Grundfarbe aus dem Stil kann jeder Eintrag eine eigene Farbe erhalten. Die Farbwahl arbeitet als Pinsel: Sie bleibt beim Wechsel des Eintrags erhalten und wird auf alle gewählten Einträge gesetzt. Die Palette enthält Gelb, Orange, Türkis und Weiß; ein Farbwähler erlaubt beliebige Werte.</li><li><strong>Position pro Eintrag</strong> – Jeder Eintrag kann eine eigene der neun Ausrichtungen erhalten, etwa weiter oben für eine zweite Zeile, und zusätzlich über einen X/Y-Versatz in Bildpunkten fein verschoben werden (z. B. 10 Punkte nach unten, um einen eingebrannten Untertitel zu umgehen). Ohne eigene Position gilt der Stil. Die Abstände gelten für alle Einträge und lassen sich in Bildpunkten fein einstellen.</li><li><strong>Stil</strong> – Die Schrift „Oxanium Medium“ ist in der App enthalten und voreingestellt; zusätzlich lassen sich Schriftdateien aus der Filmdatei oder vom Mac wählen. Dazu kommen Größe, Schrift-, Kontur- und Schattenfarbe, Kontur- und Schattenbreite, ein gemeinsamer Abstand links/rechts und ein Abstand unten/oben in Bildpunkten, Fettschrift, Kursivschrift und eine Neuner-Ausrichtung mit Vorschau. Die Zahlenfelder lassen sich anklicken und direkt beschriften; ein Pfeil neben den Abständen setzt Kontur 1,5, Schatten 2, Abstand 15 links/rechts, 30 unten/oben und die Blende auf 300 ms zurück.</li><li><strong>Ein- und Ausblenden</strong> – Für die PGS-Ausgabe lassen sich Ein- und Ausblendzeit in Millisekunden setzen; 0 bedeutet harter Schnitt. Geblendet wird am Anfang und Ende einer Untertitelkette, überlappende Einträge werden dabei gemeinsam geblendet. Die Vorschau zeigt die Blende beim Abspielen mit.</li><li><strong>Stil für alle</strong> – Ein Knopf überträgt den Stil auf alle Einträge und setzt dabei eigene Farben und Positionen zurück.</li><li><strong>Vorschau-Hintergrund</strong> – Die Vorschau lässt sich zwischen Filmbild, Weiß und Schwarz umschalten, um die Lesbarkeit farbiger oder heller Untertitel zu prüfen.</li><li><strong>Vollbild-Vorschau</strong> – Über die Schaltfläche „Vollbild“ über der Vorschau, per Doppelklick ins Bild oder mit ⌘⇧F wird das Vorschaubild bildschirmfüllend angezeigt. Leertaste und Pfeiltasten steuern die Wiedergabe auch dort; Esc oder ⌘⇧F schließt die Vollbildansicht wieder.</li><li><strong>Schreiben mit mkvmerge</strong> – Die Einträge werden als PGS-Bildspur an der ersten Untertitelposition eingefügt und mit Standard- und Erzwungen-Flag geschrieben. Eine bestehende Standard/erzwungen-Spur wird dabei nur zurückgesetzt; gelöscht wird ausschließlich eine im Spuren-Bereich angeklickte Spur.</li><li><strong>Sichern</strong> – Die Bearbeitung lässt sich zusätzlich als SRT oder SUP ablegen, standardmäßig im Unterordner „Untertitel“ neben der Filmdatei, etwa zum späteren Einmischen mit anderen Werkzeugen. Der Unterordner verhindert, dass Abspieler wie VLC die Datei automatisch als zusätzliche Untertitelspur laden. Das app-eigene Projektformat (.mswproj) sichert alle Einträge samt Farbe, Position (auch X/Y-Versatz) und Stil sowie die eingebettete Schriftdatei und lädt alles vollständig wieder.</li><li><strong>Zeitversatz</strong> – Alle Einträge lassen sich gemeinsam um einen Wert in Sekunden verschieben, um eine Verzögerung von Bild und Ton auszugleichen.</li><li><strong>Prüfung nach dem Schreiben</strong> – Die neue Datei wird erneut gelesen und auf Spurbezeichnung, Standard- und Erzwungen-Flag sowie das Spurformat geprüft, bevor sie die Originaldatei ersetzt.</li><li><strong>Sicherung</strong> – Auf Wunsch wird die Originaldatei vor dem Einsetzen unter einem eigenen Namen mit Datum und Uhrzeit neben der Filmdatei abgelegt.</li><li><strong>Stilvorschau</strong> – Der bearbeitete Text kann zusätzlich zur PGS-Vorlage im Videobild eingeblendet werden, um Farbe, Schrift und Ausrichtung zu kontrollieren.</li><li><strong>Protokoll</strong> – Alle Lese-, Import-, Erkennungs-, Schreib- und Prüfschritte werden mit Zeitstempel im Fenster protokolliert.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.15.2</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.15.1</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.15.0</span><span class="date">04.11.2026</span><span class="change">Bildspur-Import zeigt beim Entpacken den echten Fortschritt („Bildspur wird entpackt … 37 %“); entpackte Spuren werden je Datei und Spur zwischengespeichert, sodass PGS-Vorlage und Import nicht mehr gleichzeitig dieselbe Filmdatei lesen; Platzprüfung vor dem Schreiben nutzt auf Netzvolumes die gemeldete Kapazität als Rückfall (dort meldet macOS für „wichtige“ Nutzung 0 Byte) und nennt frei/benötigt in der Meldung</span></li></ol><p class="more"><a href="../msw/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../msw/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../msw/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../msc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Structure Check</span></a><a class="pager-next" href="../brb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Blu Ray Builder</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

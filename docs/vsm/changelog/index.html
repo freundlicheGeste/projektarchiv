@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Spawn Menu – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../vsm/index.html">Vehicle Spawn Menu</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">GTA V · Versionshistorie</p>
+    <h1>Vehicle Spawn Menu</h1>
+    <p class="chapter-sub">20 Versionen seit November 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">1.14.1</span><span class="date">03.12.2026</span><span class="change">Untermenü-Schaltfläche einheitlich „Zurück“, Schließen nur noch über die Menütaste, Buchstabensprung in der Fahrzeugliste einer Kategorie statt in der Kategorienübersicht, Menühöhe schrumpft bei wenigen Einträgen auf den benötigten Platz</span></li><li><span class="version">1.14.0</span><span class="date">02.12.2026</span><span class="change">Buchstabensprung mit Pfeil links/rechts auch im Kategorien-Menü, neue INI-Option <code>OnlyDriveableVehicles</code> für Fahrzeuge mit Fahrersitz, Spawn-Notify vereinfacht, Menüeinträge nach 28 Zeichen mit <code>...</code> gekürzt</span></li><li><span class="version">1.13.1</span><span class="date">02.12.2026</span><span class="change">Hinweisleiste verwendet GTA-Eingabebefehle statt fester Controller-IDs und wechselt dadurch automatisch zwischen Tastatur- und Controller-Symbolen</span></li><li><span class="version">1.13.0</span><span class="date">02.12.2026</span><span class="change">Tastenbelegung als GTA-Hinweisleiste mit <code>AddInstructionalButton</code>, Werkstätten überarbeitet (LSC Burton, alphabetische LSC-Liste, Trennlinie vor Beekers und Bennys, automatische Umbenennung der Vorschau zu <code>lsc_burton.png</code>) und INI durch Gruppen übersichtlicher gegliedert</span></li><li><span class="version">1.12.0</span><span class="date">01.12.2026</span><span class="change">Modellfreigabe nach Spawn und Batch, korrigierte Spawn-Namen für Alias-Fahrzeuge und Suche über Enum-Aliase, Trennlinie zwischen Werkstätten und Bearbeitungsmodus, Vorschaubilder für Werkstätten, einstellbare Enter-Sperrzeit für Untermenüs über <code>SubmenuCooldownMs</code> (Standard 850 ms)</span></li><li><span class="version">1.11.0</span><span class="date">01.12.2026</span><span class="change">Motorzustand nach dem Spawn steuerbar: neue INI-Option <code>StartEngineAfterSpawn</code> (Standard <code>true</code>); im Batch-Modus bleibt der Motor unabhängig davon aus, damit keine Auspuffabgase im Screenshot erscheinen, und startet erst beim Beschleunigen</span></li><li><span class="version">1.10.0</span><span class="date">01.12.2026</span><span class="change">Hauptmenü neu geordnet: Hersteller, Kategorie-Filter, Kategorien und Fahrzeugname vor einer Trennlinie, danach Favoriten und Werkstätten; bei <code>EditMode=true</code> zusätzlich Bearbeitungsmodus, Menü-Position merken, Vorschau, Kamera Fahrzeugrichtung und Radio direkt umschaltbar; Bestätigungsdialog vor dem Löschen eines Favoriten; INI-Nachtrag robuster und F11 im Hersteller-Menü zusätzlich über die Tick-Abfrage erkannt</span></li><li><span class="version">1.9.0</span><span class="date">01.12.2026</span><span class="change">Batch-Fotomodus für die aktuell gefilterte Herstellerliste: <code>F11</code> startet die automatische Aufnahme von großem Bild und Vorschau für alle sichtbaren Fahrzeuge; vorhandene Bilder werden standardmäßig übersprungen, <code>Esc</code> bricht ab; neue INI-Optionen <code>BatchKey</code>, <code>BatchDelayMs</code> und <code>BatchSkipExisting</code></span></li><li><span class="version">1.8.0</span><span class="date">01.12.2026</span><span class="change">Neue INI-Option <code>MenuWidth</code> im Abschnitt <code>[Display]</code> für die Menübreite (100–320 Design-Pixel); Standard ist jetzt 190 statt 160; Menü, Header, Suchfeld, Markierung und Vorschau werden weiterhin zentriert und mitskaliert</span></li><li><span class="version">1.7.0</span><span class="date">01.12.2026</span><span class="change">Standardkamera über die INI einstellbar: <code>DefaultCameraForward</code>, <code>DefaultCameraLeft</code>, <code>DefaultCameraHeight</code> und <code>DefaultCameraTargetHeight</code> legen die relative Kameraposition zum Fahrzeug fest; Standardwerte 5 m vorne, 4 m links, 2 m hoch, Blickziel 0,7 m</span></li><li><span class="version">1.6.2</span><span class="date">01.12.2026</span><span class="change">Freecam führt die Kameraposition jetzt intern und setzt sie direkt, statt sie aus der Spielkamera zurückzulesen; Bewegungsrichtung wird aus der Kameradrehung berechnet; beim Einschalten mit aktivem Fahrzeug schließt sich das Menü automatisch</span></li><li><span class="version">1.6.1</span><span class="date">01.12.2026</span><span class="change">Freecam blockiert jetzt die gesamte Spielsteuerung, sodass Fahrzeug und Radio-Wheel nicht mehr reagieren; Tasten werden direkt ausgelesen; der Spieler wird für die Screenshot-Aufnahme ausgeblendet</span></li><li><span class="version">1.6.0</span><span class="date">01.12.2026</span><span class="change">Bearbeitungsmodus direkt im Hauptmenü ein- und ausschaltbar; <code>EditMode</code> in der INI steuert nur noch die Sichtbarkeit des Menüeintrags; Freecam-Tasten von der Fahrzeugsteuerung entkoppelt; Standardkamera näher an das Fahrzeug gerückt; F7 schaltet die Freecam</span></li><li><span class="version">1.5.0</span><span class="date">01.12.2026</span><span class="change">Neue INI-Option <code>SelectedFontColor</code> für die Schriftfarbe des ausgewählten Menüeintrags; <code>StatusColor</code> färbt nur noch die Statuszeile</span></li><li><span class="version">1.4.0</span><span class="date">01.12.2026</span><span class="change">Menü auf 160 Design-Pixel verschmälert; optionale Menüpositions-Erinnerung; optionales 16:9-Vorschaubild unter dem Menü aus kleiner Vorschaudatei; Bearbeitungsmodus mit Freecam, fester Spawn-Position und fester Kamera; F8 erstellt Screenshots in 2440×1440 und 480×270 unter scripts/VehicleSpawnMenu; F9 speichert Spawn- und Kamerawerte in der INI</span></li><li><span class="version">1.3.0</span><span class="date">01.12.2026</span><span class="change">Fahrzeugnamen und Statuszeile ohne harte Kürzung, Schrift vergrößert und Modname im Header doppelt so groß; Pfeiltasten links/rechts springen im Hersteller-Menü wie das Steuerkreuz; Favoriten speichern den vollständigen Fahrzeugzustand inklusive Farben, Livery, Mods, Neon, Reifen, Kennzeichen, DirtLevel und Radiostation und stellen ihn beim Spawn wieder her; Favoriten als JSON mit Lesen alter Textdateien</span></li><li><span class="version">1.2.1</span><span class="date">01.12.2026</span><span class="change">Menü nur noch in der Breite reduziert, Schriftgrößen wiederhergestellt; Spawn-by-Name als Eingabefeld direkt im Menü mit Live-Trefferliste statt eigenem Fenster</span></li><li><span class="version">1.2.0</span><span class="date">30.11.2026</span><span class="change">Menü auf halbe Breite reduziert; Fahrzeugnamen ohne Spawn-Name in Klammern; Controller-Hinweise in der Fußzeile bei Controllernutzung; Live-Suche im Hersteller-Menü; Buchstabensprung per A-Z und Steuerkreuz links/rechts; INI-Optionen für Menühöhe ohne Header, ein-/ausblendbaren Header und Farben für Header, Menü, Auswahl und Statuszeile</span></li><li><span class="version">1.1.0</span><span class="date">30.11.2026</span><span class="change">Menü oben mittig und schmaler; Controller öffnet ohne Flackern; Tastatureingaben werden nicht mehr doppelt gewertet; neue Herstellerliste alphabetisch mit Anzeigename wie im Spiel und Spawn-Name in Klammern; Kategorie-Filter zum Ausschließen von Kategorien, in der INI gespeichert</span></li><li><span class="version">1.0.0</span><span class="date">30.11.2026</span><span class="change">Erstversion: Fahrzeugliste zur Laufzeit über ScriptHookVDotNet Enhanced, Statuszeile mit Fahrzeuganzahl sowie Kategorie und Spawn-Name, Kategorienmenü, eigenes Eingabefenster für Spawn-Namen, Favoritenliste, INI für Tastatur und Controller, Cheat-Code und ModManager-Anbindung, Startanzeige über der Minimap</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../vsm/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

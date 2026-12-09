@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mkv Structure Check – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../msc/index.html">Mkv Structure Check</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Mkv Structure Check</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Mkv Structure Check</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Strukturprüfung</strong> – Liest den Kopfbereich jeder MKV-Datei und vergleicht die Position des Spurkopfs mit dem ersten Cluster. Zugleich wird der erste <code>SeekHead</code> gelesen: Fehlt dort der <code>Cues</code>-Eintrag und verweist er stattdessen auf einen zweiten Kopf, ist der Index für Fernseher nicht erreichbar. Der Kopfbereich wird dafür höchstens ein Megabyte gelesen, die Prüfung bleibt also auch bei großen Sammlungen schnell.</li><li><strong>Ordner- und NAS-Suche</strong> – Durchsucht einen wählbaren Ordner samt Unterordnern nach <code>.mkv</code>-Dateien und überspringt auf Wunsch Systemordner wie <code>#recycle</code> und <code>#luggage</code>.</li><li><strong>Ergebnisliste</strong> – Zeigt je Datei Name, Pfad, Größe und Zustand: „In Ordnung“, „Spurkopf am Dateiende“, „Kein Spurkopf im Kopfbereich“, „Index nur im zweiten Kopf“ oder „Nicht lesbar“. Über das Kästchen „Nur Auffälligkeiten“ lässt sich die Liste auf die Probleme einschränken.</li><li><strong>Reparatur per Remux</strong> – Schreibt auffällige Dateien mit mkvmerge neu. Dabei wird nichts neu kodiert, nur der Container in der richtigen Reihenfolge aufgebaut. Die Originaldatei wird erst ersetzt, wenn die neue Datei geprüft ist.</li><li><strong>Prüfung vor dem Ersetzen</strong> – Nach dem Remux prüft die App erneut die Struktur, vergleicht Laufzeit und Spurenzahl mit dem Original und spielt auf Wunsch drei Sekunden mit ffmpeg zur Probe ab.</li><li><strong>Sicherer Austausch</strong> – Die reparierte Datei wird zunächst unter einem Zwischennamen abgelegt, die alte umbenannt und erst danach entfernt. Schlägt ein Schritt fehl, bleibt die Originaldatei erhalten.</li><li><strong>Platzprüfung</strong> – Vor dem Remux wird der freie Speicher geprüft, weil kurzzeitig eine zweite Datei entsteht und der alte Stand auf NAS-Freigaben im Papierkorb belegt bleibt. Gerechnet wird mit der doppelten Dateigröße; reicht der Platz nicht, meldet die App das vor dem Start.</li><li><strong>Papierkorb-Aufräumen</strong> – NAS-Systeme wie Synology verschieben gelöschte Dateien nach <code>#recycle</code>. Auf Wunsch entfernt die App den Eintrag der gerade ersetzten Datei wieder, damit die Reparatur den Speicher nicht auffüllt.</li><li><strong>Protokoll</strong> – Jeder Schritt erscheint mit Zeitstempel im Protokollbereich, inklusive Fehlermeldungen von mkvmerge.</li><li><strong>Abbruch</strong> – Prüfung und Reparatur lassen sich jederzeit abbrechen; die laufende Datei wird dabei nicht beschädigt.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Schritt</th><th>Aktion</th></tr></thead><tbody><tr><td data-label="Schritt">Ordner wählen</td><td data-label="Aktion">Pfad eintippen oder über die Schaltfläche mit dem Ordnersymbol auswählen</td></tr><tr><td data-label="Schritt">Prüfen</td><td data-label="Aktion">Schaltfläche „Prüfen“ oder ⌘P – die App sucht und prüft alle MKV-Dateien</td></tr><tr><td data-label="Schritt">Ergebnis lesen</td><td data-label="Aktion">Statusspalte und Protokoll zeigen, welche Dateien einen Remux brauchen</td></tr><tr><td data-label="Schritt">Reparieren</td><td data-label="Aktion">Schaltfläche „Reparieren“ oder ⌘R – nach Bestätigung werden alle auffälligen Dateien neu geschrieben</td></tr><tr><td data-label="Schritt">Abbrechen</td><td data-label="Aktion">Während eines Laufs erscheint statt „Prüfen“ die Schaltfläche „Abbrechen“</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Bedeutung">System, Hell oder Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Bedeutung">Farbe der Schaltflächen und Hervorhebungen (acht Vorgaben oder eigene Farbe)</td></tr><tr><td data-label="Einstellung">Fenster</td><td data-label="Bedeutung">Breite, Höhe, Vorgaben und „Setzen“</td></tr><tr><td data-label="Einstellung">Systemordner überspringen</td><td data-label="Bedeutung">Blendet Ordner wie <code>#recycle</code> und <code>#luggage</code> aus</td></tr><tr><td data-label="Einstellung">Testwiedergabe</td><td data-label="Bedeutung">Spielt die reparierte Datei drei Sekunden mit ffmpeg zur Probe ab</td></tr><tr><td data-label="Einstellung">Papierkorb-Eintrag entfernen</td><td data-label="Bedeutung">Löscht den alten Stand nach dem Austausch aus dem NAS-Papierkorb (<code>#recycle</code>), damit der Platz wieder frei wird</td></tr><tr><td data-label="Einstellung">Werkzeuge</td><td data-label="Bedeutung">Zeigt, ob mkvmerge und ffmpeg gefunden wurden, und sucht erneut</td></tr></tbody></table></div>
+<p>Die Karte „Fenster“ setzt Breite und Höhe des App-Fensters in Punkten. Die Vorgaben „Desktop“, „Minimal“ und „Standard“ füllen die Felder, „Setzen“ übernimmt die Größe und zentriert das Fenster.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS ab Version 12 (Monterey).</li><li>MKVToolNix mit <code>mkvmerge</code> (Prüfen und Reparieren), installierbar über <code>brew install mkvtoolnix</code>.</li><li>FFmpeg mit <code>ffmpeg</code> nur für die optionale Testwiedergabe (<code>brew install ffmpeg</code>).</li><li>Schreibzugriff auf den gewählten Ordner für die Reparatur; für die reine Prüfung genügt Leserecht.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Netzwerkvolume</td><td data-label="Kennung">kTCCServiceSystemPolicyNetworkVolumes</td><td data-label="Wird benötigt für">Zugriff auf Freigaben unter <code>/Volumes</code> (NAS)</td><td data-label="Ohne Freigabe">Der Ordner lässt sich nicht öffnen, die Prüfung meldet einen fehlenden Ordner</td></tr><tr><td data-label="Berechtigung">Dateien und Ordner</td><td data-label="Kennung">kTCCServiceSystemPolicyDownloadsFolder</td><td data-label="Wird benötigt für">Zugriff auf den Downloads-Ordner, falls dort geprüft wird</td><td data-label="Ohne Freigabe">Nur dieser Ordner bleibt unlesbar, andere Ordner funktionieren</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<ul><li>Der Kopfbereich wird als EBML-Struktur gelesen: EBML-Kopf, Segment und die Elemente bis zum ersten Cluster. Die Positionen von <code>Tracks</code>, <code>Cues</code> und <code>Chapters</code> werden dabei festgehalten.</li><li>Eine Datei gilt als abspielbar aufgebaut, wenn <code>Tracks</code> vor dem ersten Cluster liegt. Fehlt <code>Tracks</code> im gelesenen Bereich, meldet die App das ebenfalls.</li><li>Die Reparatur ruft <code>mkvmerge -o &lt;zwischendatei&gt; &lt;datei&gt;</code> auf und wertet den Fortschritt aus der mkvmerge-Ausgabe aus.</li><li>Die Prüfung nach dem Remux vergleicht Laufzeit sowie Video-, Audio- und Untertitelspuren über <code>mkvmerge -J</code> mit dem Original.</li><li>Einstellungen liegen in den Benutzer-Voreinstellungen (<code>UserDefaults</code>), es gibt keine Konfigurationsdatei.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die einzige Icon-Quelldatei ist <code>resources/msc_icon.png</code>. Sie wird bei jedem Bau über <code>sips</code> und <code>iconutil</code> in eine <code>AppIcon.icns</code> umgewandelt; die Mipmaps im Bundle werden nicht von Hand gepflegt.</p>
+    <p class="back"><a href="../../msc/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

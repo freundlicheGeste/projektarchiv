@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disc Slim · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 29 · macOS</p>
+      <h1>Disc Slim</h1>
+      <p class="chapter-sub">macOS · Version 0.1.7 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/dsl.png" alt=""></span>
+  </header>
+  <div class="lead"><p>DiscSlim ist eine macOS-App, die einzelne Ordner und Dateien aus einem ISO-Image mit Blu-ray-Struktur entfernt. Sie liest das UDF-Dateisystem des Images direkt, zeigt den Inhalt als Baum mit Größenangaben und markiert auf Wunsch selbst Einträge, die zu Release-Gruppen oder bekannten Account-Dateien passen. Beim Schreiben entsteht neben dem Original ein neues Image, in dem nur die markierten Verzeichniseinträge fehlen – alle Bild- und Tondaten bleiben unverändert. Weil das Dateisystem UDF 2.50 erhalten bleibt, ist das Ergebnis weiterhin für Blu-ray-Player gültig, anders als beim Entpacken und Neubauen mit <code>mkisofs</code>. Das Original wird nie verändert, und dank APFS-Klon dauert das Schreiben nur Sekunden.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Image öffnen</strong> – ISO per Dialog, per Doppelklick im Finder, per Drag &amp; Drop oder über das Menü; erkannt wird UDF 2.50 mit Metadaten-Partition und deren Spiegel.</li><li><strong>Inhaltsbaum</strong> – Ordner lassen sich aufklappen, Dateien zeigen ihre Größe; die oberste Ebene wird beim Öffnen bereits eingelesen.</li><li><strong>Markieren</strong> – Kontrollkästchen an jedem Eintrag; ein markierter Ordner entfernt seinen gesamten Inhalt mit, Kindzeilen werden dann als mitgelöscht angezeigt.</li><li><strong>Vorschläge</strong> – markiert automatisch Einträge mit „premium“ oder „account“ im Namen sowie Ordner, die dem Release-Kürzel am Ende des Dateinamens entsprechen (etwa <code>…-MAMA</code>).</li><li><strong>Bereinigtes Image schreiben</strong> – entfernt die markierten Einträge aus den Verzeichnissen des UDF-Images und schreibt das Ergebnis als <code>&lt;Name&gt;-bereinigt.iso</code> neben das Original.</li><li><strong>Datenträger-Name</strong> – schreibt einen eigenen Volume-Namen ins Image; er erscheint später als Name des eingebundenen Volumes und auf gebrannten Discs.</li><li><strong>Brennen</strong> – übergibt das fertige Image an <code>cdrecord</code>, erkennt Laufwerk und Medium, zeigt den Fortschritt in MB und wirft die Disc auf Wunsch nach dem Brennen aus.</li><li><strong>Prüfung</strong> – bindet das neue Image nach dem Schreiben ein und kontrolliert, dass die entfernten Einträge wirklich fehlen und alle übrigen Dateien vorhanden sind.</li><li><strong>Inhalt entpacken</strong> – kopiert den kompletten Inhalt des Images in einen frei gewählten Ordner, etwa zur Kontrolle mit anderen Programmen.</li><li><strong>Protokoll</strong> – jede Aktion wird mit Uhrzeit festgehalten und bleibt in der App einsehbar.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.7</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.1.6</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.1.5</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li></ol><p class="more"><a href="../dsl/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dsl/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dsl/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../bst/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Bar Stats</span></a><a class="pager-next" href="../jds/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">JDownloader Setup</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

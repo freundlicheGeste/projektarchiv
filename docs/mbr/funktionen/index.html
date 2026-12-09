@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu Bar Reference – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../mbr/index.html">Menu Bar Reference</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Menu Bar Reference</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Menu Bar Reference</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Status-Item</strong> – Template-Symbol und optionaler Text in 12 pt mit Tabellenziffern; Symbol und Info lassen sich getrennt ausblenden.</li><li><strong>Popover</strong> – transluzente Fläche mit drei Bereichen und Fußleiste; die Kopfzeile ist optional und standardmäßig ausgeblendet.</li><li><strong>Übersicht</strong> – Statuskarten für Prozessor mit Verlaufsgrafik, Arbeitsspeicher mit Fortschritt und Zustands-Pille, Batterie und Speicherplatz sowie die Laufzeit des Macs.</li><li><strong>Steuerung</strong> – sechs gespeicherte Schalter für Werte und Status-Item, das Aktualisierungsintervall und zwei Aktionszeilen.</li><li><strong>Komponenten</strong> – Galerie aller Kit-Bausteine: Schaltflächen, Segmente, Dropdown, Textfelder, Regler, Statuszeilen, drei Schalter-Varianten, Aktionszeilen und Zustands-Pillen.</li><li><strong>Einstellungsfenster</strong> – Erscheinungsbild, Akzentfarbe, Popover-Breite, Kopfzeile und Über-Kachel mit Versionsnummer.</li><li><strong>Kopfzeile</strong> – optional; links App-Name und Beschreibung, rechts die Version als Badge in der Akzentfarbe.</li><li><strong>Rechtsklick-Menü</strong> – Fallback mit Einstellungen und Beenden, falls das Popover nicht erreichbar ist.</li><li><strong>Snapshot-Modus</strong> – rendert das Popover per <code>--snapshot &lt;Pfad&gt;</code> offscreen als PNG für die Sichtprüfung.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Bedienung</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Bedienung">Klick auf das Status-Symbol</td><td data-label="Wirkung">Öffnet oder schließt das Popover.</td></tr><tr><td data-label="Bedienung">Rechtsklick auf das Status-Symbol</td><td data-label="Wirkung">Öffnet das Fallback-Menü mit Einstellungen und Beenden.</td></tr><tr><td data-label="Bedienung">Fußleiste links</td><td data-label="Wirkung">Wechselt zwischen Übersicht, Steuerung und Komponenten.</td></tr><tr><td data-label="Bedienung">Fußleiste rechts</td><td data-label="Wirkung">Öffnet die Einstellungen oder beendet die App.</td></tr><tr><td data-label="Bedienung">Klick außerhalb oder Escape</td><td data-label="Wirkung">Schließt das Popover.</td></tr><tr><td data-label="Bedienung">Schalter in Steuerung</td><td data-label="Wirkung">Bestimmt, welche Werte im Status-Item erscheinen.</td></tr><tr><td data-label="Bedienung">Menüleiste Info / Icon</td><td data-label="Wirkung">„Menüleiste Info anzeigen“ und „Menüleisten-Icon anzeigen“ steuern Text und Symbol getrennt.</td></tr><tr><td data-label="Bedienung">Intervall in Steuerung</td><td data-label="Wirkung">2 s, 5 s, 10 s, 30 s oder 60 s für die Live-Werte.</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Werte</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Werte">System, Hell, Dunkel</td><td data-label="Wirkung">Folgt macOS oder erzwingt ein Design.</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Werte">Acht Vorgaben und eigene Farbe</td><td data-label="Wirkung">Färbt Schaltflächen, Schalter und Hervorhebungen.</td></tr><tr><td data-label="Einstellung">Popover-Breite</td><td data-label="Werte">280 bis 460 pt</td><td data-label="Wirkung">Feste Breite des Popovers, Standard 340 pt.</td></tr><tr><td data-label="Einstellung">Popover-Höhe</td><td data-label="Werte">400 bis 800 pt</td><td data-label="Wirkung">Feste Höhe für alle Bereiche, Standard 600 pt.</td></tr><tr><td data-label="Einstellung">Kopfzeile</td><td data-label="Werte">Ein, Aus</td><td data-label="Wirkung">Blendet App-Name, Beschreibung und Versions-Badge ein. Standard: Aus.</td></tr><tr><td data-label="Einstellung">Über</td><td data-label="Werte">–</td><td data-label="Wirkung">Zeigt App-Name, Version, Kurzbeschreibung und Copyright.</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer</li><li>Apple Silicon (arm64)</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Die App liest ausschließlich Systemwerte, die ohne Freigabe verfügbar sind.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>SwiftUI-Oberfläche mit AppKit-Status-Item und <code>NSPopover</code> (<code>.transient</code>).</li><li><code>SystemSampler</code> liest Prozessorlast über <code>host_statistics</code>, Arbeitsspeicher über <code>host_statistics64</code>, Batterie über IOKit und Speicherplatz über <code>URLResourceValues</code>.</li><li>Einstellungen liegen in <code>UserDefaults</code>; es gibt keine INI-Datei.</li><li>Die Standard-Akzentfarbe steht als Hex-Wert in <code>AppInfo.defaultAccent</code> und gilt beim ersten Start.</li><li>Timer läuft nur für das Status-Item; die Übersicht wird bei geöffnetem Popover aktualisiert.</li><li>Das Status-Item wird auch bei geöffnetem Popover weiter aktualisiert; Änderungen an den Werten sind dadurch sofort in der Menüleiste sichtbar.</li><li>Die Popover-Höhe ist mit 600 pt für alle Bereiche gleich; ein Bereichswechsel tauscht nur den Inhalt, nicht die Größe.</li><li>Das UI-Kit liegt getrennt in <code>ui/kit/</code> und enthält <code>BarTheme</code>, <code>BarControls</code>, <code>BarPopover</code>, <code>BarHeader</code>, <code>BarSection</code>, <code>BarStatusRow</code>, <code>BarToggleCard</code>, <code>BarActionRow</code>, <code>BarFooter</code> und <code>BarAboutCard</code>.</li><li><code>BarTextField</code> ist ein eigenes <code>NSTextField</code> statt eines SwiftUI-<code>TextField</code>: Nur so folgen Cursorstrich und Textauswahl auch nach einem Wechsel der Akzentfarbe der neuen Farbe, weil SwiftUI <code>.tint</code> den bereits bestehenden Feld-Editor nicht aktualisiert.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Quelldatei ist <code>resources/mbr_icon.png</code>. <code>build-app.sh</code> erzeugt daraus bei jedem Bau die zehn Größen der <code>AppIcon.icns</code> und legt sie ins App-Bundle.</p>
+    <p class="back"><a href="../../mbr/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

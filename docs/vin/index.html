@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Inspector · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#win">Windows und .NET</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 62 · Windows und .NET</p>
+      <h1>Video Inspector</h1>
+      <p class="chapter-sub">Windows und .NET · Version 0.3.2 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/vin.png" alt=""></span>
+  </header>
+  <div class="lead"><p>VideoInspector ist eine Konsolen-App (.NET 8), die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p entspricht. Zusätzlich prüft sie die Videotitel gegen die <code>movie.nfo</code> und kann sie auf Wunsch korrigieren. Die App wandert rekursiv durch einen Filmordner und liest von jeder Videodatei die native Auflösung, den Videotrack-Titel und die tatsächliche Dateidauer über <code>mediainfo</code> aus. Berichte schreibt sie als Textdateien mit Zeitstempel in den App-Ordner. Als 1080p gelten auch beschnittene Rips (z. B. 1920x800 bei 2,35:1) und Videos mit 1080 Pixeln Höhe (z. B. 1792x1080); 4K/UHD, 720p, DVD-Qualitäten und sehr niedrige Auflösungen fallen heraus.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Auflösungs-Scan</strong> – läuft bei jedem Start mit und prüft den Filmordner rekursiv nach Videodateien (Endungen konfigurierbar).</li><li>Auflösungsermittlung über <code>mediainfo</code> (parallel, mit Fortschrittsanzeige).</li><li>Einstufung in Auflösungsklassen: 4K/UHD, über 1080p, 1080p, 720p/sonstiges HD, 576p/DVD, niedrig, unbekannt.</li><li>Bericht <code>&lt;ts&gt;_Nicht1080p.txt</code>, gruppiert nach Filmordner; nicht auswertbare Dateien werden gesondert ausgewiesen.</li><li><strong>Titelprüfung</strong> – läuft bei jedem Start mit und prüft jeden MKV-Videotrack-Titel gegen den Soll-Titel aus der <code>movie.nfo</code> und der tatsächlichen Dateidauer.</li><li>Sollmuster: <code>&lt;dt. Filmname&gt; (&lt;Jahr&gt;) &lt;engl. Filmname&gt; [&lt;x&gt;mins / hh:mm:ss][tmdbid:&lt;id&gt;]</code>, z. B. <code>12 Monkeys (1995) Twelve Monkeys [129mins / 02:09:24][tmdbid:63]</code> oder <code>Chaos (2005) [106mins / 01:46:00][tmdbid:16869]</code>.</li><li>Der englische (Original-)Titel entfällt, wenn er vom deutschen nicht abweicht; Minuten und Uhrzeit stammen aus der Videodauer der Datei, nicht aus der <code>&lt;runtime&gt;</code>-Angabe der nfo – so stimmen Extended- und Theatrical-Fassungen.</li><li>Datenquellen: <code>title</code>, <code>originaltitle</code>, <code>year</code>, <code>tmdbid</code> aus <code>movie.nfo</code>; fehlt ein Bestandteil, wird die Datei mit Begründung als Fehler ausgewiesen.</li><li>MP4-Dateien haben keinen Videotrack-Titel und erscheinen als „nicht unterstützt“; Bericht <code>&lt;ts&gt;_Videotitel.txt</code> mit den Abschnitten Abweichungen, Nicht auswertbar und Nicht unterstützt.</li><li><strong>Titel korrigieren (<code>--fix-titles</code>)</strong> – setzt abweichende Videotitel mit <code>mkvpropedit</code> (MKVToolNix) ins Video; geändert wird nur der Name des Videotracks im MKV-Header, kein Remux, Audio- und Untertitelspuren bleiben unangetastet.</li><li>Ablauf: Titelprüfung wie oben, Vorschau der ersten 10 Korrekturen (Alt → Neu) und Gesamtanzahl, Rückfrage <code>Sollen jetzt N Videodateien korrigiert werden? [j/N]</code>.</li><li>Nach Bestätigung: Titel-Backup <code>&lt;ts&gt;_TitelBackup.txt</code> (Pfad und alter Titel), <code>mkvpropedit</code>-Lauf mit Fortschrittsanzeige, anschließend Verifikation und Bericht <code>&lt;ts&gt;_Titelkorrektur.txt</code> mit Alt, Neu und Ergebnis je Datei.</li><li>Ohne <code>--fix-titles</code> wird nichts geschrieben.</li><li><strong>Titelliste (<code>--title-list</code>)</strong> – schreibt eine alphabetisch sortierte Liste aller Videotitel, eine Zeile je MKV-Datei, ohne Kopfzeile, UTF-8 ohne BOM; die Sortierung folgt der deutschen Reihenfolge, Umlaute werden in der Normalform NFC abgelegt.</li><li>Ziel: <code>Titles.TitleListFile</code> aus der INI, Standard <code>_filmInfos/Videotitel.txt</code> (relativ zum Scanordner; ein absoluter Pfad ist ebenfalls erlaubt).</li><li>Die Datei wird bei jedem Aufruf komplett neu geschrieben, ein Zeitstempel ist nicht enthalten; kombinierbar mit <code>-x</code>, dann werden zuerst die Titel korrigiert und danach die Liste geschrieben.</li><li><strong>Weitere</strong> – Berichte mit Zeitstempel im Dateinamen; die INI-Konfiguration wird beim ersten Start automatisch erzeugt.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.2</span><span class="date">09.10.2026</span><span class="change">Fehlerbehebung – die nach outputs/ kopierte macOS-Binary wurde beim Start von macOS 26 gekillt (ungültige Seiten-Signatur nach dem Kopieren); build-app.sh signiert sie nach dem Kopieren jetzt neu</span></li><li><span class="version">0.3.1</span><span class="date">09.10.2026</span><span class="change">Startparameter als Kommentarblock oben in der VideoInspector.ini – wird bei bestehenden INI-Dateien beim Start automatisch nachgetragen</span></li><li><span class="version">0.3.0</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), Meldung mit Ordnerliste wenn die Freigabe eingehängt ist aber der Ordner fehlt, Fortschritt beim Warten, neuer INI-Schlüssel AutoMount, fehlende INI-Schlüssel werden nachgetragen</span></li></ol><p class="more"><a href="../vin/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../vin/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vin/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../unf/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Unicode Name Fixer</span></a><a class="pager-next" href="../qnt/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Quick Notes</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

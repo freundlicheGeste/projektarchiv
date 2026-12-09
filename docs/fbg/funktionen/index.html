@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Budget – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fbg/index.html">Film Budget</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Film Budget</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Film Budget</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Videodeckel</strong> – Für jede Datei entsteht die 2-Pass-Bitrate, mit der die Videospur höchstens die eingestellte Größe erreicht. Die Reserve (Standard 2 Prozent) fängt ab, wenn der Encoder knapp überzieht.</li><li><strong>VBV-Deckel</strong> – Zur Bitrate gehört der passende Ausdruck <code>vbv-maxrate</code>/<code>vbv-bufsize</code> für einen einzigen Lauf mit RF 22. Damit ist die Obergrenze durch die Konstruktion garantiert und nicht nur geschätzt.</li><li><strong>Zielgesamtgröße</strong> – Dieselbe Rechnung für die fertige Datei, inklusive Tonspuren, Untertiteln und Container-Zuschlag.</li><li><strong>Tonvergleich</strong> – AC3-Größen sind exakt (Bitrate mal Laufzeit, je Tonspur). Die Passthru-Größe stammt aus der Quelldatei; geschätzte Werte sind mit einem Stern markiert. So ist auf einen Blick zu sehen, wie viel eine AC3-Tonspur gegenüber Passthru spart.</li><li><strong>RF-22-Prognose</strong> – Auf Wunsch kodiert die App einige kurze Fenster mit genau dem gewählten Preset (ohne Bitraten-Deckel) und nennt Mittelwert und obere Grenze. Liegt die obere Grenze unter dem Deckel, reicht RF 22; sonst meldet die Zeile „2-Pass nötig“.</li><li><strong>Deckelwarnung</strong> – Enthält das Preset einen festen <code>vbv-maxrate</code>, der unter der nötigen Bitrate liegt, weist die App darauf hin und liefert den ersetzenden Ausdruck.</li><li><strong>Kopieren</strong> – Bitrate, Extra Options, HandBrakeCLI-Befehl und die komplette Liste landen per Klick in der Zwischenablage.</li><li><strong>Protokoll</strong> – Jeder Lese- und Messvorgang wird mit Zeitstempel festgehalten, höchstens 400 Zeilen.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<ol><li>Dateien oder Ordner ins Fenster ziehen oder über „Dateien wählen“ aufnehmen. Auch der Finder kann Dateien an die App übergeben; sie landen dann in der Liste.</li><li>In der Karte „Deckel und Ziel“ Videodeckel, Zielgesamtgröße, AC3-Bitrate und Reserve einstellen. Die Werte gelten sofort für alle Zeilen.</li><li>In der Kopfzeile das HandBrake-Preset als JSON wählen. Erkannt werden Encoder, Qualitätsstufe und ein vorhandener Bitraten-Deckel.</li><li>In der Zeile die Bitrate ablesen; „Kopieren“ legt die Extra Options in die Zwischenablage. Das Info-Symbol öffnet alle Werte samt Tonvergleich, Prognose und Befehl.</li><li>Für die Entscheidung „RF 22 oder 2-Pass“ die Prognose messen. Sie kodiert je Film die eingestellte Zahl kurzer Fenster und braucht je nach Material einige Minuten.</li></ol>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Vorgabe</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>videoCapMB</code></td><td data-label="Vorgabe"><code>3000</code></td><td data-label="Bedeutung">Obergrenze der Videospur in MB</td></tr><tr><td data-label="Schlüssel"><code>targetMB</code></td><td data-label="Vorgabe"><code>24400</code></td><td data-label="Bedeutung">Zielgesamtgröße in MB (Datenträger-Ziel)</td></tr><tr><td data-label="Schlüssel"><code>ac3Kbps</code></td><td data-label="Vorgabe"><code>448</code></td><td data-label="Bedeutung">Bitrate jeder AC3-Tonspur in kbit/s</td></tr><tr><td data-label="Schlüssel"><code>reservePercent</code></td><td data-label="Vorgabe"><code>2</code></td><td data-label="Bedeutung">Sicherheitsabstand auf die errechnete Bitrate</td></tr><tr><td data-label="Schlüssel"><code>presetPath</code></td><td data-label="Vorgabe">automatisch gesucht</td><td data-label="Bedeutung">Pfad zum HandBrake-Preset als JSON</td></tr><tr><td data-label="Schlüssel"><code>sampleCount</code></td><td data-label="Vorgabe"><code>8</code></td><td data-label="Bedeutung">Zahl der Proben je Film für die Prognose</td></tr><tr><td data-label="Schlüssel"><code>sampleSeconds</code></td><td data-label="Vorgabe"><code>10</code></td><td data-label="Bedeutung">Länge einer Probe in Sekunden</td></tr><tr><td data-label="Schlüssel"><code>appearance</code></td><td data-label="Vorgabe"><code>system</code></td><td data-label="Bedeutung">System, Hell oder Dunkel</td></tr><tr><td data-label="Schlüssel"><code>accentHex</code></td><td data-label="Vorgabe"><code>E07B1A</code></td><td data-label="Bedeutung">Akzentfarbe</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 oder neuer, Apple Silicon.</li><li><code>ffprobe</code> (Homebrew: <code>brew install ffmpeg</code>).</li><li><code>HandBrakeCLI</code> für die Prognose (Homebrew: <code>brew install handbrake</code>).</li><li>Ein HandBrake-Preset als JSON, üblicherweise das FHD-Preset mit RF 22.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Zugriff auf „Downloads“</td><td data-label="Kennung"><code>NSDownloadsFolderUsageDescription</code> / <code>kTCCServiceSystemPolicyDownloadsFolder</code></td><td data-label="Wird benötigt für">Automatisches Finden des FHD-Presets und Lesen von Videodateien aus „Downloads“</td><td data-label="Ohne Freigabe">Der Preset-Pfad bleibt leer und muss von Hand gewählt werden; Dateien außerhalb von „Downloads“ lassen sich weiterhin über den Auswahldialog und per Ziehen öffnen.</td></tr></tbody></table></div>
+<p>Alle übrigen Dateien öffnet die App ausschließlich auf ausdrückliche Auswahl (Ziehen oder Auswahldialog); dafür fragt macOS nicht gesondert. Das Protokoll schreibt die App unter <code>~/Library/Application Support/FilmBudget/</code>.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Die Spur- und Laufzeitdaten kommen aus dem MKV-Kopf; ein 32-GB-Film ist in unter einer Sekunde gelesen.</li><li>Die Bitrate entsteht aus <code>Zielgröße × 8 ÷ Laufzeit</code>, mit Reserve und Abrundung auf 10 kbit/s. Die Tonspur geht mit <code>Bitrate × Laufzeit</code> ein, der Container mit 0,3 Prozent, mindestens 4 MB.</li><li>Die Prognose importiert das Preset in eine Kopie ohne <code>VideoOptionExtra</code>, kodiert je Probe ein Fenster ohne Ton und liest die Videobitrate aus der Mux-Zeile von HandBrake.</li><li>Gespeichert wird über <code>UserDefaults</code>; es gibt keine Konfigurationsdatei.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Eine exakte Vorhersage der RF-22-Größe ist vor dem Kodieren nicht möglich: dieselbe Datei braucht je nach Szene zwischen 3 und 30 Mbit/s. Die Prognose ist deshalb eine Stichprobe mit oberer Grenze, keine Garantie.</li><li>Die Garantie kommt aus der Rechnung: 2-Pass mit Reserve oder der VBV-Deckel für einen einzigen Lauf.</li><li>Passthru-Größen bei DTS-HD MA und TrueHD sind Schätzungen, weil der MKV-Kopf keine Nutzdatenrate dieser Formate führt.</li><li>Untertitelgrößen sind Schätzungen (PGS rund 45 kbit/s je Spur); sie wirken nur auf die Gesamtgröße, nicht auf den Videodeckel.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<ul><li>Quelle: <code>resources/fbg_icon.png</code></li><li>Das Build-Script erzeugt daraus bei jedem Lauf <code>AppIcon.icns</code> mit allen zehn Größen.</li></ul>
+    <p class="back"><a href="../../fbg/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

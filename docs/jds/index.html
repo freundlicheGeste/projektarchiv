@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JDownloader Setup · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 30 · macOS</p>
+      <h1>JDownloader Setup</h1>
+      <p class="chapter-sub">macOS · Version 0.2.8 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/jds.png" alt=""></span>
+  </header>
+  <div class="lead"><p>JDownloaderSetup ist eine kleine macOS-App, die JDownloader 2 auf einem Mac installiert und dabei die wichtigsten Einstellungen gleich mitbringt. Sie richtet das dunkle Theme mit Ubuntu-Schrift ein, blendet Werbebanner und Spenden-Tab aus und verhindert das Popup bei neuen Links im Hintergrund. Auf Wunsch lädt sie die neueste JDownloader-Version aus dem Internet, statt die mitgelieferte Installationsdatei zu verwenden. Ein optionaler Eingriff sorgt dafür, dass der Prozenttext im Fortschrittsbalken lesbar bleibt.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Installation</strong> – Entpackt die mitgelieferte oder heruntergeladene DMG und installiert JDownloader 2 still nach <code>/Applications/JDownloader2</code>.</li><li><strong>Theme</strong> – Kopiert das dunkle Theme samt Ubuntu-Schrift in die JDownloader-Installation und aktiviert es.</li><li><strong>Werbefrei</strong> – Deaktiviert das Werbebanner, den Spenden-Tab und den Premium-Button in der Statusleiste.</li><li><strong>Benachrichtigungen</strong> – Schaltet das Popup für neue Links ab, wenn JDownloader nicht im Vordergrund ist.</li><li><strong>Spalten</strong> – Blendet in der Downloadansicht die Spalten „Verbindung“ und „Kommentar“ aus.</li><li><strong>Entpacken</strong> – Löscht Archive nach erfolgreichem Entpacken unwiderruflich.</li><li><strong>Toolbar</strong> – Entfernt den Button „Auf Aktualisieren überprüfen“ aus der Werkzeugleiste.</li><li><strong>Deinstaller</strong> – Verschiebt eine vorhandene Installation, Verknüpfungen und Reste in den Papierkorb; optional automatisch vor der Neuinstallation.</li><li><strong>Ohne Desktop-Verknüpfung</strong> – Der Installer wird so aufgerufen, dass keine Verknüpfung auf dem Schreibtisch entsteht.</li><li><strong>Fortschrittsbalken</strong> – Passt auf Wunsch die Farbe des Fortschrittsbalkens an, damit der Prozenttext lesbar bleibt.</li><li><strong>Erweiterungen</strong> – Verwirft nach dem ersten Start den Erweiterungs-Cache, damit der Archiventpacker und alle weiteren Erweiterungen in den Einstellungen erscheinen.</li><li><strong>Online oder offline</strong> – Nutzt standardmäßig die gebündelte DMG; alternativ wird die neueste Version von MEGA geladen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.8</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.2.7</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.2.6</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li></ol><p class="more"><a href="../jds/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../jds/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../jds/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dsl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Disc Slim</span></a><a class="pager-next" href="../lgs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Luggage Sorter</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

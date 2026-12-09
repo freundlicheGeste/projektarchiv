@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blu Ray Builder · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 24 · macOS</p>
+      <h1>Blu Ray Builder</h1>
+      <p class="chapter-sub">macOS · Version 0.8.3 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/brb.png" alt=""></span>
+  </header>
+  <div class="lead"><p>BluRayBuilder baut aus einer von Blu-ray gerippten MKV wieder eine abspielbare Blu-ray-Struktur. Die App liest Spuren, Sprachen, Kapitel sowie die Kennzeichnungen „Standard“ und „Forced“ aus der MKV und übernimmt sie in die neue Disc. Passt der Film nicht auf das gewählte Ziel, wird nur das Bild neu kodiert, während Ton und Untertitel unverändert bleiben. Das Ergebnis wird als BDMV-Ordner und/oder ISO abgelegt und kann anschließend – optional – direkt gebrannt werden.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Quellprüfung</strong> – liest Dauer, Bildformat, Bildrate, Spuren, Sprachen, Kapitel und Datenmengen über MKVToolNix und ffprobe.</li><li><strong>Flag-Übernahme</strong> – eine als Standard markierte Tonspur wird zur Startspur der Disc; Untertitelspuren lassen sich je Spur auf „Aus“, „Standard“ oder „Forced“ stellen.</li><li><strong>Forced-Untertitel</strong> – „Forced“ setzt im tsMuxeR-Meta-File <code>default=forced</code>, „Standard“ setzt <code>default=all</code>. Der Player blendet Forced-Spuren auch bei ausgeschalteten Untertiteln ein.</li><li><strong>Duplikaterkennung</strong> – DTS-Core-Spuren, deren Inhalt bereits im DTS-HD-MA-Track steckt, werden per Bitstromvergleich erkannt und abgewählt.</li><li><strong>Platzrechnung</strong> – rechnet aus der eingegebenen Zielgröße, den Tonspuren und Untertiteln die mögliche Bildbitrate aus. Was eingegeben ist, gilt: kein pauschaler Abzug, der gemessene m2ts-Überhang von 5,6 % (192-Byte-Pakete samt 4 Byte Kopf, PES- und Füllbytes) wird nur dort gerechnet, wo er hingehört – beim Weg von der Elementarspur zur fertigen Paketierung. Die Vorgaben BD25 und BD50 lassen 1 GB Reserve; die Karte zeigt Ziel und Ergebnis binär (GiB) und dezimal (GB) sowie den Platz, der auf BD25 und BD50 frei bleibt.</li><li><strong>Reserve-Anzeige</strong> – nennt für beide Rohlinge den freien Platz zur aktuellen Einstellung (rot, wenn die Einstellung nicht mehr passt) und zusätzlich die Maximalwerte ohne Reserve (23.835 MB für BD25, 47.701 MB für BD50).</li><li><strong>Neukodierung</strong> – kodiert bei Bedarf zweistufig mit H.264 (Blu-ray-kompatibel, GOP 1 s, VBV) und behält Interlacing bei.</li><li><strong>Authoring</strong> – erzeugt mit tsMuxeR die Blu-ray-Struktur (BDMV-Ordner) mit Startspur, Kapitelmarken und Disc-Label.</li><li><strong>Disc-Name</strong> – schreibt den gewählten Namen in die UDF-Beschreibungen des Abbilds (PVD, IUVD, LVD, FSD samt Reserve-Kopie, mit Tag-Prüfsumme und CRC). MakeMKV und macOS zeigen ihn als Datenträger-Namen.</li><li><strong>Disc-Titel</strong> – legt <code>BDMV/META/DL/bdmt_eng.xml</code> und <code>bdmt_deu.xml</code> mit dem Filmtitel an. MakeMKV zeigt ihn als Titelnamen und benennt den Rip <code>&lt;Titel&gt;_t00.mkv</code>.</li><li><strong>Certificate</strong> – legt den Pflichtordner <code>CERTIFICATE</code> mit <code>id.bdmv</code> und der Sicherungskopie unter <code>CERTIFICATE/BACKUP/id.bdmv</code> an (tsMuxeR erzeugt ihn nicht); er steht im Abbild und wird bei „BDMV-Ordner“ neben den BDMV-Ordner gelegt.</li><li><strong>Abbild schreiben</strong> – ein eigener UDF-2.50-Schreiber (aus DiscForge übernommen) baut das ISO aus dem BDMV-Ordner und schreibt dabei die bdmt-Dateien mit.</li><li><strong>Prüfung</strong> – bindet das Abbild ein und kontrolliert Struktur, Spurenzahl und den Startspur-Befehl im MovieObject.</li><li><strong>Ausgabe</strong> – BDMV-Ordner und/oder ISO, wahlweise beides. Bei „BDMV-Ordner“ entsteht kein Abbild; ein ISO wird nur für „Ordner + ISO“, „Nur ISO“ oder das automatische Brennen geschrieben.</li><li><strong>Brennen (optional)</strong> – erkennt Laufwerk und Rohling, prüft die Kapazität und brennt auf Befehl mit wählbarer Geschwindigkeit.</li><li><strong>Vorhandenes Abbild</strong> – ein bereits erzeugtes ISO lässt sich öffnen, prüfen und ohne neuen Authoring-Lauf brennen; die App zeigt Dauer, Spuren und Startspur an.</li><li><strong>Wiedergabetest</strong> – startet das Abbild in VLC über libbluray und prüft damit die Navigation, nicht nur die Dateistruktur.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.8.3</span><span class="date">20.11.2026</span><span class="change">m2ts-Überhang korrigiert: statt theoretischer 2,13 % werden 5,6 % gerechnet (an zwei eigenen Discs gemessen: 1,0557 und 1,0562, inklusive 4 Byte Paketkopf je 192-Byte-Paket); die fertige Struktur lag dadurch rund 3 % über der Zielgröße. Ziel, Reserve und „Erwartet“ stimmen jetzt mit dem Ergebnis überein</span></li><li><span class="version">0.8.2</span><span class="date">20.11.2026</span><span class="change">Geleertes Zielfeld springt beim Klick außerhalb des Feldes auf den Startwert 23.390 MB zurück (bisher blieb es leer); Untertitel der Zielkarte beschreibt nur noch die Einheit und die Reserve</span></li><li><span class="version">0.8.1</span><span class="date">20.11.2026</span><span class="change">Zielgröße bleibt beim Wechsel der Vorgabe erhalten: BD25 und BD50 zeigen ihren Wert, „Eigene“ bringt die zuletzt eingetragene eigene Größe zurück (vorher überschrieb jede Vorgabe das Feld); beim ersten Start steht unter „Eigene“ der BD25-Wert mit 500 MB Reserve (23.390 MB)</span></li></ol><p class="more"><a href="../brb/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../brb/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../brb/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../msw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Subtitle Writer</span></a><a class="pager-next" href="../fid/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Index</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

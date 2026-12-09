@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disc Forge · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 33 · macOS</p>
+      <h1>Disc Forge</h1>
+      <p class="chapter-sub">macOS · Version 0.3.5 · seit November 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/dfg.png" alt=""></span>
+  </header>
+  <div class="lead"><p>DiscForge ist eine macOS-App zum Bearbeiten von Blu-ray- und UHD-Blu-ray-Images und zum Erstellen neuer BD25-Images. Sie öffnet vorhandene ISOs, BDMV-Ordner oder MKV-Dateien, zeigt den Inhalt als Baum und erlaubt das Entfernen unerwünschter Ordner und Dateien – etwa Werbe- oder Account-Dateien von Release-Gruppen. Der Datenträger-Name und der Disc-Titel lassen sich bestimmen; der Titel wird aus den Disc-Metadaten übernommen, wenn er dort hinterlegt ist. Änderungen werden entweder in Sekunden über einen APFS-Klon und gezielte UDF-Anpassungen oder als kompakter Neuaufbau geschrieben. Für BD25 übernimmt der Builder die Spurauswahl, die 1080p-SDR-Kodierung mit HandBrake oder optional 4K HEVC mit x265 und das Authoring mit tsMuxeR.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Quelle öffnen</strong> – ISO, Blu-ray-/UHD-Ordner mit <code>BDMV</code> oder MKV per Dialog, Drag &amp; Drop oder „Öffnen mit“.</li><li><strong>Inhaltsbaum</strong> – Ordner und Dateien mit Größenangaben, Kontrollkästchen, Suche und aufklappbaren Knoten.</li><li><strong>Entfernen und Wiederherstellen</strong> – markierte Einträge werden aus dem neuen Image weggelassen; ein markierter Ordner nimmt seinen gesamten Inhalt mit.</li><li><strong>Hinzufügen</strong> – eigene Dateien und Ordner an eine Zielstelle legen und neue Ordner anlegen.</li><li><strong>Werbe-Scan</strong> – erkennt Root- und BDMV-fremde Einträge, Dateien mit „premium“ oder „account“ im Namen, <code>.url</code>- und <code>.txt</code>-Dateien sowie Release-Ordner wie <code>MAMA</code>.</li><li><strong>Titel-Liste</strong> – liest die Playlists aus <code>BDMV/PLAYLIST</code>, zeigt Dauer, Größe und Clip-Anzahl und kennzeichnet den längsten Titel als Hauptfilm. Nicht-Haupttitel lassen sich dateiweise entfernen; geteilte Clips bleiben erhalten. Das Originalmenü bleibt unverändert; für eine Disc ohne den Titel und ohne Originalmenü den BD25-Builder verwenden.</li><li><strong>Titel übernehmen</strong> – liest den Disc-Namen aus <code>BDMV/META/DL/bdmt_*.xml</code>, bevorzugt die englische Fassung; der Titel bleibt frei editierbar.</li><li><strong>Datenträger-Name</strong> – schreibt einen eigenen UDF-Volume-Namen mit maximal 32 ASCII-Zeichen.</li><li><strong>Schneller Weg</strong> – bei reinem Entfernen, Titeländerung und Label-Änderung wird das Image per APFS-Klon kopiert; die UDF-Verzeichnisdaten und die bdmt-XML werden direkt im Klon angepasst. Das dauert Sekunden und erhält die Originalstruktur.</li><li><strong>Kompakter Weg</strong> – bei Hinzufügen, Titel-Entfernung oder einer Ordnerquelle schreibt ein eigener UDF-Writer eine neue UDF-2.50/2.60-Struktur mit Metadaten-Partition und Spiegel. Die Dateidaten werden roh aus dem Ordner oder direkt aus den UDF-Extents des Quell-ISOs kopiert; der langsame macOS-UDF-Treiber wird umgangen.</li><li><strong>BD25-Builder</strong> – Quelle MKV, ISO oder BDMV; MakeMKV extrahiert bei ISO/BDMV den gewählten Titel. Spuren lassen sich abwählen, das Ziel ist BD25 mit 24.000 MB.</li><li><strong>1080p SDR</strong> – UHD/HDR wird mit HandBrake auf 1080p SDR verkleinert, mit H.264 und Blu-ray-kompatiblen Optionen kodiert und mit dem Original-Ton und den Untertiteln per tsMuxeR verbunden.</li><li><strong>4K HEVC</strong> – optional bleibt 4K mit HEVC und HDR10 erhalten; das ist auf BD25 nicht UHD-BD-konform und muss vom Player akzeptiert werden.</li><li><strong>MakeMKV-Export</strong> – die aus einem ISO/BDMV extrahierte MKV lässt sich neben dem fertigen Image behalten.</li><li><strong>Prüfung</strong> – das neue Image wird über die UDF-Struktur geprüft; der Builder bindet das Ergebnis nicht mehr über <code>hdiutil</code> ein.</li><li><strong>MakeMKV-Prüfung</strong> – liest das fertige Image mit MakeMKV und listet Titel, Dauer und Quellen; funktioniert auch bei UHD, wo VLC/libbluray oft scheitert.</li><li><strong>VLC-Test</strong> – das fertige BD25-Image lässt sich bei Blu-ray/SDR direkt in VLC über libbluray starten; die App übergibt <code>--no-bluray-menu</code>, damit der Hauptfilm statt des First-Play-Standbilds startet. Für UHD ist die MakeMKV-Prüfung oder ein UHD-Player vorgesehen.</li><li><strong>UDF-Writer</strong> – der kompakte Weg erzeugt die UDF-Struktur selbst und kopiert Dateidaten roh; ein 42-GB-Image war im Test in Sekunden (Cache) bzw. disklimitiert fertig, statt den macOS-Treiber mit 2-KB-I/Os zu nutzen.</li><li><strong>Protokoll</strong> – jeder Schritt wird mit Uhrzeit festgehalten und bleibt in der App einsehbar.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.5</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.3.4</span><span class="date">04.11.2026</span><span class="change">bdmt-BOM beim Titel-Schreiben erhalten; UDF-Revision aus der LVD gelesen – ImgBurn-Quellen mit 2.60 werden erkannt und standardmäßig mit 2.60 neu aufgebaut</span></li><li><span class="version">0.3.3</span><span class="date">04.11.2026</span><span class="change">VLC-Start mit <code>--no-bluray-menu</code>: der Hauptfilm startet statt des First-Play-Standbilds; VLC 3.0.23 kennt kein <code>--bluray-title</code></span></li></ol><p class="more"><a href="../dfg/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dfg/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dfg/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mbr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Menu Bar Reference</span></a><a class="pager-next" href="../bit/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Bitrate Budget</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

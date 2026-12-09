@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Bar · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 18 · macOS</p>
+      <h1>Project Bar</h1>
+      <p class="chapter-sub">macOS · Version 0.3.0 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/pjb.png" alt=""></span>
+  </header>
+  <div class="lead"><p>ProjectBar ist eine Menüleisten-App für macOS, die alle eigenen Mac-Projekte aus <code>~/Documents/CodeLab</code> sammelt und direkt öffnet. Die Projekte sind nach Menüleisten-Apps, Fenster-Apps, GUI-Apps und Rust-Apps gruppiert; installierte Programme werden hervorgehoben, nicht gebaute Projekte bleiben sichtbar, sind aber nicht anklickbar. Ein Klick auf das Symbol öffnet ein Popover mit der Projektliste, einem Installationszähler und den wichtigsten Aktionen. Die Oberfläche folgt dem Menüleisten-Kit der Referenz-App MenuBarReference. Die App läuft ohne Dock-Symbol und benötigt keine besonderen Berechtigungen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Automatische Projekterkennung</strong> – scannt <code>~/Documents/CodeLab</code> nach den Ordnern <code>work/mac-&lt;code&gt;/</code>, <code>work/gui-&lt;code&gt;/</code> und <code>work/rst-&lt;code&gt;/</code>. Bei mac- und GUI-Projekten stammen Name und Kennung aus der jeweiligen <code>Info.plist</code> (<code>CFBundleDisplayName</code>, <code>CFBundleIdentifier</code>, <code>LSUIElement</code>); bei Rust-Projekten kommt der Name aus dem Projektordner und die Kennung aus dem gebauten Bundle.</li><li><strong>Vier Gruppen im Popover</strong> – „Menüleisten-Apps“, „Fenster-Apps“, „GUI-Apps“ und „Rust-Apps“, innerhalb der Gruppen alphabetisch sortiert.</li><li><strong>Installierte Apps hervorgehoben</strong> – ist ein Projekt in <code>/Applications/freundlicheGeste</code> installiert, erscheint es mit der Pille „Installiert“ und öffnet genau diese installierte App. Nicht installierte, aber gebaute Projekte zeigen „Build“ und öffnen den Build aus <code>outputs/</code>.</li><li><strong>Noch nicht gebaute Projekte</strong> – erscheinen gedämpft mit „Nicht gebaut“ und sind nicht anklickbar.</li><li><strong>Status-Item</strong> – zeigt optional die Anzahl installierter Projekte (<code>3/45</code>) neben dem Symbol; Info und Symbol sind getrennt schaltbar.</li><li><strong>Suche</strong> – filtert die Projektliste nach Name oder Kennung; das Suchfeld lässt sich in der Steuerung ein- und ausblenden.</li><li><strong>Anpinnen</strong> – das Pin-Symbol rechts in einer Zeile legt das Projekt in die Gruppe „Gepinnt“ oben; über „Gepinnte Apps anzeigen“ in der Steuerung lässt sich diese Gruppe ein- und ausblenden.</li><li><strong>Gruppen einklappen</strong> – die Überschriften der Gruppen lassen sich anklicken; der Zustand wird gespeichert.</li><li><strong>Beim Öffnen aktuell</strong> – die Projekte werden bei jedem Öffnen des Popovers neu eingelesen; ein Zeitstempel und eine Aktualisieren-Aktion sind dadurch entbehrlich.</li><li><strong>Schnellzugriff</strong> – „Projektordner öffnen“ zeigt alle Projekte im Finder.</li><li><strong>Einstellungsfenster</strong> – Erscheinungsbild, Akzentfarbe, Popover-Maße, Kopfzeile und Über-Kachel mit Versionsnummer.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.0</span><span class="date">08.12.2026</span><span class="change">Suchfeld nutzt das Kit-Control <code>BarTextField</code> aus der Referenz MenuBarReference; Textbefehle ⌘X/⌘C/⌘V/⌘A/⌘Z/⌘⇧Z ohne Bearbeiten-Menü</span></li><li><span class="version">0.2.3</span><span class="date">08.12.2026</span><span class="change">Suchfeld nutzt ein eigenes Textfeld: Markierungsfarbe und Cursor folgen sofort der geänderten Akzentfarbe</span></li><li><span class="version">0.2.2</span><span class="date">08.12.2026</span><span class="change">Suchfeld erlaubt ⌘A (Alles markieren) trotz fehlendem Bearbeiten-Menü</span></li></ol><p class="more"><a href="../pjb/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../pjb/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../pjb/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mcw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Chapter Writer</span></a><a class="pager-next" href="../twb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Tweak Bar</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tweak Bar – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../twb/index.html">Tweak Bar</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">macOS · Versionshistorie</p>
+    <h1>Tweak Bar</h1>
+    <p class="chapter-sub">28 Versionen seit Oktober 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">0.4.3</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.4.2</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.4.1</span><span class="date">04.11.2026</span><span class="change">Schalter „Automatische Updates blockieren“ folgt dem tatsächlichen Systemstatus</span></li><li><span class="version">0.4.0</span><span class="date">04.11.2026</span><span class="change">Menü durch Popover im Menüleisten-Kit ersetzt, Hauptfenster entfernt, Einstellungen im Kit-Fenster, Tweaks und Aktionen im Popover</span></li><li><span class="version">0.3.3</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li><li><span class="version">0.3.2</span><span class="date">01.11.2026</span><span class="change">Kantiger Schalter als Standard</span></li><li><span class="version">0.3.1</span><span class="date">29.10.2026</span><span class="change">Theme-Farben im Kit als Hex-Werte im Abschnitt „Colors“ gebündelt, Akzentvorgaben direkt daneben; Farbwerte unverändert</span></li><li><span class="version">0.3.0</span><span class="date">29.10.2026</span><span class="change">Fortschrittsanzeige durch den Kit-Balken <code>AppProgressBar</code> mit Rahmen und Farbverlauf ersetzt</span></li><li><span class="version">0.2.1</span><span class="date">29.10.2026</span><span class="change">Titelleiste im hellen Bild auf #F4F4F6 gesetzt; Farbe im Kit als Hex-Wert hinterlegt</span></li><li><span class="version">0.2.0</span><span class="date">29.10.2026</span><span class="change">Titelleiste mit eigener Hintergrundfarbe (#CCCCCC im hellen, #1E1E1E im dunklen Bild) und Fenstertitel „TweakBar vVersion“</span></li><li><span class="version">0.1.1</span><span class="date">29.10.2026</span><span class="change">App-Name, Untertitel und Fenstergrößen zentral in <code>AppInfo.swift</code>; Klemmung nur noch im Fenster-Modell, Titelleiste im hellen Bild durch eine Trennlinie abgesetzt</span></li><li><span class="version">0.1.0</span><span class="date">28.10.2026</span><span class="change">Fenster-Kachel (Breite, Höhe, Vorgaben, „Setzen“ mit Zentrierung) ergänzt; Kit auf Referenzstand: gleitende Segment-Pille, neue Akzent- und Werkzeugkachel, deaktivierte Schaltflächen</span></li><li><span class="version">0.0.16</span><span class="date">28.10.2026</span><span class="change">Menüpunkt „Fenster schließen“ (⌘W) im App-Menü ergänzt – schließt nur das Fenster, TweakBar läuft in der Menüleiste weiter</span></li><li><span class="version">0.0.15</span><span class="date">25.10.2026</span><span class="change">Hinweis-Text für die Über-Karte als <code>AppInfo.noteText</code> nach <code>Sources/app/AppInfo.swift</code> verschoben und dort über <code>note: AppInfo.noteText</code> verwendet – Aufbau wie <code>aboutSummary</code></span></li><li><span class="version">0.0.14</span><span class="date">25.10.2026</span><span class="change">Über-Text in <code>Sources/app/AppInfo.swift</code> als <code>AppInfo.aboutSummary</code> zusammengeführt; Über-Karte reicht immer <code>note</code> durch (leer, wenn kein Hinweis), das Kit überspringt leeren Hinweis; Einleitung der Beschreibung ausführlicher</span></li><li><span class="version">0.0.13</span><span class="date">24.10.2026</span><span class="change">Oberfläche an das gemeinsame UI-Kit der Referenz-App angeglichen: einheitliche Controls, Karten, Kopfzeile, Einstellungs-Karten und Über-Sheet im Kartenstil</span></li><li><span class="version">0.0.12</span><span class="date">24.10.2026</span><span class="change">Akzentpalette (Oliv, Signalrot); Über-Dialog ohne Klammerzusatz und mit korrekter Akzentfarbe</span></li><li><span class="version">0.0.11</span><span class="date">24.10.2026</span><span class="change">Über-Dialog im Kartenstil der Referenz-App</span></li><li><span class="version">0.0.10</span><span class="date">24.10.2026</span><span class="change">„Badge entfernen“ zeigt bei erfolgreichem Abschluss keine Mitteilung mehr an, die Meldung erscheint nur noch im Fenster; Abbrüche und Fehler melden sich weiterhin</span></li><li><span class="version">0.0.9</span><span class="date">23.10.2026</span><span class="change">FRITZ!Box ohne Statusabfrage: kein Hintergrundabruf alle 30 Sekunden und keine Statuszeile mehr, nur noch der Reconnect mit IP-Prüfung; „Badge entfernen“ prüft die WLAN-Verbindung ohne Ping und löst damit die Freigabe „Lokales Netzwerk“ nicht mehr aus, die Info.plist erklärt diese Freigabe und die Beschreibung nennt alle Berechtigungen</span></li><li><span class="version">0.0.8</span><span class="date">22.10.2026</span><span class="change">App-Menü oben links funktioniert jetzt: Solange das Einstellungsfenster offen und im Fokus ist, ist TweakBar für das System eine normale App (kurzzeitig mit Dock-Symbol) und zeigt „Über TweakBar“, „Fenster schließen“ (⌘W) und „App beenden“ (⌘Q); nach dem Schließen verschwindet das Menü wieder und TweakBar läuft ohne Dock-Symbol weiter</span></li><li><span class="version">0.0.7</span><span class="date">22.10.2026</span><span class="change">Menü ohne Kopfzeile: Der App-Name samt Trennlinie steht nicht mehr oben im Statusmenü; solange das Einstellungsfenster offen und im Fokus ist, zeigt die Menüleiste oben links ein App-Menü mit „Über TweakBar“, „Fenster schließen“ (⌘W) und „App beenden“ (⌘Q)</span></li><li><span class="version">0.0.6</span><span class="date">22.10.2026</span><span class="change">Fenster maximieren: Der Klick auf den grünen Fensterknopf wird vollständig übernommen, das Auswahlmenü „Bewegen und skalieren“ erscheint nicht mehr; ein Fenster im Hintergrund wird dabei wie gewohnt in den Vordergrund geholt</span></li><li><span class="version">0.0.5</span><span class="date">22.10.2026</span><span class="change">Textfelder: ⌘X, ⌘C, ⌘V, ⌘A, ⌘Z und ⌘⇧Z wirken ohne Menüeintrag direkt im fokussierten Feld, ein gehaltener Tastendruck löst nur einmal aus; Klick außerhalb beendet die Texteingabe, Klick in ein anderes Feld setzt den Fokus dorthin, das Bearbeiten-Menü entfällt dafür</span></li><li><span class="version">0.0.4</span><span class="date">22.10.2026</span><span class="change">Bezeichnungen im App-Reiter vereinfacht: „macOS Update-Badge entfernen“, „Mac wachhalten“ und „Hotkey ⌘⇧⌥L aktivieren“; Menü und Statusmeldungen entsprechend angepasst</span></li><li><span class="version">0.0.3</span><span class="date">22.10.2026</span><span class="change">Kopfbereich kompakter und ohne FRITZ!Box-Felder, Reconnect samt Status in die FRITZ!Box-Karte verschoben; doppelte FRITZ!Box-Karte aus den Einstellungen und die Statuszeile aus dem Menü entfernt</span></li><li><span class="version">0.0.2</span><span class="date">22.10.2026</span><span class="change">Keep Awake zeigt seinen Zustand sichtbar: grün markierte Statuszeile in der Energie-Karte mit Startzeit und Beenden-Knopf, Tassen-Symbol in der Menüleiste und Zustandseintrag im Menü; FRITZ!Box-Status wird wieder geladen (HTTP-Freigabe für fritz.box) und auf Deutsch angezeigt; Tastensperre meldet fehlende Eingabeüberwachung statt stumm zu bleiben</span></li><li><span class="version">0.0.1</span><span class="date">22.10.2026</span><span class="change">Erste Fassung: Menüleisten-App mit Fenster-Maximieren (grüner Knopf, Ausnahmen pro App), Badge-Entfernung, FRITZ!Box-Reconnect, Tastatursperre, Caps-Lock-Deaktivierung und Keep Awake; Einstellungsfenster im ntc-Stil</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../twb/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

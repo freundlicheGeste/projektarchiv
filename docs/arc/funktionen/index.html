@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projektarchiv – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../arc/index.html">Projektarchiv</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Projektarchiv</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#aufbau">Aufbau</a></li><li><a href="#technik">Technik</a></li><li><a href="#berechtigungen">Berechtigungen</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Web</p>
+      <h1>Projektarchiv</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kapitel aus Projektordnern</strong> – jedes Projekt mit <code>info/Beschreibung.md</code> wird automatisch ein Kapitel; eine zentrale Liste muss nicht gepflegt werden.</li><li><strong>Teile nach Plattform</strong> – macOS, Android, Mac und Android, Windows und .NET, Mac und Windows, Web; danach die thematischen Bereiche und zuletzt „Weitere“.</li><li><strong>Erzähltext je Kapitel</strong> – optionaler Text aus <code>info/web/kapitel.md</code>; fehlt er, tritt die Einleitung der Beschreibung an seine Stelle.</li><li><strong>Vollständige Dokumentation</strong> – eine Seite je Projekt mit allen Abschnitten der Beschreibung, der Tastenbelegung und den Abhängigkeiten.</li><li><strong>Versionshistorie</strong> – Changelog und Versionshistorie als Zeitleiste mit Version, Datum und Änderung.</li><li><strong>Screenshots</strong> – je Kapitel eine Galerie aus <code>info/web/media/screenshots/</code>: alle Bilder in gleicher Höhe (bis 400 px), die Breite folgt dem Seitenverhältnis; ein Klick öffnet die Vollansicht mit Bildunterschrift.</li><li><strong>Medien-Schalter</strong> – <code>media</code> in <code>work/web-arc/config.json</code> schaltet Aufmacher, Screenshots und Clips für alle Kapitel ein oder aus; die App-Icons bleiben davon unberührt. Bei <code>false</code> erscheinen die Kapitel nur mit Text.</li><li><strong>Chronik</strong> – Anhang mit allen Projekten nach dem Datum ihres ersten Eintrags, absteigend sortiert.</li><li><strong>RSS-Feed</strong> – <code>feed.xml</code> führt die neuesten Versionsnotizen aller Projekte; der Feed ist im Seitenkopf verlinkt und in der Fußzeile erreichbar.</li><li><strong>Kacheln und Icons</strong> – vorhandene App-Icons werden übernommen; Mods und Projekte ohne Icon erhalten eine Farbkachel mit ihrem Kürzel, deren Farbton fest aus dem Kürzel abgeleitet wird.</li><li><strong>Suche im Inhalt</strong> – das Inhaltsverzeichnis lässt sich filtern, Teile ohne Treffer verschwinden.</li><li><strong>Darstellung</strong> – der Kopf bietet einen Umschalter für Automatisch, Hell und Dunkel; die Wahl wird im Browser gespeichert, ohne Wahl folgt die Seite der Systemeinstellung.</li><li><strong>Offline-Vorschau</strong> – <code>build-web.sh</code> erzeugt <code>outputs/website/</code> und legt denselben Stand in <code>docs/</code> ab; <code>preview-web.sh</code> öffnet <code>docs/index.html</code> im Standardbrowser. <code>deploy-web.sh</code> veröffentlicht ausschließlich den bereits vorhandenen Stand.</li><li><strong>Veröffentlichung mit einem Klick</strong> – das doppelklickbare Script <code>Archiv aktualisieren.command</code> baut die Seite, legt sie in <code>docs/</code> ab, committet, pusht zu GitHub und meldet das Ergebnis als Mitteilung.</li></ul>
+<h2 id="aufbau">Aufbau</h2>
+<pre><code>info/web/
+├── meta.json      Kapitelangaben (Thema, Status, Kurzzeile, auszublendende Abschnitte)
+├── kapitel.md     Erzähltext des Kapitels
+└── media/
+    ├── hero.mp4   Aufmachervideo (optional)
+    ├── hero.jpg   Standbild dazu (optional)
+    ├── screenshots/
+    └── clips/</code></pre>
+<p>Fehlt <code>info/web/</code>, erscheint das Kapitel trotzdem mit Einleitung, Funktionen und Chronik.</p>
+<h2 id="technik">Technik</h2>
+<p>Reines HTML, CSS und JavaScript ohne Framework und ohne externe Abhängigkeiten. Der Generator <code>work/web-arc/tools/build.py</code> nutzt ausschließlich die Python-Standardbibliothek; Bilder werden mit <code>sips</code>, Videos mit <code>ffmpeg</code> aufbereitet, sofern vorhanden. Die Seiten verwenden relative Pfade und laufen deshalb auch unter einem Unterpfad wie <code>freundlichegeste.github.io/projektarchiv/</code>.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Der Build liest die Projektordner und schreibt ausschließlich nach <code>outputs/website/</code> und <code>docs/</code>.</p>
+    <p class="back"><a href="../../arc/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

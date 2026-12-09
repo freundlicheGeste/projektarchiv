@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ini Studio – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../ins/index.html">Ini Studio</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Ini Studio</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration">Konfiguration</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Rust</p>
+      <h1>Ini Studio</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Ausgabe</th><th>Mindestversion</th></tr></thead><tbody><tr><td data-label="Plattform">Windows</td><td data-label="Ausgabe"><code>IniStudio.exe</code> (64 Bit)</td><td data-label="Mindestversion">Windows 10</td></tr><tr><td data-label="Plattform">macOS</td><td data-label="Ausgabe"><code>IniStudio.app</code> (Universal)</td><td data-label="Mindestversion">macOS 12 Monterey</td></tr></tbody></table></div>
+<h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Beliebige INI-Dateien</strong> – Öffnen per Dateidialog, über die zuletzt verwendeten Dateien oder per Drag &amp; Drop ins Fenster.</li><li><strong>Seitenleiste</strong> – Links stehen <code>Datei</code> (Kodierung, Zeilenenden, Umfang) und <code>Abschnitte</code> mit der Anzahl der Schlüssel; ein Klick springt direkt zum Abschnitt. Rechts daneben stehen die INI-Werte.</li><li><strong>Typabhängige Eingabefelder</strong> – <code>true</code>/<code>false</code> und verwandte Schreibweisen als Schalter, <code>#RRGGBB</code>-Farben mit Farbwähler, alles andere als Textfeld.</li><li><strong>Kommentare sichtbar</strong> – Erklärende <code>;</code>- und <code>#</code>-Zeilen werden in der Liste mit angezeigt und können ein- oder ausgeblendet werden.</li><li><strong>Suchen</strong> – Filtert Schlüssel, Werte und Abschnitte während der Eingabe.</li><li><strong>Bearbeiten</strong> – Werte ändern, Schlüssel und Abschnitte anlegen, umbenennen und löschen; Kontextmenü pro Zeile zum Umbenennen, Kopieren und Löschen.</li><li><strong>Rückgängig</strong> – Mehrstufiges Rückgängig und Wiederherstellen für Werte und Strukturänderungen.</li><li><strong>Sicheres Speichern</strong> – Schreibt über eine temporäre Datei, optional mit Sicherung als <code>.bak</code>.</li><li><strong>Formaterhalt</strong> – Kommentare, Leerzeilen, Abstände um das Gleichheitszeichen und Inline-Kommentare bleiben unverändert.</li><li><strong>Kodierung und Zeilenenden</strong> – Erkennt UTF-8, UTF-8 mit BOM, UTF-16 LE und Windows-1252 sowie LF und CRLF und schreibt im gleichen Format zurück.</li><li><strong>Darstellung</strong> – Erscheinungsbild <code>System</code>, <code>Hell</code> oder <code>Dunkel</code> sowie acht Akzentfarben oder eine eigene Farbe in den Einstellungen.</li><li><strong>Einstellungen und Über</strong> – Der Reiter <code>Einstellungen</code> enthält Erscheinungsbild, Akzentfarbe, Dateiverhalten, Fenstergröße und die Über-Karte; das App-Menü führt zusätzlich <code>Über IniStudio</code>, <code>Speichern</code> und <code>Beenden</code>.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Bedienung</th></tr></thead><tbody><tr><td data-label="Aktion">Datei öffnen</td><td data-label="Bedienung">Schaltfläche <code>INI-Datei öffnen</code> in der Hauptzeile, <code>Strg/Cmd+O</code> oder Datei ins Fenster ziehen</td></tr><tr><td data-label="Aktion">Datei aus Pfad öffnen</td><td data-label="Bedienung">Pfad in der Hauptzeile eintragen und <code>Enter</code> drücken</td></tr><tr><td data-label="Aktion">Speichern</td><td data-label="Bedienung">Schaltfläche <code>Speichern</code> in der Seitenleiste (mit Rückfrage vor dem Überschreiben), Menü <code>Speichern</code> oder <code>Strg/Cmd+S</code></td></tr><tr><td data-label="Aktion">Speichern unter</td><td data-label="Bedienung">Schaltfläche <code>Speichern unter</code> in der Seitenleiste oder <code>Strg/Cmd+Shift+S</code></td></tr><tr><td data-label="Aktion">Neue Datei</td><td data-label="Bedienung"><code>Strg/Cmd+N</code></td></tr><tr><td data-label="Aktion">Suchen</td><td data-label="Bedienung"><code>Strg/Cmd+F</code>, Feld <code>Suchen</code> in der Seitenleiste</td></tr><tr><td data-label="Aktion">Rückgängig / Wiederherstellen</td><td data-label="Bedienung"><code>Strg/Cmd+Z</code> / <code>Strg/Cmd+Y</code> oder die Schaltflächen in der Fußleiste</td></tr><tr><td data-label="Aktion">Schlüssel umbenennen</td><td data-label="Bedienung">Auf den Schlüsselnamen klicken oder Rechtsklick → <code>Umbenennen</code></td></tr><tr><td data-label="Aktion">Zeile löschen</td><td data-label="Bedienung">Papierkorb-Symbol in der Zeile oder Rechtsklick → <code>Zeile löschen</code></td></tr><tr><td data-label="Aktion">Schlüssel hinzufügen</td><td data-label="Bedienung">Schaltfläche <code>Neuen Schlüssel anlegen</code> in der Kopfzeile des Abschnitts</td></tr><tr><td data-label="Aktion">Abschnitt anlegen, umbenennen, löschen</td><td data-label="Bedienung">Schaltfläche <code>Neuer Abschnitt</code> in der Seitenleiste, <code>Abschnitt umbenennen</code> bzw. Papierkorb in der Kopfzeile</td></tr><tr><td data-label="Aktion">Einstellungen</td><td data-label="Bedienung">Segment `App</td><td data-label="">Einstellungen` oben rechts</td></tr><tr><td data-label="Aktion">Über-Fenster</td><td data-label="Bedienung">Menü <code>Über IniStudio</code></td></tr></tbody></table></div>
+<p>Ungespeicherte Änderungen werden im Fenstertitel, am Dateinamen und in der Fußleiste markiert. Beim Schließen oder Öffnen einer anderen Datei fragt die App, ob gespeichert werden soll.</p>
+<h2 id="konfiguration">Konfiguration</h2>
+<p>IniStudio bearbeitet fremde INI-Dateien direkt und legt keine Kopie an. Beim Speichern werden nur die tatsächlich geänderten Werte neu geschrieben; alle übrigen Zeilen bleiben bytegleich, einschließlich Kommentaren, Leerzeilen und Abständen. Inline-Kommentare hinter einem Wert (<code>MenuWidth=190 ; Breite</code>) bleiben erhalten, wenn der Wert geändert wird.</p>
+<p>Die eigenen Einstellungen der App liegen unter <code>%APPDATA%\IniStudio</code> (Windows) bzw. <code>~/Library/Application Support/IniStudio</code> (macOS) in einer Datei:</p>
+<ul><li><code>settings.json</code> – Erscheinungsbild, Akzentfarbe, Dateiverhalten, Fenstergröße und die zuletzt geöffneten Dateien.</li></ul>
+<p>Die Einträge in <code>settings.json</code>:</p>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>appearance</code></td><td data-label="Bedeutung">Erscheinungsbild: <code>system</code>, <code>light</code> oder <code>dark</code></td></tr><tr><td data-label="Schlüssel"><code>accentHex</code></td><td data-label="Bedeutung">Akzentfarbe als Hex-Wert ohne <code>#</code>, z. B. <code>00BEFF</code></td></tr><tr><td data-label="Schlüssel"><code>backup</code></td><td data-label="Bedeutung">Vor dem Speichern eine <code>.bak</code>-Sicherung anlegen</td></tr><tr><td data-label="Schlüssel"><code>showComments</code></td><td data-label="Bedeutung">Kommentarzeilen in der Liste anzeigen</td></tr><tr><td data-label="Schlüssel"><code>windowWidth</code>, <code>windowHeight</code></td><td data-label="Bedeutung">Zuletzt gesetzte Fenstergröße in Punkten</td></tr><tr><td data-label="Schlüssel"><code>recent</code></td><td data-label="Bedeutung">Bis zu acht zuletzt geöffnete Dateien, neueste zuerst</td></tr></tbody></table></div>
+<p>Eine frühere <code>settings.ini</code> und <code>recent.txt</code> werden beim ersten Start einmalig übernommen.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Windows 10 (64 Bit) oder neuer bzw. macOS 12 Monterey oder neuer.</li><li>Keine zusätzliche Laufzeitumgebung; EXE und App sind eigenständig.</li><li>Die macOS-App ist als Universal-Binary für Apple Silicon und Intel gebaut.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Der Zugriff auf Dateien erfolgt ausschließlich über die vom Nutzer gewählten Pfade und unterliegt den normalen Windows-Dateirechten.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Rust mit <code>eframe</code>/<code>egui</code> (Glow-Backend) und <code>rfd</code> für die nativen Dateidialoge.</li><li>Eigener INI-Parser, der Zeilen als Struktur hält und unveränderte Zeilen unverändert zurückgibt.</li><li>Atomares Speichern über eine temporäre Datei im gleichen Verzeichnis.</li><li>Eigene Schriftauswahl (Inter, JetBrains Mono), das UI-Kit der Rust-Referenz mit Karten, selbst gezeichneten Controls und acht Akzentfarben.</li><li>Einstellungen als <code>settings.json</code> im Anwendungsordner, atomar über eine temporäre Datei geschrieben.</li><li>64-Bit-Windows-EXE mit eingebettetem Anwendungssymbol, macOS-App als Universal-Binary mit <code>AppIcon.icns</code>.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Die Datei wird erst beim Speichern verändert; die App schreibt nie im Hintergrund.</li><li>Werte werden nicht interpretiert oder korrigiert, sondern genau so gespeichert, wie sie eingegeben wurden.</li><li>Bei fehlenden Schreibrechten oder gesperrten Dateien erscheint eine Meldung in der Fußleiste.</li><li>Eine <code>.bak</code>-Datei wird nur überschrieben, wenn die Sicherung eingeschaltet ist; sie enthält jeweils den Stand vor dem letzten Speichern.</li><li>Beim Beenden über das Anwendungsmenü (macOS: <code>Cmd+Q</code>) speichert die App offene Änderungen automatisch, damit nichts verloren geht.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelle liegt in <code>resources/ins_icon.png</code>. Daraus entstehen beim Bauen <code>assets/ins.ico</code> für die Windows-EXE (eingebettet per <code>windres</code>) und <code>AppIcon.icns</code> für das macOS-Bundle.</p>
+    <p class="back"><a href="../../ins/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

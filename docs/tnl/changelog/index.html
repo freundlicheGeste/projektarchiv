@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tunnel Lights – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../tnl/index.html">Tunnel Lights</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">GTA V · Versionshistorie</p>
+    <h1>Tunnel Lights</h1>
+    <p class="chapter-sub">15 Versionen seit Dezember 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">0.2.2</span><span class="date">06.12.2026</span><span class="change">Ausschalten beim Verlassen drückt im Abstand von 300 ms statt 900 ms, damit das Fernlicht nur kurz aufblitzt</span></li><li><span class="version">0.2.1</span><span class="date">06.12.2026</span><span class="change">Fernlicht zählt als „an“ (Ausschalten drückt jetzt bis aus), eigene Meldung „Licht bleibt an“ wenn das Licht vorher an war, Log mit Abblend-/Fernlicht und Ergebnis jedes Schaltbefehls, Konfiguration im Startlog</span></li><li><span class="version">0.2.0</span><span class="date">06.12.2026</span><span class="change">Standard LightMode=Key (simulierte Lichttaste) mit Zustandsprüfung, Abschalten beim Verlassen bis der Zustand aus ist, Schutz gegen wirkungslose Tastendrücke</span></li><li><span class="version">0.1.2</span><span class="date">06.12.2026</span><span class="change">OnlyDuringDay standardmäßig aus (Test und Nachtbetrieb), beim Verlassen bleibt ein vorher eingeschaltetes Licht an</span></li><li><span class="version">0.1.1</span><span class="date">06.12.2026</span><span class="change">Script-Sequenz auf 3, 3 reduziert (wie Komfortbeleuchtung) und jeden Frame neu gesetzt, damit der Hauptthread sie beim Fahren nicht zurücksetzt</span></li><li><span class="version">0.1.0</span><span class="date">06.12.2026</span><span class="change">Neuer Standard LightMode=Script mit der Schaltsequenz aus VehicleInfoConsole (3, 3, 1 bzw. 0, 4, 0), begrenztes Nachsetzen bei ausbleibendem Licht</span></li><li><span class="version">0.0.9</span><span class="date">06.12.2026</span><span class="change">FullBeam wird im Tunnel jeden Frame neu gesetzt, zusätzliche Lichttaste (H) wenn das Licht aus bleibt (max. 3, 900 ms Abstand)</span></li><li><span class="version">0.0.8</span><span class="date">06.12.2026</span><span class="change">F22 schaltet je Druck eine Testmethode weiter (acht Methoden, Untertitel), automatische Tunnelprüfung pausiert dabei 20 Sekunden</span></li><li><span class="version">0.0.7</span><span class="date">06.12.2026</span><span class="change">Schaltweg über LightMode wählbar, Standard FullBeam (SET_VEHICLE_FULLBEAM), da SET_VEHICLE_LIGHTS in Enhanced wirkungslos ist</span></li><li><span class="version">0.0.6</span><span class="date">06.12.2026</span><span class="change">Alternativer Schaltweg über simulierte Fahrzeuglichttaste (UseHeadlightKey), Lichttest auf zwölf Stufen erweitert (Werte 0 bis 4, Volllicht, Taste H)</span></li><li><span class="version">0.0.5</span><span class="date">06.12.2026</span><span class="change">Lichttest über F22 (Werte 0 bis 4 im Wechsel), Zustand vor und nach jedem Schaltbefehl im Log, beim Verlassen immer zurück auf 0</span></li><li><span class="version">0.0.4</span><span class="date">06.12.2026</span><span class="change">Licht wird während der Tunnel-Durchfahrt gehalten (3 + 2 je Messung), vorheriger Lichtzustand wird gemerkt und beim Verlassen wiederhergestellt, Meldung beim Tunnel-Verlassen ergänzt</span></li><li><span class="version">0.0.3</span><span class="date">06.12.2026</span><span class="change">Diagnosetaste von F9 auf F22 geändert, Tastendruck wird im Log vermerkt</span></li><li><span class="version">0.0.2</span><span class="date">06.12.2026</span><span class="change">Lichtsteuerung korrigiert (2 = an, 0 = normal statt 1/2), Deckenprüfung ohne Normalenfilter, Diagnose-Log und F9-Messung, Wandsuche auf 25 Meter</span></li><li><span class="version">0.0.1</span><span class="date">05.12.2026</span><span class="change">Erstversion: automatisches Fahrlicht in Tunneln über Decken- und Wandprüfung, Hysterese, Tageszeitfilter, optionaler Verkehr, INI-Konfiguration</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../tnl/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

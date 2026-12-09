@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kleinanzeigen – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../kla/index.html">Kleinanzeigen</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Kleinanzeigen</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Android</p>
+      <h1>Kleinanzeigen</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kernfunktion:</strong> Lädt kleinanzeigen.de in einem WebView und blockiert automatisch Werbung (über 5.000 Ad-Hosts inkl. Google Ads, Facebook, Taboola, Idealo etc.).</li><li><strong>Anzeigen-Badge:</strong> Sponsored-Anzeigen (mit "Anzeige"-Badge) werden per CSS ausgeblendet – ganze Anzeigenkarten werden dabei über <code>:has()</code>-Selektoren ausgeblendet, das DOM der Seite bleibt unangetastet.</li><li><strong>Favoriten:</strong> Anzeigen können mit dem +-Button gespeichert werden (inkl. Titel, Preis, Ort, Bild) – komplett lokal, kein Login nötig.</li><li><strong>Navigation:</strong> Bottom-Bar mit Zurück, Vorwärts, Aktualisieren, Startseite, Favoriten, Merken, Suche – auf Anzeigenseiten werden Vorwärts und Suche durch Startseite und Merken ersetzt (siehe Tabelle unten).</li><li><strong>Startseite:</strong> Lädt direkt die Kleinanzeigen-Startseite.</li><li><strong>Mobile Ansicht:</strong> Nutzt den mobilen User-Agent des Systems (ohne „wv"-Kennung) für optimale Darstellung auf dem Smartphone.</li><li><strong>Links:</strong> Telefon-, E-Mail-, SMS- und Karten-Links (<code>tel:</code>, <code>mailto:</code>, <code>sms:</code>, <code>geo:</code>) öffnen die passende App.</li><li><strong>Dark Mode:</strong> App-Chrome und Splash-Screen folgen dem System-Design (hell/dunkel).</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<p><strong>Navigation (unten)</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Button</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Button">◀</td><td data-label="Funktion">Zurück zur vorherigen Seite</td></tr><tr><td data-label="Button">▶</td><td data-label="Funktion">Vorwärts (nur abseits von Anzeigenseiten)</td></tr><tr><td data-label="Button">↻</td><td data-label="Funktion">Seite aktualisieren</td></tr><tr><td data-label="Button">🏠</td><td data-label="Funktion">Zur Startseite (nur auf Anzeigenseiten)</td></tr><tr><td data-label="Button">★</td><td data-label="Funktion">Favoriten-Liste öffnen</td></tr><tr><td data-label="Button">+</td><td data-label="Funktion">Aktuelle Anzeige als Favorit merken (nur auf Anzeigenseiten; erneutes Tippen entfernt sie wieder)</td></tr><tr><td data-label="Button">🔍</td><td data-label="Funktion">URL eingeben / Suche (nur abseits von Anzeigenseiten)</td></tr></tbody></table></div>
+<p><strong>Favoriten</strong></p>
+<ul><li><strong>Speichern:</strong> Auf einer Anzeigenseite den +Button drücken. Titel, Preis, Ort und Bild werden automatisch extrahiert.</li><li><strong>Ansehen:</strong> Über den ★-Button in der Favoriten-Liste. Ein Tippen auf den Eintrag öffnet die Anzeige direkt in der App.</li><li><strong>Löschen:</strong> X-Button rechts im Favoriten-Eintrag.</li><li><strong>Speicherung:</strong> Lokal in SharedPreferences (kein Internet, kein Login). Favoritenbilder werden heruntergeladen, auf Bildschirmgröße reduziert und in einem speicherbegrenzten Cache gehalten.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Internet</td><td data-label="Kennung"><code>INTERNET</code></td><td data-label="Wird benötigt für">Datenabruf</td><td data-label="Ohne Freigabe">Keine Verbindung möglich</td></tr><tr><td data-label="Berechtigung">Netzwerkstatus</td><td data-label="Kennung"><code>ACCESS_NETWORK_STATE</code></td><td data-label="Wird benötigt für">Netzwerkkonnektivität prüfen</td><td data-label="Ohne Freigabe">Verbindungsprüfung eingeschränkt</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Plattform:</strong> Android (min. SDK 26 / Android 8.0, Ziel SDK 34).</li><li><strong>Sprache:</strong> Kotlin</li><li><strong>Oberfläche:</strong> Android WebView mit Bottom-Navigation.</li><li><strong>Ad-Blocking:</strong> <code>shouldInterceptRequest</code> mit Host-Filter (5.110 Ad-Domains, Suffix-Abgleich) + CSS-Injection zum Ausblenden von Anzeigen-Badges und ganzen Anzeigenkarten (kein Eingriff ins Seiten-DOM).</li><li><strong>Favoriten:</strong> SharedPreferences mit JSON-Serialisierung, einheitliche Favoriten-ID aus der Anzeigen-URL.</li><li><strong>Stabilität:</strong> WebView-Renderer-Absturz wird überlebt (App wird neu aufgebaut), Netzwerkfehler auf der Hauptseite werden gemeldet, Seitenzustand überlebt Prozess-Tod.</li><li><strong>Startseite:</strong> <code>https://www.kleinanzeigen.de/s-97892/l8562r3</code></li></ul>
+    <p class="back"><a href="../../kla/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

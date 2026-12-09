@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Key Forge – Versionshistorie · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../kfg/index.html">Key Forge</a></nav>
+<article class="worklog">
+  <header class="doc-head">
+    <p class="kicker">macOS · Versionshistorie</p>
+    <h1>Key Forge</h1>
+    <p class="chapter-sub">12 Versionen seit Oktober 2026</p>
+  </header>
+  <section>
+    <h2>Versionshistorie</h2>
+    <ol class="timeline"><li><span class="version">0.3.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.3.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.3.4</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li><li><span class="version">0.3.3</span><span class="date">01.11.2026</span><span class="change">Kantiger Schalter als Standard</span></li><li><span class="version">0.3.2</span><span class="date">29.10.2026</span><span class="change">Theme-Farben im Kit als Hex-Werte im Abschnitt „Colors“ gebündelt, Akzentvorgaben direkt daneben; Farbwerte unverändert</span></li><li><span class="version">0.3.1</span><span class="date">29.10.2026</span><span class="change">Titelleiste im hellen Bild auf #F4F4F6 gesetzt; Farbe im Kit als Hex-Wert hinterlegt</span></li><li><span class="version">0.3.0</span><span class="date">29.10.2026</span><span class="change">Titelleiste mit eigener Hintergrundfarbe (#CCCCCC im hellen, #1E1E1E im dunklen Bild) und Fenstertitel „KeyForge vVersion“</span></li><li><span class="version">0.2.1</span><span class="date">29.10.2026</span><span class="change">App-Name, Untertitel und Fenstergrößen zentral in <code>AppInfo.swift</code>; Klemmung nur noch im Fenster-Modell, Titelleiste im hellen Bild durch eine Trennlinie abgesetzt</span></li><li><span class="version">0.2.0</span><span class="date">28.10.2026</span><span class="change">Fenster-Kachel (Breite, Höhe, Vorgaben, „Setzen“ mit Zentrierung) ergänzt; Kit auf Referenzstand: gleitende Segment-Pille, neue Akzent- und Werkzeugkachel, deaktivierte Schaltflächen</span></li><li><span class="version">0.1.1</span><span class="date">28.10.2026</span><span class="change">Menüpunkt „Fenster schließen“ (⌘W) im App-Menü ergänzt – schließt nur das Fenster, die App läuft je nach Anzeigeort im Menüleisten- oder Dock-Betrieb weiter</span></li><li><span class="version">0.1.0</span><span class="date">28.10.2026</span><span class="change">Oberfläche nach den Mac-UI-Konventionen neu aufgebaut, Kürzel- und Tastensperre mit Aufnahme ergänzt, Finder-Kürzel und Aktivitätsanzeige umgesetzt, Anzeigeort Dock oder Menüleiste, App-Icon erstellt</span></li><li><span class="version">0.0.1</span><span class="date">28.10.2026</span><span class="change">Erstversion</span></li></ol>
+  </section>
+  
+  <p class="back"><a href="../../kfg/index.html">← Zurück zum Kapitel</a></p>
+</article>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

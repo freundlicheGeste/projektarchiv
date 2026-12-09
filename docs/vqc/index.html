@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Quality Check · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 15 · macOS</p>
+      <h1>Video Quality Check</h1>
+      <p class="chapter-sub">macOS · Version 0.7.6 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/vqc.png" alt=""></span>
+  </header>
+  <div class="lead"><p>VideoQualityCheck prüft die Qualität einer konvertierten Videodatei im Vergleich zum Original. Die App berechnet die objektiven Bildqualitätsmaße SSIM und VMAF, erzeugt sechs Bildvergleiche und drei kurze Videoclips (je 15 Sekunden) zum direkten Augenschein-Vergleich. Gemessen wird wahlweise über die ganze Datei oder als Stichprobe aus vier Abschnitten, die den Probefenstern von FilmForge entsprechen. Deinterlacing und Bildversatz zwischen Original und Kopie werden vor der Messung automatisch ausgeglichen, damit die Werte vergleichbar bleiben. Ein Bericht fasst alle Messwerte samt Verlauf je Abschnitt zusammen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Messumfang</strong> – wahlweise Gesamt oder Stichprobe.</li><li><strong>Gesamt:</strong> jedes Bild der Datei, gemessen in Abschnitten von 120 Sekunden (langsam, aber vollständig).</li><li><strong>Stichprobe:</strong> vier Abschnitte bei 10 %, 35 %, 60 % und 85 % der Laufzeit, je 60 Sekunden (bei kurzen Dateien entsprechend kürzer) – schnell und für die Praxis meist ausreichend. Die Lagen entsprechen den Probefenstern von FilmForge, sodass beide Programme dieselben Szenen bewerten. Vorgabe ist die Stichprobe.</li><li><strong>Gewichtung</strong> – die Werte der Abschnitte werden nach Frame-Anzahl gewichtet gemittelt. Liefert ein Abschnitt keine brauchbaren Werte (z. B. bei einer beschädigten letzten Sekunde), wird er ohne die letzte Sekunde wiederholt; bleibt er unbrauchbar, wird er übersprungen und im Protokoll vermerkt.</li><li><strong>Interlaced Quellen</strong> – enthält eine Datei Halbbilder (typisch bei DVD- und TV-Material), trägt ein Frame zwei Halbbilder aus zwei verschiedenen Zeitpunkten (bei 25 fps 1/50 s auseinander). Ein Vergleich gegen eine progressive, deinterlaced konvertierte Fassung zeigt dann scheinbar andere Bewegungsphasen und wird durch die Kamm-Artefakte dauerhaft schlechter bewertet.</li><li>Die Abtastung wird je Datei automatisch bestimmt: <code>field_order</code> aus ffprobe, bei unklarer Angabe zusätzlich kurze <code>idet</code>-Proben an drei Stellen der Datei (bei 10-Bit-Material vorher auf 8 Bit umgerechnet, nur für die Proben). Bleibt das Ergebnis unklar, gilt die Datei als „unbekannt“ und wird nicht verändert.</li><li>Ist eine Seite interlaced, wird nur diese Seite für den Vergleich mit <code>bwdif</code> (<code>mode=send_frame</code>, <code>deint=all</code>) deinterlaced – bei Messung, Einzelbildern und Videoclips gleichermaßen. Die Bildvergleiche zeigen dadurch denselben Moment.</li><li>Positive Erkennung ist Voraussetzung: gemeldet wird nur, wenn <code>field_order</code> <code>tt</code>/<code>bb</code>/<code>tb</code>/<code>bt</code> lautet oder <code>idet</code> überwiegend TFF/BFF erkennt. Progressives Material (1080p, UHD) bleibt unverändert – dort wird kein Filter eingefügt.</li><li>Im Protokoll, im Bericht und in der Karte „Dateien“ steht die erkannte Abtastung („progressiv – kein Deinterlacing“ bzw. „interlaced (Halbbilder) – deinterlaced“).</li><li>Grenze: Der Encoder kann einen anderen Deinterlacer verwendet haben; ein kleiner Restunterschied zwischen den Bildern bleibt daher möglich.</li><li>Erkennung und Filterkette liegen in der gemeinsamen Referenz <code>Sources/core/ComparisonCore.swift</code>, die in VideoQualityCheck und FilmForge (ffg) identisch ist; neue Vergleichs-Apps übernehmen genau diese Datei.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.7.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.7.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.7.4</span><span class="date">04.11.2026</span><span class="change">Wechselndes Bildformat erkannt: Die Balkenerkennung gruppiert die <code>cropdetect</code>-Proben nach Seitenformat, nimmt die häufigste Gruppe als Hauptbereich und führt die übrigen als Alternativen. Als gemeinsamer Ausschnitt gilt immer das breitere Format, sodass die schmalere Kopie nur beschnitten und nie vergrößert wird. Bei „The Dark Knight“ (2,40:1 mit eingestreuten 16:9-IMAX-Szenen) wurde die Kopie bisher seitlich beschnitten und hochskaliert, was SSIM 0,806 und VMAF 1,0 ergab; jetzt werden 3840 × 1600 bei Position 280 verwendet. Protokoll und Bericht nennen das wechselnde Format und weisen darauf hin, wenn der Kopie in den 16:9-Szenen oben und unten je 280 px fehlen</span></li></ol><p class="more"><a href="../vqc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../vqc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vqc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ffg/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Forge</span></a><a class="pager-next" href="../mst/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Media Standardizer</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

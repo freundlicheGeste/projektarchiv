@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shot Studio · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 40 · macOS</p>
+      <h1>Shot Studio</h1>
+      <p class="chapter-sub">macOS · Version 0.5.0 · seit Dezember 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/shs.png" alt=""></span>
+  </header>
+  <div class="lead"><p>ShotStudio ist eine macOS-App, die Screenshots der Projekt-Oberflächen für das Projektarchiv erzeugt und sensible Stellen darin zensiert. Sie liest die Projektordner des CodeLab-Ordners ein, öffnet die jeweils hinterlegte App auf Wunsch und nimmt deren Fenster oder Menüleisten-Popover auf. Android-Apps lassen sich über ADB auf einem verbundenen Gerät starten und vom Bildschirm aufnehmen; die APK wird nur nach ausdrücklicher Rückfrage installiert. Die Aufnahmen landen mit fortlaufender Nummer direkt im Medienordner des Projekts, wo der Archiv-Generator sie ohne weiteres Zutun übernimmt. Vor dem Speichern lassen sich MAC-Adressen, Pfade und Filmnamen mit wenigen Klicks unkenntlich machen; ein Texterkenner schlägt die Fundstellen vor. Vor dem Wechsel zur nächsten App lässt sich festlegen, ob die vorige beendet wird oder weiterlaufen darf. Die Oberfläche folgt dem UI-Kit der Referenz-App MacUIReference.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Projektliste</strong> – liest alle Ordner mit <code>info/Beschreibung.md</code> ein, zeigt Name, Kürzel, Plattform, vorhandene App und Anzahl der Bilder.</li><li><strong>Startbare Auswahl</strong> – nur Projekte mit einer App in <code>outputs/</code> werden in die Aufnahmeliste übernommen; Android- und Web-Projekte erscheinen in der Liste, bleiben aber vorerst außen vor.</li><li><strong>App starten</strong> – startet die ausgewählte App und blendet das schwebende Aufnahme-Panel ein.</li><li><strong>Auswahl gezielt öffnen</strong> – das Panel öffnet genau das in der Liste gewählte Projekt, ohne die Aufnahmeliste abzuklappern; die App lässt sich in Ruhe herrichten und danach aufnehmen.</li><li><strong>Fenster und Popover</strong> – erkennt an der Fensterebene, ob ein normales Fenster oder ein Menüleisten-Popover vorliegt, und nimmt nur dieses Fenster auf.</li><li><strong>Bereichsaufnahme</strong> – mit der Maus einen Ausschnitt aufziehen, wenn die Oberfläche kein eigenes Fenster hat (etwa Findermenüs).</li><li><strong>Android über ADB</strong> – Gerät wählen, APK-Version und installierte Version vergleichen, App starten und den Bildschirm aufnehmen; installiert wird nur nach Bestätigung, deinstalliert wird nie automatisch.</li><li><strong>Web-Aufnahmen</strong> – statische Websites und das Archiv selbst werden im WebKit mit 1440 × 900 geladen und als <code>website.png</code> gespeichert.</li><li><strong>Speichern</strong> – legt <code>01-hauptfenster.png</code>, <code>01-popover.png</code>, <code>02-einstellungen.png</code> usw. an; die Nummer wird aus dem vorhandenen Bestand fortgeschrieben.</li><li><strong>Prüfung</strong> – lehnt leere oder flache Aufnahmen ab und meldet gespeicherte Bilder mit Art und Größe.</li><li><strong>Zensur</strong> – Rechtecke im Bild aufziehen und pixelieren, weichzeichnen oder deckend füllen; Vorschau in Echtzeit, Rückgängig und Wiederholen.</li><li><strong>Fein justieren</strong> – markierte Rechtecke lassen sich mit der Maus verschieben und über die vier Eckgriffe in der Größe ändern.</li><li><strong>Fundstellen-Vorschläge</strong> – die Texterkennung schlägt MAC-Adressen, IP-Adressen, Pfade, E-Mail-Adressen, Seriennummern und ADB-Gerätekennungen als gestrichelte Bereiche zum Übernehmen vor; Filmnamen bleiben Handarbeit.</li><li><strong>Originale und Protokoll</strong> – vor dem Überschreiben wird das Original außerhalb des Medienordners gesichert; jede Zensur steht mit Zeitpunkt, Bild und Werkzeug in einer CSV-Datei.</li><li><strong>Wechsel ohne Abbruch</strong> – auf Wunsch bleibt die vorige App offen, damit eine laufende Aufgabe nicht unterbrochen wird.</li><li><strong>Filter und neue Suche</strong> – Projekte lassen sich nach Text filtern, auf „Nur offene“ einschränken und der Projektordner neu einlesen.</li><li><strong>Protokoll</strong> – die Einstellungen zeigen alle gespeicherten Zensuren und erlauben das Leeren der Liste.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.5.0</span><span class="date">09.12.2026</span><span class="change">Aufnahme-Panel arbeitet auf dem in der Liste gewählten Projekt: „Öffnen“ startet genau diese App, „Screenshot“ nimmt sie nach dem Herrichten auf, ohne sie zu schließen</span></li><li><span class="version">0.4.1</span><span class="date">08.12.2026</span><span class="change">Web-Aufnahme blendet Einblend-Animationen ein, damit die Seite vollständig im Bild steht</span></li><li><span class="version">0.4.0</span><span class="date">08.12.2026</span><span class="change">Web-Projekte aufnehmen: Seite im WebKit mit 1440 × 900 laden, als <code>website.png</code> speichern und zensieren</span></li></ol><p class="more"><a href="../shs/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../shs/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../shs/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../rmr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Repo Manager</span></a><a class="pager-next" href="../uno/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Kartenspiel</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lan Waker · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#cross">Mac und Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 57 · Mac und Android</p>
+      <h1>Lan Waker</h1>
+      <p class="chapter-sub">Mac und Android · Version 0.3.2 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/lwk.png" alt=""></span>
+  </header>
+  <div class="lead"><p>LanWaker weckt ein NAS im Heimnetz per Wake-on-LAN. Das magische Paket wird als Broadcast an die konfigurierte Adresse gesendet, anschließend prüft die App per TCP-Verbindung, ob das Gerät tatsächlich erreichbar geworden ist. Die macOS-Variante sitzt als Menüleisten-App im Hintergrund und bietet ein Popover für den Schnellzugriff sowie ein eigenes Einstellungsfenster im Kit-Stil. Die Android-App zeigt dieselben Werte in einem eigenen Fenster und weckt das NAS aus dem WLAN. Beide Varianten arbeiten mit MAC-Adresse, Broadcast-Adresse und frei wählbaren Ports und speichern die letzten zehn Weckversuche.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<h3 id="macos">macOS</h3>
+<ul><li><strong>Eigenes Menüleisten-Glyph</strong> – mit Statuspunkt: Power-Symbol im Ruhezustand, rotierender Bogen während des Weckens.</li><li><strong>Statuskarte im Popover</strong> – mit großem Status („NAS erreichbar“, „NAS schläft“, „Wird geweckt …“), MAC-Adresse und automatischer Prüfung.</li><li><strong>Primärbutton</strong> – „NAS wecken“ im Popover in der gewählten Akzentfarbe.</li><li><strong>Weckpakete senden</strong> – je drei magische Pakete an die eingestellte Adresse, die ermittelte Subnetz-Broadcast-Adresse, <code>255.255.255.255</code> und die NAS-Adresse.</li><li><strong>Erreichbarkeit prüfen</strong> – prüft nach dem Wecken alle drei Sekunden per TCP-Verbindung und ICMP-Ping, ob das NAS erreichbar ist, und zeigt die verstrichene Zeit bis zur einstellbaren Wartezeit.</li><li><strong>Benachrichtigung</strong> – mit Dauer, sobald das NAS wach ist oder die Wartezeit ohne Antwort abgelaufen ist.</li><li><strong>Weckverlauf</strong> – die letzten zehn Weckversuche mit Ergebnis und Dauer, persistent gespeichert.</li><li><strong>Automatische Erreichbarkeitsprüfung</strong> – wählbar (Aus / 1 / 2 / 5 / 10 Minuten) mit Status im Popover.</li><li><strong>Zusätzliche Statusprüfung</strong> – prüft den Status beim Öffnen des Popovers und nach dem Aufwachen des Macs aus dem Ruhezustand.</li><li><strong>Popover-Aufbau</strong> – Popover im Menüleisten-Kit: Statuskarte, „NAS wecken“, „Status prüfen“, letzter Weckversuch, Auto-Prüfung, Verlauf der letzten fünf Versuche und Einstellungszugang.</li><li><strong>Einstellungsfenster</strong> – im Kit-Stil: Erscheinungsbild, Akzentfarbe, Popover-Maße, Kopfzeile, MAC-Adresse, NAS-Adresse, Broadcast-Adresse, Ports, Wartezeit und Über.</li><li><strong>Direkte Übernahme</strong> – Änderungen werden ohne Speichern-Knopf nach kurzer Eingabepause übernommen.</li></ul>
+<h3 id="android">Android</h3>
+<ul><li><strong>Einfach-Screen-Dashboard</strong> – im Kartenstil: großer Status, Statuspunkt (Grün = erreichbar, Orange = schläft, Blau = Wecken oder Prüfung läuft), MAC-Adresse und Prüfzeitpunkt.</li><li><strong>Aktions-Schaltflächen</strong> – „NAS wecken“ als große Akzent-Schaltfläche mit Fortschritt in Sekunden, „Status prüfen“ darunter.</li><li><strong>Weckpakete senden</strong> – je drei magische Pakete an die eingestellte Adresse, die ermittelte Subnetz-Broadcast-Adresse, <code>255.255.255.255</code> und die NAS-Adresse und prüft danach die Erreichbarkeit über TCP.</li><li><strong>Benachrichtigung</strong> – nach dem Wecken, sobald das NAS antwortet oder die Wartezeit abgelaufen ist.</li><li><strong>Weckverlauf</strong> – die letzten zehn Weckversuche mit Ergebnis und Dauer.</li><li><strong>Automatische Prüfung</strong> – während die App geöffnet ist (Aus / 1 / 2 / 5 / 10 Minuten) und bei jedem Zurückkehren in die App.</li><li><strong>Einstellungen</strong> – für MAC-Adresse, NAS-Adresse, Broadcast-Adresse, WoL-Port, Prüfport, Wartezeit, Benachrichtigung, Erscheinungsbild und relative Zeiten.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.2</span><span class="date">08.12.2026</span><span class="change">macOS: Wechsel auf Dunkel oder Hell wirkt jetzt auch im Popover und im Einstellungsfenster, die zuvor ihre alte Darstellung behielten</span></li><li><span class="version">0.0.4</span><span class="date">05.11.2026</span><span class="change">Android: fehlende Berechtigung ACCESS_NETWORK_STATE ergänzt, dadurch Absturz beim Start behoben</span></li><li><span class="version">0.3.1</span><span class="date">02.11.2026</span><span class="change">Doppelte Einstellungen entfernt: Einstellungen-Zugang nur unter Steuerung, Verhaltens- und Menüleisten-Kachel aus den Einstellungen gestrichen, Kopfzeilen-Schalter in eigener Darstellungs-Kachel</span></li></ol><p class="more"><a href="../lwk/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../lwk/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../lwk/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../rcn/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Reconnect</span></a><a class="pager-next" href="../fff/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Filter</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

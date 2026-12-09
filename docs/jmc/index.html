@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jellyfin Movie Collection · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#android">Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 45 · Android</p>
+      <h1>Jellyfin Movie Collection</h1>
+      <p class="chapter-sub">Android · Version 1.3.0 · seit September 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/jmc.png" alt=""></span>
+  </header>
+  <div class="lead"><p>JellyfinMovieCollection ist ein Android-Tool, das die Posterbilder einer Jellyfin-Mediathek auf dem NAS per SMB auf das Gerät kopiert. Die Poster lassen sich anschließend in einem Instagram-artigen Feed durchstöbern, der auch ohne Internet funktioniert. Eine Favoritenliste ergänzt den Feed, und die Favoriten lassen sich an den Jellyfin-Server zurückspielen. Alle Poster bleiben lokal auf dem Gerät; nur der optionale Favoriten-Sync spricht die selbst konfigurierte Jellyfin-Adresse an. Die App verbindet damit Offline-Komfort mit der gewohnten Jellyfin-Bibliothek.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Drei Bereiche</strong> – die App gliedert sich über eine Bottom-Navigation in Entdecken, Favoriten und Einstellungen.</li><li><strong>Entdecken</strong> – vertikaler Feed mit allen Postern der Filmordner (Ordner = ein Film); jedes Poster zeigt den Ordnernamen als Titel, Doppeltipp aufs Bild oder Tipp auf das Herz markiert einen Favoriten.</li><li><strong>Favoriten</strong> – nur die gemerkten Poster, wieder als Feed; ein Button synct die Favoriten direkt an den Jellyfin-Server und markiert sie dort als Server-Favorit.</li><li><strong>Einstellungen</strong> – Jellyfin-URL, API-Key, SMB-Zugang und die Poster-Synchronisierung.</li><li><strong>Nutzungsszenario</strong> – im WLAN die Bibliothek synchronisieren, unterwegs mit mobilen Daten alle Vorschaubilder offline nutzen, ohne Datentraffic.</li><li><strong>SMB statt USB</strong> – direkter Zugriff auf die Mediathek über das Netzwerk (SMB-Server, Freigabe, Benutzer, Passwort, Domain optional).</li><li><strong>Lokal und offline</strong> – Poster werden nur auf das Gerät kopiert, kein Upload; der Feed funktioniert komplett ohne Internet.</li><li><strong>Themes</strong> – Nord, Dunkel, Hell und Retro, per Theme-Button oben rechts umschaltbar und dauerhaft gespeichert.</li><li><strong>Synchronisierung</strong> – der Poster-Sync arbeitet in sechs Schritten.</li><li><strong>Scan</strong> – rekursiver Durchlauf des Medienpfads über SMB; gesucht werden Ordnereinträge mit den Bildnamen <code>folder.jpg</code>, <code>folder.png</code>, <code>poster.jpg</code> oder <code>poster.png</code> (Groß-/Kleinschreibung egal).</li><li><strong>Inkrementell</strong> – Poster, die bereits lokal existieren und deren Änderungszeit unverändert ist, werden übersprungen.</li><li><strong>Kopie</strong> – jede neue oder geänderte Datei wird direkt von SMB in den App-Speicher übertragen (<code>files/posters/</code> im internen Speicher von <code>de.freundlichegeste.jmc</code>), die Ordnerstruktur des Medienpfads wird gespiegelt; heruntergeladene Poster werden optional auf die eingestellte Kantenlänge verkleinert.</li><li><strong>Bereinigung</strong> – Poster, die auf dem Server nicht mehr existieren, werden nach erfolgreichem Sync entfernt; ein abgebrochener Sync räumt nicht auf.</li><li><strong>Fortschritt</strong> – Fortschrittsbalken mit Zähler <code>[n/total]</code>, Live-Statistik (gefunden / neu / übersprungen / Fehler / Größe) und Fehlerliste.</li><li><strong>Abbruch</strong> – „Abbrechen“ bricht den laufenden Scan ab, ohne die Verbindung offen zu lassen.</li><li><strong>Favoriten-Sync</strong> – drei getrennte Aktionen im Favoriten-Tab.</li><li><strong>Mit Jellyfin syncen</strong> – vollständiger Abgleich: die aktuelle Favoritenliste des Jellyfin-Benutzers wird abgefragt (<code>GET /Users/{userId}/FavoriteItems</code>), beide Seiten werden anhand des Ordnernamens verglichen; in der App vorhandene, auf dem Server fehlende Titel werden gesetzt (<code>POST /Users/{userId}/FavoriteItems/{itemId}</code>), auf dem Server überflüssige entfernt (<code>DELETE …/FavoriteItems/{itemId}</code>), mit Warnhinweis vorab. Nur erfolgreiche Operationen aktualisieren den lokalen Zustand, das Ergebnis wird je Titel protokolliert und zusammengefasst.</li><li><strong>An Jellyfin senden</strong> – sucht jeden lokal markierten Titel über die Jellyfin-API (<code>/Items?SearchTerm=…&amp;IncludeItemTypes=Movie</code>; bei Ordnernamen mit Jahresangabe wie <code>Film (1999)</code> wird zusätzlich nach Jahr gefiltert) und setzt ihn als Server-Favorit.</li><li><strong>Von Jellyfin lädt</strong> – übernimmt die Favoriten des Servers in die App, ohne etwas an den Server zu schreiben.</li><li><strong>Nur eine Aktion</strong> – es läuft immer nur ein Sync gleichzeitig; während ein Postersync läuft, sind die Favoriten-Aktionen gesperrt und umgekehrt.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.3.0</span><span class="date">09.10.2026</span><span class="change">Stabilität und Wartbarkeit: eigene Abbruch-Steuerung pro Poster-Sync (Cancel wird nicht mehr verschluckt), SMB-Trennung und Poster-Scan laufen außerhalb des UI-Threads (App lässt sich im Sync schließen), lokale Favoriten bleiben bei fehlgeschlagenen Server-Operationen erhalten, Jellyfin-Aufrufe und Poster-Refresh bekommen eine Zeitüberschreitung, Poster- und Favoriten-Sync schließen sich gegenseitig aus, Android meldet die Theme-Farbe an die System-Statusleiste, toter Code und ungenutzte Styles/CSS-Variablen entfernt, Beschreibung auf Stand gebracht</span></li><li><span class="version">1.2.9</span><span class="date">26.09.2026</span><span class="change">Alphabetische Sortierung mit Zahlenvergleich – Filme mit Ziffern am Titelanfang werden nach dem Zahlenwert einsortiert (2 Guns vor 100 Feet statt umgekehrt)</span></li><li><span class="version">1.2.8</span><span class="date">26.09.2026</span><span class="change">Favoriten-Sync: XML-Entities in NFO-Titeln werden dekodiert (z. B. „Verbraten &amp;amp; verkauft") und der Film wird zusätzlich über den Ordnerpfad auf dem Server gefunden – behebt fehlgeschlagene Favoriten bei Titeln mit „&amp;"</span></li></ol><p class="more"><a href="../jmc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../jmc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../jmc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fts/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Fotos App</span></a><a class="pager-next" href="../lnr/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Lohnrechner</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Media Standardizer · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 16 · macOS</p>
+      <h1>Media Standardizer</h1>
+      <p class="chapter-sub">macOS · Version 0.6.5 · seit Oktober 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/mst.png" alt=""></span>
+  </header>
+  <div class="lead"><p>MediaStandardizer standardisiert MKV-Dateien in einem Arbeitsgang – Serienfolgen und Filme. Er liest den gewählten Ordner, erkennt anhand des Namensschemas Staffel und Folge oder den Film und schlägt die passenden Jahreszahlen vor. Danach setzt er Spurnamen, Sprachen und Untertitel-Flags, entfernt Tags und Kapitel und benennt die Dateien einheitlich um. Eine Vorschau zeigt jede Änderung vor dem Schreiben als <code>alt → neu</code>. Gearbeitet wird über MKVToolNix; Bild und Ton werden nicht neu kodiert.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ordnerauswahl</strong> – per Dialog oder Drag &amp; Drop. Erkannte Ordnernamen:</li><li><code>Titel (Jahr) [tmdbid ID]</code></li><li><code>Titel (Jahr - Jahr) [tmdbid ID]</code> (Jahresbereich, z. B. <code>Percy Stuart (1969 - 1971)</code>)</li><li>die TMDB-ID ist optional, Schreibweise <code>[tmdbid 12345]</code> und <code>[tmdbid:12345]</code></li><li><strong>Automatische Erkennung</strong> – Ordner mit <code>SxxEyy</code> = Serie, ohne = Film.</li><li><strong>Staffelerkennung</strong> – aus <code>SxxEyy</code>; Jahresvorschlag je Staffel als Basisjahr + Staffel − 1, bei Jahresbereich auf das Endjahr begrenzt. Jedes Staffeljahr ist änderbar.</li><li><strong>Sprachanzeige</strong> – in der Karte „Serie“/„Film“ (Video und Audio getrennt) und in der Vorschau je Datei als <code>alt → neu</code>. Ein Hinweis im Protokoll warnt nur, wenn keine Audiospur als Deutsch markiert ist – bei Dateien mit deutscher und englischer Tonspur erscheint kein Hinweis.</li><li><strong>Sprachen</strong> – Video und Audio getrennt wählbar, jeweils <code>Original</code>, <code>Deutsch</code>, <code>Englisch</code>. <code>Original</code> übernimmt die vorhandene Spursprache; steht dort nichts, <code>und</code> oder <code>unknown</code>, wird <code>eng</code> gesetzt. <code>Deutsch</code>/<code>Englisch</code> setzt alle Spuren dieser Art.</li><li><strong>Spurnamen-Vorlagen</strong> – für die Videospur (Serien):</li><li><code>Titel (Jahr) [&lt;Minuten&gt;mins / &lt;hh:mm:ss&gt;][tmdbid:&lt;id&gt;]</code></li><li><code>Episodentitel (Jahr) [&lt;Minuten&gt;mins / &lt;hh:mm:ss&gt;][tmdbid:&lt;id&gt;]</code></li><li><code>Episodentitel SxxEyy [&lt;Minuten&gt;mins / &lt;hh:mm:ss&gt;][tmdbid:&lt;id&gt;]</code></li><li><strong>Audiospur</strong> – immer <code>&lt;Codec&gt; &lt;Kanäle&gt; [&lt;kbps&gt; kbps]</code>, z. B. <code>AC3 5.1 [640 kbps]</code>; Codec und Kanallayout werden automatisch erkannt.</li><li><strong>Dateinamen-Vorlagen</strong> – für Serien:</li><li><code>Titel (Jahr) SxxEyy Episodentitel.mkv</code></li><li><code>Titel SxxEyy Episodentitel.mkv</code></li><li><code>Titel SxxEyy.mkv</code></li><li><strong>Tags und Kapitel</strong> – Tags entfernen (<code>--tags all:</code>) und Kapitel entfernen, beides abschaltbar.</li><li><strong>HandBrake-Protokolle</strong> – <code>.txt</code>-Dateien werden auf Wunsch mit umbenannt.</li></ul>
+<p><strong>Film-Modus</strong></p>
+<ul><li><strong>Videospur</strong> – <code>Titel (Jahr) Originaltitel [&lt;Minuten&gt;mins / &lt;hh:mm:ss&gt;][tmdbid:&lt;id&gt;]</code>; der Originaltitel wird nur angehängt, wenn er eingetragen ist und vom Titel abweicht (Feld „Originaltitel“ in der Karte „Film“).</li><li><strong>Dateiname</strong> – <code>Titel (Jahr) [Medienart].mkv</code>, z. B. <code>Stirb langsam (1988) [UHD].mkv</code>. Die Medienart wird wie bei ffg aus dem Bildformat vorgeschlagen: ab 3000 px lange Bildseite = <code>UHD</code> (3840×1604), ab 1800 px oder 1000 px Höhe = <code>BluRay</code> (1920×800, 1440×1080), bei 576/480 px Höhe = <code>DVD</code> (720×576). 720p (1280×720) und andere Formate bleiben leer, weil sie WEB, MED o. Ä. sein können. Das Feld „Medienart“ ist frei editierbar und hat ein alphabetisches Auswahlmenü mit <code>BluRay</code>, <code>DVD</code>, <code>DVD2BD</code>, <code>DUBB</code>, <code>MED</code>, <code>REMU</code>, <code>UHD</code>, <code>UHD2BD</code>, <code>WEB</code> sowie „Ohne Zusatz“; leer bedeutet kein Zusatz im Dateinamen.</li><li><strong>Untertitel-Karte</strong> – je Spur Behalten, Sprache, Name, Format, Einträge und Wörter (nur bei Text-Untertiteln; PGS/VobSub sind Bildspuren ohne Wörter).</li><li><strong>Standard und Erzwungen</strong> – Auswahl je Datei: <code>Automatisch</code> (folgt der Vorgabe aus den Einstellungen), <code>Keine</code> (keine Spur wird Standard oder erzwungen) oder eine konkrete Spur (per Segment-Schalter, z. B. <code>Deutsch</code>). Die gewählte Spur wird mit <code>flag-default=1</code> und <code>flag-forced=1</code> markiert, rückt nach vorn und trägt den Zusatz <code>Forced</code> im Namen; alle anderen Spuren erhalten <code>0</code>/<code>0</code>.</li><li><strong>Vorgabe für Untertitel</strong> – in den Einstellungen (Karte „Untertitel“), gilt für Dateien mit der Auswahl <code>Automatisch</code>:</li><li><code>Automatisch</code> – die Spur mit den wenigsten Einträgen bzw. Wörtern wird Standard und erzwungen (Voreinstellung).</li><li><code>Nur bei mehreren</code> – nur wenn mehr als eine Untertitelspur vorhanden ist, wird eine Spur Standard und erzwungen; eine einzelne Spur bleibt optional.</li><li><code>Keine</code> – keine Spur wird Standard oder erzwungen.</li><li><strong>Untertitelspuren</strong> – werden benannt wie im Referenzwerkzeug: <code>&lt;Format&gt; [Coe &lt;Einträge&gt;]</code>, die gewählte Spur zusätzlich mit <code>Forced</code>, z. B. <code>PGS Forced [Coe 8]</code>, <code>PGS [Coe 2256]</code>, <code>VOB [Coe 640]</code>, <code>SRT [Coe 912]</code>, <code>UTF [Coe 870]</code> (Kürzel wie bei ffg: PGS, VOB, SRT, UTF).</li><li><strong>Nicht behaltene Spuren</strong> – werden entfernt, die gewählte Spur rückt nach vorn. Dafür wird per <code>mkvmerge</code> neu zusammengesetzt; die Originaldatei bleibt als <code>&lt;Dateiname&gt;.bak</code> im selben Ordner erhalten. Ohne Änderung an Reihenfolge oder Auswahl wird nicht neu geschrieben.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.6.5</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.6.4</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li><li><span class="version">0.6.3</span><span class="date">01.11.2026</span><span class="change"><code>AppInfo.defaultAccent</code> ergänzt und als Standard-Akzent verdrahtet</span></li></ol><p class="more"><a href="../mst/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../mst/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../mst/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../vqc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Video Quality Check</span></a><a class="pager-next" href="../mcw/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Mkv Chapter Writer</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

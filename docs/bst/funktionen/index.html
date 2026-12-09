@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bar Stats – Funktionen und Steuerung · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../bst/index.html">Bar Stats</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Bar Stats</p>
+    <h2>Funktionen und Steuerung</h2>
+    <ol><li><a href="#funktionen">Funktionen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">macOS</p>
+      <h1>Bar Stats</h1>
+      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+    </header>
+    <h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Freier Festplattenplatz</strong> – zeigt den verfügbaren Speicher des Startvolumes in GB bzw. TB; die Kachel nennt zusätzlich die Gesamtgröße und den freien Anteil in Prozent.</li><li><strong>Verfügbarer Arbeitsspeicher</strong> – zeigt den verfügbaren Arbeitsspeicher (Gesamtspeicher minus belegter Speicher, wie im Aktivitätsmonitor), dazu Gesamtgröße und den freien Anteil in Prozent.</li><li><strong>Details im Popover</strong> – belegter, verdrahteter, komprimierter und zwischengespeicherter Anteil sowie der rein freie Rest.</li><li><strong>Speicherdruck</strong> – Normal, Warnung oder Kritisch, gelesen aus dem Kernel; er färbt den Fortschrittsbalken des Arbeitsspeichers.</li><li><strong>Anzeige wählbar</strong> – Festplatte und Arbeitsspeicher getrennt im Status-Item ein- und ausblendbar.</li><li><strong>Info und Icon getrennt</strong> – „Menüleiste Info anzeigen“ blendet die Werte ein oder aus, „Menüleisten-Icon anzeigen“ das Symbol; ohne Info bleibt das Icon automatisch sichtbar.</li><li><strong>Aktualisierung wählbar</strong> – 2, 5, 10, 30 oder 60 Sekunden, zusätzlich „Jetzt aktualisieren“.</li><li><strong>Kopfzeile optional</strong> – links App-Name und Beschreibung, rechts die Version als Badge in der Akzentfarbe; standardmäßig ist die Kopfzeile aus.</li><li><strong>Bei Anmeldung starten</strong> – optionaler Schalter in der Steuerung (ab macOS 13; unter macOS 12 wird der Bereich nicht angezeigt).</li><li><strong>Einstellungen bleiben erhalten</strong> – Anzeige, Intervall, Erscheinungsbild, Akzentfarbe, Popover-Breite und -Höhe sowie Kopfzeile werden in UserDefaults gespeichert.</li></ul>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Weg</th></tr></thead><tbody><tr><td data-label="Aktion">Werte ansehen</td><td data-label="Weg">Klick auf das Symbol in der Menüleiste</td></tr><tr><td data-label="Aktion">Bereich wechseln</td><td data-label="Weg">Fußleiste → „Übersicht“ oder „Steuerung“</td></tr><tr><td data-label="Aktion">Werte ein- und ausblenden</td><td data-label="Weg">Steuerung → „Festplatte“, „Arbeitsspeicher“, „Menüleiste Info anzeigen“, „Menüleisten-Icon anzeigen“</td></tr><tr><td data-label="Aktion">Aktualisierungsintervall</td><td data-label="Weg">Steuerung → 2 s / 5 s / 10 s / 30 s / 60 s</td></tr><tr><td data-label="Aktion">Sofort aktualisieren</td><td data-label="Weg">Steuerung → „Jetzt aktualisieren“</td></tr><tr><td data-label="Aktion">Autostart</td><td data-label="Weg">Steuerung → „Bei Anmeldung starten“ (ab macOS 13)</td></tr><tr><td data-label="Aktion">Einstellungen</td><td data-label="Weg">Zahnrad in der Fußleiste oder Rechtsklick → „Einstellungen …“</td></tr><tr><td data-label="Aktion">Beenden</td><td data-label="Weg">Power-Schaltfläche in der Fußleiste oder Rechtsklick → „Beenden“</td></tr></tbody></table></div>
+<p>Das Status-Item zeigt standardmäßig zuerst den freien Festplattenplatz und danach den verfügbaren Arbeitsspeicher, getrennt durch einen Mittelpunkt (z. B. „214,3 GB · 32,0 GB“). Ein Tooltip nennt die genauen Werte und die Speicheraufschlüsselung.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Mögliche Werte">System, Hell, Dunkel</td><td data-label="Standard">System</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Mögliche Werte">Acht Vorgaben und eigene Farbe</td><td data-label="Standard">Azur</td></tr><tr><td data-label="Einstellung">Popover-Breite</td><td data-label="Mögliche Werte">280 bis 460 pt</td><td data-label="Standard">300 pt</td></tr><tr><td data-label="Einstellung">Popover-Höhe</td><td data-label="Mögliche Werte">400 bis 800 pt</td><td data-label="Standard">480 pt</td></tr><tr><td data-label="Einstellung">Kopfzeile</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Über</td><td data-label="Mögliche Werte">–</td><td data-label="Standard">zeigt App-Name, Version, Kurzbeschreibung und Copyright</td></tr></tbody></table></div>
+<p>Die Einstellungen liegen in den UserDefaults des Bundles <code>de.freundlichegeste.bst</code> – es gibt keine Konfigurationsdatei. Die Standard-Akzentfarbe steht als Hex-Wert in <code>AppInfo.defaultAccent</code> und gilt beim ersten Start.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer, Apple Silicon (arm64).</li><li>Kein zusätzliches Programm, keine Installation von Hilfsmitteln.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Der Festplattenplatz wird über <code>URL.resourceValues(forKeys:)</code> für <code>/</code> gelesen (<code>volumeAvailableCapacityForImportantUsage</code>, ersatzweise <code>volumeAvailableCapacity</code>).</li><li>Der Arbeitsspeicher kommt aus <code>host_statistics64</code> (<code>HOST_VM_INFO64</code>): anonyme, externe, freie, verdrahtete und komprimierte Seiten, jeweils in Seiten multipliziert mit der Seitengröße. „Verfügbar“ ist der Gesamtspeicher minus belegtem Speicher (anonym ohne löschbare Seiten, verdrahtet, komprimiert) und entspricht damit dem Wert „Belegt“ des Aktivitätsmonitors. „Zwischenspeicher“ sind externe plus löschbare Seiten. Der rein freie Anteil kommt aus <code>vm.page_free_count</code>, weil <code>free_count</code> aus <code>host_statistics64</code> die spekulativen Seiten mitzählt.</li><li>Der Speicherdruck wird über <code>sysctlbyname("kern.memorystatus_vm_pressure_level")</code> gelesen (1 = Normal, 2 = Warnung, 4 = Kritisch).</li><li>Die Werte werden in binären Einheiten angezeigt (1 GB = 1024³ Byte) und mit deutschem Dezimalkomma sowie einer Nachkommastelle formatiert.</li><li>Status-Item und Popover folgen dem Kit aus <code>Sources/ui/kit/</code> (BarTheme, BarControls, BarPopover, BarHeader, BarSection, BarStatusRow, BarToggleCard, BarActionRow, BarFooter, BarAboutCard).</li><li>Der Timer im <code>.common</code>-Modus aktualisiert das Status-Item immer; die Popover-Werte werden nur bei geöffnetem Popover neu gezeichnet. Die Toleranz beträgt höchstens 0,5 Sekunden.</li><li>Die Popover-Höhe ist mit 480 pt für beide Bereiche gleich; ein Bereichswechsel tauscht nur den Inhalt, nicht die Größe.</li><li>Das Status-Item wird auch bei geöffnetem Popover weiter aktualisiert; Änderungen an den Werten sind dadurch sofort in der Menüleiste sichtbar.</li><li>Die App läuft als Menüleisten-App (<code>LSUIElement</code>) ohne Dock-Symbol.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die einzige Icon-Quelldatei ist <code>resources/bst_icon.png</code>. <code>build-app.sh</code> erzeugt daraus bei jedem Build die <code>AppIcon.icns</code> mit zehn Größen von 16 bis 1024 Pixeln.</p>
+    <p class="back"><a href="../../bst/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

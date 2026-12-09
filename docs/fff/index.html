@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Filter · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#win">Windows und .NET</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 58 · Windows und .NET</p>
+      <h1>Film Filter</h1>
+      <p class="chapter-sub">Windows und .NET · Version 1.4.1 · seit September 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/fff.png" alt=""></span>
+  </header>
+  <div class="lead"><p>FilmFilter ist eine Konsolen-App (.NET 8) zum Filtern und Auflisten von Film-Dateien auf einem Netzlaufwerk. Sie durchsucht eine Filmbibliothek auf einem Netzlaufwerk rekursiv nach .mkv und .mp4 Dateien und filtert alle Filme heraus, die mit konfigurierten Suffixen enden. Das Ergebnis wird in einer timestamp-Datei gespeichert. Die App ist nützlich, um z. B. alle Filme zu finden, die <strong>keine</strong> BluRay-Qualität haben, oder um bestimmte Release-Gruppen zu filtern. Quelle, Suffixe und das automatische Einhängen der NAS-Freigabe stehen in einer INI-Datei, die sich auch ohne Neustart neu einlesen lässt.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<p><strong>1 – Filme filtern und auflisten</strong></p>
+<p>Durchsucht den konfigurierten NAS-Pfad rekursiv nach <code>.mkv</code> und <code>.mp4</code> Dateien. Jede Datei wird anhand der konfigurierten Suffixe geprüft:</p>
+<ul><li><strong>Aufgelistet</strong> – Dateien die <strong>nicht</strong> mit einem der Suffixe enden</li><li><strong>Ausgefiltert</strong> – Dateien die mit einem der Suffixe enden (z. B. <code>BluRay].mkv</code>)</li></ul>
+<p>Gescannt wird das konfigurierte Quellverzeichnis <strong>einschließlich seines eigenen Inhalts</strong> (direkt darin liegende Dateien) sowie alle Unterordner rekursiv.</p>
+<p>Die Ergebnisse werden in einer Datei gespeichert: <code>yyyy-MM-dd_HH-mm-ss_movies.txt</code> im Verzeichnis der ausführbaren Datei (beim Start aus <code>outputs/</code> also in <code>outputs/</code>).</p>
+<p><strong>2 – Konfiguration anzeigen</strong></p>
+<p>Zeigt alle aktuellen Einstellungen inkl. NAS-Pfad und konfigurierte Suffixe an.</p>
+<p><strong>3 – INI-Datei öffnen</strong></p>
+<p>Öffnet die <code>FilmFilter.ini</code> im Standard-Editor.</p>
+<p><strong>4 – INI neuladen</strong></p>
+<p>Liest die INI neu ein, ohne die App neu zu starten. Nützlich nach Änderungen an der INI.</p>
+<p><strong>Filter-Logik</strong></p>
+<pre><code>Film.mkv                    → AUFGELISTET (kein Suffix)
+Film BluRay].mkv            → AUSGEFILTERT (Suffix "BluRay].mkv")
+Film REMU].mkv              → AUSGEFILTERT (Suffix "REMU].mkv", wenn konfiguriert)
+Film (2024).mp4             → AUFGELISTET (kein Suffix)
+Documentary BluRay].mkv     → AUSGEFILTERT</code></pre></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.4.1</span><span class="date">08.10.2026</span><span class="change">Fortschrittsanzeige während des Scans (Verzeichnisse, Dateien, Filme, Dauer) ab dem ersten Verzeichnis, sauberes Überdecken der Fortschrittszeile, periodische Zeilen bei umgeleiteter Ausgabe</span></li><li><span class="version">1.4.0</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), kein Mount-Versuch mehr bei eingehängter Freigabe mit fehlendem Ordner (Meldung mit Ordnerliste), Fortschritt während des Wartens, neuer INI-Schlüssel AutoMount, Binärdateien werden beim Bauen atomar ausgetauscht (läuft die App noch, bleibt sie startbar)</span></li><li><span class="version">1.3.0</span><span class="date">08.10.2026</span><span class="change">Quellverzeichnis wird mit gescannt, übersprungene Pfade gezählt und leeres Ergebnis als Warnung gemeldet, Quellprüfung erst bei Option 1 (Menü bleibt nutzbar), fehlende INI-Schlüssel werden automatisch nachgetragen, Dauer-Anzeige im Format hh:mm:ss, ICO-Erzeugung im Build, DRY-Bereinigung</span></li></ol><p class="more"><a href="../fff/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fff/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fff/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../lwk/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Lan Waker</span></a><a class="pager-next" href="../mcb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Movie Cover Backup</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

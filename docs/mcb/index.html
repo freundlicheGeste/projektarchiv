@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movie Cover Backup · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#win">Windows und .NET</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 59 · Windows und .NET</p>
+      <h1>Movie Cover Backup</h1>
+      <p class="chapter-sub">Windows und .NET · Version 1.5.0 · seit September 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/mcb.png" alt=""></span>
+  </header>
+  <div class="lead"><p>Konsolen-App (.NET 8) zum Sichern und Vergleichen von Film-Metadaten und Cover-Bildern von einem NAS.</p>
+<p>MovieCoverBackup durchsucht eine Filmbibliothek auf einem Netzlaufwerk und kopiert alle Metadaten-Dateien (NFO, Cover, Text-Dateien) lokal – ohne die großen Videodateien (.mkv, .mp4). Die App vergleicht anschließend, ob sich Cover geändert haben, welche Dateien lokal fehlen und welche ausgeschlossen wurden. Optional können lokale Filmordner als ZIP-Archive gepackt werden.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<p><strong>1 – Filme vom NAS lokal kopieren</strong></p>
+<p>Kopiert alle Dateien vom NAS lokal, <strong>außer</strong>:</p>
+<ul><li><strong>Ausgeschlossene Endungen</strong> – Dateien mit Endung <code>.mkv</code> oder <code>.mp4</code> (konfigurierbar).</li><li><strong>Große Dateien</strong> – Dateien größer als 10 MB (konfigurierbar).</li></ul>
+<p>Die Verzeichnisstruktur wird beibehalten. Bereits vorhandene Dateien werden übersprungen, wenn Größe und Zeitstempel identisch sind (optional abschaltbar).</p>
+<p>Der NAS-Scan läuft parallel (wie beim Cover-Vergleich), ebenso die Prüfung und das Kopieren der einzelnen Dateien. Während des Laufes erscheint eine Fortschrittszeile mit bearbeiteter Datei-Anzahl und Restzeit, am Ende die Zusammenfassung mit Kopiert/Übersprungen/Ausgeschlossen/Fehler sowie der Gesamtdauer. Ist die NAS-Quelle nicht erreichbar, bricht die Option mit einer Meldung ab, statt eine Erfolgs-Zusammenfassung mit 0 Dateien auszugeben.</p>
+<p><strong>Anwendung</strong>: Nützlich um Film-Metadaten, Cover und Subtitles zu sichern, ohne die Videodateien zu duplizieren.</p>
+<p><strong>2 – Cover vergleichen</strong></p>
+<p>Vergleicht die Cover auf dem NAS mit denen lokal:</p>
+<ul><li><strong>Identisch</strong> – Gleiche Datei (Metadaten oder SHA-256)</li><li><strong>Geändert</strong> – Metadaten unterschiedlich, SHA-256 bestätigt Änderung</li><li><strong>Lokales Cover fehlt</strong> – Cover existiert auf NAS, aber nicht lokal</li><li><strong>Alternative Cover</strong> – Cover-Name weicht von "folder" ab</li></ul>
+<p>Es wird ein detaillierter Bericht erstellt (<code>yyyy-MM-dd_HH-mm-ss_CoverChanges.txt</code>).</p>
+<p>Der NAS-Verzeichnis-Scan läuft genau einmal und parallel (siehe Abschnitt <code>[Performance]</code>); während des Vergleichs läuft eine Fortschrittszeile mit Filmzähler und Restzeit. Bericht und Konsole nennen die Dauern für Scan, Vergleich und gesamt. Schlägt der Scan fehl (Freigabe nicht erreichbar), wird kein Bericht geschrieben und die Ausgabe nennt den Scan-Fehler.</p>
+<p><strong>3 – Fehlende lokale Dateien sucht</strong></p>
+<p>Zeigt alle NAS-Dateien an, die lokal noch nicht vorhanden sind (nach Ausschluss-Regeln). Nützlich um den Sync-Status zu prüfen. Der NAS-Scan läuft parallel und unempfindlich gegen unzugängliche Unterordner; ein Bericht entsteht erst nach einem erfolgreichen Scan.</p>
+<p><strong>4 – Ausgeschlossene NAS-Dateien</strong></p>
+<p>Listet alle Dateien auf, die aufgrund von Endung oder Größe ausgeschlossen wurden. Gruppiert nach Ausschlussgrund. Scan und Auswertung laufen parallel wie bei Option 3.</p>
+<p><strong>5 – Lokale Filmordner als ZIP packen</strong></p>
+<p>Packt jeden lokalen Filmordner als eigenes ZIP-Archive. Bereits vorhandene ZIPs können übersprungen werden. Jede vorhandene ZIP wird vor dem Überspringen auf Vollständigkeit geprüft – unvollständige Archive (z. B. nach einem abgebrochenen Lauf) werden automatisch neu erstellt. Mit <code>SkipExistingZip=false</code> werden vorhandene ZIPs ersetzt. Schlägt das Erstellen fehl, wird die unvollständige Datei entfernt.</p>
+<p><strong>6 – Alles ausführen</strong></p>
+<p>Führt Optionen 1–4 der Reihe nach aus (und optional 5, falls in INI aktiviert). Schlägt ein Schritt fehl (z. B. NAS nicht erreichbar), wird die Kette an dieser Stelle beendet und die folgenden Schritte nicht ausgeführt.</p>
+<p><strong>7 – Konfiguration anzeigen</strong></p>
+<p>Zeigt alle aktuellen Einstellungen inkl. NAS-Pfad, lokalen Pfad, ausgeschlossene Endungen und mehr an.</p>
+<p><strong>8 – INI-Datei öffnen</strong></p>
+<p>Öffnet die <code>MovieCoverBackup.ini</code> im Standard-Editor.</p>
+<p><strong>9 – INI neuladen</strong></p>
+<p>Liest die INI neu ein, ohne die App neu zu starten. Nützlich nach Änderungen an der INI.</p></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.5.0</span><span class="date">09.10.2026</span><span class="change">NAS-Scan-Fehler wird als Fehler gemeldet statt als leerer Erfolgsbericht, Optionen 3 und 4 laufen parallel über den gemeinsamen Scan und brechen bei unzugänglichen Ordnern nicht mehr ohne Bericht ab, kein Absturz bei umgeleitetem stdin, Freigabe wird vor jeder NAS-Aktion und nach dem INI-Neuladen geprüft, neuer INI-Schlüssel VideoExtensions für die Filmordner-Erkennung, SkipExistingZip=false ersetzt vorhandene ZIPs und unvollständige ZIPs werden neu erstellt, Fortschritt beim Mount auch bei umgeleiteter Ausgabe, einheitliche Dauer-Formatierung, vollständige Konfigurationsanzeige, Zyklus- und Tiefenschutz beim Verzeichnis-Scan, INI-Ergänzung erhält Encoding, Zeilenumbrüche und Kommentare</span></li><li><span class="version">1.4.0</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), Meldung mit Ordnerliste wenn die Freigabe eingehängt ist aber der Ordner fehlt, Fortschritt beim Warten, neuer INI-Schlüssel AutoMount, fehlende INI-Schlüssel werden nachgetragen</span></li><li><span class="version">1.3.0</span><span class="date">07.10.2026</span><span class="change">Automatischer Mount der NAS-Freigabe unter macOS, neuer INI-Schlüssel NasHost, einheitliches App-Icon</span></li></ol><p class="more"><a href="../mcb/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../mcb/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../mcb/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fff/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Filter</span></a><a class="pager-next" href="../mnc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Movie Nfo Checker</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>

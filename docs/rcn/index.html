@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reconnect · Das Archiv</title>
+<meta name="description" content="Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#cross">Mac und Android</a></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker">Kapitel 56 · Mac und Android</p>
+      <h1>Reconnect</h1>
+      <p class="chapter-sub">Mac und Android · Version 1.9.3 · seit September 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/rcn.png" alt=""></span>
+  </header>
+  <div class="lead"><p>Steuerung einer AVM FRITZ!Box (FRITZ!OS 8.25+) als macOS-Menüleisten-Erweiterung und als Android-App; beide Varianten nutzen zur Steuerung dieselbe UPnP-Schnittstelle. Angezeigt werden die externe IPv4-Adresse, Modellname, DSL-Link-Status und Linienrate. Ein Reconnect läuft über UPnP-SOAP und wird mit Dauer und neuer IP im Verlauf festgehalten. Benachrichtigungen melden eine geänderte IP ohne Reconnect, einen nicht aktiven DSL-Link oder eine zu geringe Downloadrate. Die macOS-App sitzt in der Menüleiste, die Android-App zeigt dieselben Werte in einem eigenen Fenster.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<h3 id="macos">macOS</h3>
+<ul><li><strong>IPv4-Adresse anzeigen</strong> – zeigt die aktuelle globale IPv4-Adresse der FRITZ!Box an (über UPnP/TR-064 <code>GetExternalIPAddress</code>)</li><li><strong>Nicht erreichbar</strong> – ist die FRITZ!Box nicht erreichbar, steht statt einer veralteten IP deutlich sichtbar „FRITZ!Box nicht erreichbar" in Rot; die Detailzeile zeigt dann „DSL: – · Unbekannt", die Uptime-Zeile „Keine Verbindung", die Ratenzeile entfällt und „IP kopieren" ist deaktiviert.</li><li><strong>Modell und Link-Status</strong> – zeigt FRITZ!Box-Modellname, DSL-Link-Status (Up/Down) und Linienrate (Max. Down-/Upstream, <code>GetCommonLinkProperties</code>) im Kopfbereich an.</li><li><strong>DSL-Link-Warnung</strong> – Benachrichtigung optional, wenn der DSL-Link-Status nicht „Up“ ist (Einstellung, standardmäßig an; wird bei jedem Auto-Refresh mitgeprüft).</li><li><strong>Downloadraten-Warnung</strong> – Benachrichtigung, wenn die Downloadrate einen einstellbaren Grenzwert unterschreitet (Android-Einstellungsfeld und macOS-Einstellungsfenster, Standard 90 Mbit/s, 0 deaktiviert die Warnung).</li><li><strong>Reconnect ausführen</strong> – löst per UPnP-SOAP (<code>ForceTermination</code>) einen Reconnect der Internetverbindung aus und meldet die neue IP</li><li><strong>Verbindungsstatus</strong> – zeigt Verbindungsstatus (Box-Name · DSL-Link-Status · Status) und die Verbindungsdauer in einer eigenen Extra-Zeile („Verbindung: 08:47 (seit 2 Std)“) an – so wie die Android-App.</li><li><strong>Automatische Aktualisierung</strong> – wählbar (Aus / 1 / 2 / 5 Minuten) mit sichtbarem Status im Menü</li><li><strong>Reconnect-Menüpunkt</strong> – hervorgehobener „Reconnect ausführen"-Menüpunkt (in der gewählten Akzentfarbe, ohne Symbol)</li><li><strong>IP-Wechsel melden</strong> – meldet automatisch, wenn sich die externe IP ohne Reconnect ändert (bei aktiver Auto-Aktualisierung)</li><li><strong>Reconnect-Verlauf</strong> – letzte bis zu 10 Einträge (Zeit, IP, Dauer) persistent, als Untermenü „Verlauf"</li><li><strong>Letzter Reconnect</strong> – Anzeige der Dauer des letzten Reconnects („Letzter Reconnect: 21:43 (14 s)")</li><li><strong>Live-Uptime</strong> – live-aktualisierte Uptime und Zeitangaben bei geöffnetem Menü (Minutentakt, da nur Minuten angezeigt werden)</li><li><strong>Auto-Refresh im Hintergrund</strong> – läuft auch bei ausgeschaltetem Bildschirm weiter; nach dem Aufwachen aus dem Ruhezustand wird der Timer neu gestartet, sofort aktualisiert und ein in der Zwischenzeit erfolgter IP-Wechsel immer gemeldet.</li><li><strong>Countdown-Ring</strong> – um das Menüleisten-Glyph zeigt die verbleibende Zeit bis zum nächsten Auto-Refresh (optional, standardmäßig aus); beim Reconnect rotiert ein Bogen (Spinner) um den Globus oder ein Atmen-Effekt pulsiert die Globuslinien (per Einstellung wählbar). Der Ring aktualisiert sich im 2-Sekunden-Takt mit Toleranz und wird nur bei sichtbarer Änderung neu gezeichnet.</li><li><strong>Popover im Menüleisten-Kit</strong> – Kopfkarte nur mit IP und Status-Pille; Verbindungskarte mit DSL-Status, Uptime („seit HH:mm / x Min“) und FRITZ!Box-Modell; Bandbreitenkarte mit Download und Upload</li><li><strong>Steuerung</strong> – für Aktualisierungsintervall, IP in der Menüleiste, relative Zeiten, Countdown-Ring, Spinner-Animation, DSL-Link-Warnung und Downloadraten-Grenze</li><li><strong>Einstellungsfenster im Kit-Stil</strong> – für Erscheinungsbild, Akzentfarbe, Popover-Maße, Kopfzeile, FRITZ!Box-Adresse und Port</li><li><strong>Komfort-Funktionen:</strong> IP kopieren, Aktualisieren, Reconnect und Verlauf löschen</li><li><strong>Menüleisten-Glyph</strong> – eigenes Glyph (unterscheidbar von der macOS-WLAN-Anzeige)</li></ul>
+<h3 id="android">Android</h3>
+<ul><li><strong>Dashboard</strong> – Einfach-Screen-Dashboard: große aktuelle IP im Widget-Karten-Stil, Statuspunkt (Akzent-Grün <code>#61B945</code> = verbunden, Rot <code>#DF383E</code> = Fehler/Link-Down, Orange = Verbindungsaufbau) direkt vor dem Box-Name – wie in der macOS-App, gefolgt von DSL-Link-Status + Linienrate (↓/↑), Live-Uptime („Verbindung: HH:mm (seit X Min)"), Letzte Aktualisierung, Letzter Reconnect inkl. Dauer.</li><li><strong>Nicht erreichbar</strong> – ist die FRITZ!Box nicht erreichbar, steht statt einer veralteten IP deutlich sichtbar „FRITZ!Box nicht erreichbar" in Rot; die Detailzeile zeigt dann „DSL: – · Unbekannt", die Uptime-Zeile „Keine Verbindung" und die Ratenzeile entfällt.</li><li><strong>Reconnect ausführen</strong> – „Reconnect ausführen" (Akzent-Rot) mit Fortschritt; Ergebnis als Notification, beim IP-Wechsel ohne Reconnect ebenfalls (bei aktiver Auto-Aktualisierung).</li><li><strong>Downloadraten-Warnung</strong> – Benachrichtigung, wenn die Downloadrate einen einstellbaren Grenzwert unterschreitet (Standard 90 Mbit/s, 0 deaktiviert die Warnung; nur beim Unterschreiten, nicht bei jeder Messung).</li><li><strong>Hintergrund-Aktualisierung</strong> – Aktualisierung im Hintergrund auch bei geschlossener/verlassener App: Auto-Refresh läuft über einen Foreground-Service mit dezenter Dauer-Notification (aktualisiert via Polling, selbststoppend bei „Aus").</li><li><strong>IP kopieren und Verlauf</strong> – IP kopieren + Aktualisieren, Reconnect-Verlauf (letzte 10 Einträge, persistiert)</li><li><strong>Verbindungsmeldungen</strong> – Benachrichtigung, wenn die FRITZ!Box beim Auto-Refresh nicht erreichbar ist, und beim Wiederherstellen der Verbindung.</li><li><strong>Einstellungen-Screen</strong> – Zahnrad-Symbol → eigener Einstellungen-Screen (Host, Port, Auto-Aktualisierung Aus/1/2/5 Min, Benachrichtigung bei DSL-Link-Status != Up, Warngrenze für die Downloadrate in Mbit/s (Standard 90, 0 deaktiviert), Theme System/Hell/Dunkel, relative Zeiten wählbar).</li><li><strong>Relative Zeitangaben</strong> – optionale relative Zeitangaben („vor 3 Min“) für Letzte Aktualisierung, Letzter Reconnect und Verlauf</li><li><strong>Themes</strong> – Licht- und Dunkelthema wählbar (System/Hell/Dunkel, System folgt dem Gerät)</li><li><strong>Keine Zugangsdaten</strong> – erfordert keine Zugangsdaten (Berechtigung „Selbstständige Portfreigaben und das Trennen und Wiederherstellen der Internetverbindung“).</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.9.3</span><span class="date">04.11.2026</span><span class="change">macOS: Kopfkarte zeigt nur die IP; Verbindungskarte mit DSL-Status, Uptime im Format „seit HH:mm / x Min“ und FRITZ!Box-Modell; Karte „Linienrate“ in „Bandbreite“ umbenannt</span></li><li><span class="version">1.9.2</span><span class="date">04.11.2026</span><span class="change">macOS: Uptime in der Verbindungskarte rechtsbündig angeordnet, damit die Karte nicht leer wirkt</span></li><li><span class="version">1.9.1</span><span class="date">04.11.2026</span><span class="change">macOS: Verbindungsstatus aus dem Untertitel entfernt, Uptime in eigene Karte und Download-/Uploadrate in eine separate Kartenansicht ausgelagert</span></li></ol><p class="more"><a href="../rcn/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../rcn/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../rcn/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ntz/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Notizzettel</span></a><a class="pager-next" href="../lwk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Lan Waker</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+</body>
+</html>
