@@ -619,12 +619,14 @@ def chapter_page(config, project, projects, links, depth):
 <nav class="crumbs"><a href="%(home)s">Inhalt</a><span>/</span><span>%(name)s</span></nav>
 <article class="chapter">
   <header class="chapter-head">
-    <div class="chapter-head-text">
-      <p class="kicker"><span class="kicker-project">%(kicker)s</span>%(badges)s</p>
-      <h1>%(name)s</h1>
-      <p class="chapter-sub">%(meta)s</p>
+    <p class="kicker"><span class="kicker-project">%(kicker)s</span>%(badges)s</p>
+    <div class="chapter-head-body">
+      %(tile)s
+      <div class="chapter-head-text">
+        <h1>%(name)s</h1>
+        <p class="chapter-sub">%(meta)s</p>
+      </div>
     </div>
-    %(tile)s
   </header>
   <div class="lead">%(lead)s</div>
   %(narrative)s

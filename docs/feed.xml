@@ -10,6 +10,22 @@
 <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
 <atom:link href="https://freundlichegeste.github.io/projektarchiv/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Projektarchiv 0.0.15</title>
+<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.15</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.15</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>HTML/CSS/JS</category>
+<description><![CDATA[<p>App-Icon im Kapitelkopf kleiner, sodass es nicht höher als Name und Untertitel reicht; der Inhaltsfilter steht auf derselben Höhe wie der Sortierumschalter (mobil weiterhin darunter).</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Projektarchiv 0.0.14</title>
+<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.14</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.14</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>HTML/CSS/JS</category>
+<description><![CDATA[<p>Sortierumschalter wieder linksbündig unter dem Inhaltsverzeichnis; auf der Kapitelseite beginnt die Kapitelzeile durchgehend über dem Icon, das Icon steht mit seiner Oberkante bündig zum App-Namen und reicht neben Name und Untertitel.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
 <title>Projektarchiv 0.0.13</title>
 <link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.13</link>
 <guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.13</guid>
@@ -40,6 +56,14 @@
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 <category>HTML/CSS/JS</category>
 <description><![CDATA[<p>Kapitelseite zeigt im Kopf statt des Kürzels die chronologische Nummer als „Projekt 01“ (ältestes Projekt zuerst) mit den Plattform- und Sprach-Badges direkt daneben; darunter nur noch Version und „Entstanden im …“ ohne Alpha-/Beta-Status; Blätterlinks heißen „Voriges Projekt“ und „Nächstes Projekt“; im Inhalt steht die Version über den Plattform-Badges.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Rule of Three 0.2.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.1</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: „Einheit/Wert" in derselben Größe wie „Gegeben"/„Gesucht", „Berechnung:" doppelt so groß</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rot/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
 <title>Rule of Three 0.2.0</title>
@@ -468,30 +492,6 @@
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <category>Swift</category>
 <description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ntc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Project Bar 0.3.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/pjb/changelog/#v0.3.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pjb/changelog/#v0.3.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pjb/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.8</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.8</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.8</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Icons, Favicon und Medienbilder tragen einen Inhalts-Hash in der Adresse, damit ein geändertes Bild sofort erscheint statt im Browser-Cache zu hängen; Feed-Einträge verlinken direkt auf ihre Version, <code>lastBuildDate</code> bleibt ohne neue Notiz stabil; dazu eine eigene 404-Seite, Sitemap und robots.txt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.7</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.7</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Schalter <code>media</code> in config.json: bei false erscheinen Kapitel ohne Hero, Screenshots und Clips, Icons bleiben; erste Veröffentlichung ohne App-Bilder.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 </channel>
 </rss>

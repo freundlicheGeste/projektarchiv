@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -31,12 +31,14 @@
 <nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Mkv Structure Check</span></nav>
 <article class="chapter">
   <header class="chapter-head">
-    <div class="chapter-head-text">
-      <p class="kicker"><span class="kicker-project">Kapitel 54</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
-      <h1>Mkv Structure Check</h1>
-      <p class="chapter-sub">Version 0.3.9 · Entstanden im Oktober 2026</p>
+    <p class="kicker"><span class="kicker-project">Kapitel 54</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/msc.png?v=5a3d2294" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Mkv Structure Check</h1>
+        <p class="chapter-sub">Version 0.3.9 · Entstanden im Oktober 2026</p>
+      </div>
     </div>
-    <span class="tile tile-large tile-icon"><img src="../assets/icons/msc.png?v=5a3d2294" alt=""></span>
   </header>
   <div class="lead"><p>MkvStructureCheck prüft MKV-Dateien auf einen Aufbau, den auch strenge Abspielgeräte wie Fernseher öffnen können. Entscheidend ist zum einen, ob der Spurkopf (das Tracks-Element) vor den Videodaten steht: Liegt er am Dateiende, laden VLC und der Browser die Datei zwar ab, Fernseher und Streaming-Apps bleiben aber in einer Ladeschleife hängen. Zum anderen muss der Index (<code>Cues</code>) im ersten Dateikopf genannt sein: Steht er nur in einem zweiten Kopf am Dateiende – so hinterlässt <code>mkvpropedit</code> die Datei, wenn es erstmals Kapitel einträgt –, spielt der Fernseher die Datei zwar ab, beginnt beim Spulen und beim Kapitelsprung aber jedes Mal von vorn. Die App durchsucht einen Ordner oder eine NAS-Freigabe samt Unterordnern und listet alle auffälligen Dateien mit Zustand auf. Auf Knopfdruck baut sie die Dateien mit mkvmerge neu auf – ohne Neukodierung, sodass Bild und Ton unverändert bleiben.</p></div>
   
@@ -60,6 +62,6 @@
 <footer class="site-foot">
   <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
 </body>
 </html>

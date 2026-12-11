@@ -2,6 +2,8 @@
 
 | Version | Datum | Änderung |
 |---------|-------|----------|
+| 0.0.15 | 11.12.2026 | App-Icon im Kapitelkopf kleiner, sodass es nicht höher als Name und Untertitel reicht; der Inhaltsfilter steht auf derselben Höhe wie der Sortierumschalter (mobil weiterhin darunter). |
+| 0.0.14 | 11.12.2026 | Sortierumschalter wieder linksbündig unter dem Inhaltsverzeichnis; auf der Kapitelseite beginnt die Kapitelzeile durchgehend über dem Icon, das Icon steht mit seiner Oberkante bündig zum App-Namen und reicht neben Name und Untertitel. |
 | 0.0.13 | 11.12.2026 | Abstände zwischen Zähler, Vorwort und Inhaltsverzeichnis um etwa eine Zeile verringert; der Zähler heißt „92 Kapitel“ und trägt links und rechts einen Trenner; das Inhaltsverzeichnis ist auf Lesebreite begrenzt; der Sortierumschalter steht mittig über der Liste, auf schmalen Geräten direkt unter der Überschrift. |
 | 0.0.12 | 11.12.2026 | Zurück zur Buchsprache: Kapitelkopf, Blätterlinks und Rückwege sprechen wieder von Kapiteln („Kapitel 01“); der Inhalt heißt Inhaltsverzeichnis, nennt die Kapitelnummer dezent vor der Version und lässt sich per Umschalter alphabetisch oder chronologisch sortieren; das Vorwort erklärt die Nummerierung, die Beschreibung nutzt Kapitel und Projekt getrennt. |
 | 0.0.11 | 11.12.2026 | Im Inhalt steht die Version rechtsbündig über dem letzten Plattform-Badge; Handbuch und Versionshistorie verlinken zurück mit „Zurück zum Projekt“; die Build-Ausgabe nennt „Projekte“ statt „Kapitel“. |
