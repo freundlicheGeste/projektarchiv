@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Mkv Structure Check</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 22 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 54</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Mkv Structure Check</h1>
-      <p class="chapter-sub">macOS · Version 0.3.9 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.3.9 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/msc.png?v=5a3d2294" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Strukturprüfung</strong> – Liest den Kopfbereich jeder MKV-Datei und vergleicht die Position des Spurkopfs mit dem ersten Cluster. Zugleich wird der erste <code>SeekHead</code> gelesen: Fehlt dort der <code>Cues</code>-Eintrag und verweist er stattdessen auf einen zweiten Kopf, ist der Index für Fernseher nicht erreichbar. Der Kopfbereich wird dafür höchstens ein Megabyte gelesen, die Prüfung bleibt also auch bei großen Sammlungen schnell.</li><li><strong>Ordner- und NAS-Suche</strong> – Durchsucht einen wählbaren Ordner samt Unterordnern nach <code>.mkv</code>-Dateien und überspringt auf Wunsch Systemordner wie <code>#recycle</code> und <code>#luggage</code>.</li><li><strong>Ergebnisliste</strong> – Zeigt je Datei Name, Pfad, Größe und Zustand: „In Ordnung“, „Spurkopf am Dateiende“, „Kein Spurkopf im Kopfbereich“, „Index nur im zweiten Kopf“ oder „Nicht lesbar“. Über das Kästchen „Nur Auffälligkeiten“ lässt sich die Liste auf die Probleme einschränken.</li><li><strong>Reparatur per Remux</strong> – Schreibt auffällige Dateien mit mkvmerge neu. Dabei wird nichts neu kodiert, nur der Container in der richtigen Reihenfolge aufgebaut. Die Originaldatei wird erst ersetzt, wenn die neue Datei geprüft ist.</li><li><strong>Prüfung vor dem Ersetzen</strong> – Nach dem Remux prüft die App erneut die Struktur, vergleicht Laufzeit und Spurenzahl mit dem Original und spielt auf Wunsch drei Sekunden mit ffmpeg zur Probe ab.</li><li><strong>Sicherer Austausch</strong> – Die reparierte Datei wird zunächst unter einem Zwischennamen abgelegt, die alte umbenannt und erst danach entfernt. Schlägt ein Schritt fehl, bleibt die Originaldatei erhalten.</li><li><strong>Platzprüfung</strong> – Vor dem Remux wird der freie Speicher geprüft, weil kurzzeitig eine zweite Datei entsteht und der alte Stand auf NAS-Freigaben im Papierkorb belegt bleibt. Gerechnet wird mit der doppelten Dateigröße; reicht der Platz nicht, meldet die App das vor dem Start.</li><li><strong>Papierkorb-Aufräumen</strong> – NAS-Systeme wie Synology verschieben gelöschte Dateien nach <code>#recycle</code>. Auf Wunsch entfernt die App den Eintrag der gerade ersetzten Datei wieder, damit die Reparatur den Speicher nicht auffüllt.</li><li><strong>Protokoll</strong> – Jeder Schritt erscheint mit Zeitstempel im Protokollbereich, inklusive Fehlermeldungen von mkvmerge.</li><li><strong>Abbruch</strong> – Prüfung und Reparatur lassen sich jederzeit abbrechen; die laufende Datei wird dabei nicht beschädigt.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.9</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.3.8</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.3.7</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../msc/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../msc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../msc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../msc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mur/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mac UI Reference</span></a><a class="pager-next" href="../msw/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Mkv Subtitle Writer</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../msd/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">MKV Standardizer</span></a><a class="pager-next" href="../msw/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Mkv Subtitle Writer</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

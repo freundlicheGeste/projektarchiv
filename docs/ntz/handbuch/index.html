@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notizzettel – Handbuch · Das Archiv</title>
+<meta name="description" content="Notizzettel: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/ntz/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../ntz/index.html">Notizzettel</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Notizzettel</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 23</p>
+      <h1>Notizzettel</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Technologie</th><th>Mindestversion</th><th>Codeordner</th><th>Artefakt</th></tr></thead><tbody><tr><td data-label="Plattform">Android</td><td data-label="Technologie">WebView + Kotlin</td><td data-label="Mindestversion">Android 8.0 (API 26)</td><td data-label="Codeordner"><code>work/android-ntz/</code></td><td data-label="Artefakt"><code>outputs/notizzettel-ntz-debug.apk</code></td></tr><tr><td data-label="Plattform">macOS</td><td data-label="Technologie">SwiftUI mit Web-Inhalt</td><td data-label="Mindestversion">macOS 12.0 (Monterey)</td><td data-label="Codeordner"><code>work/mac-ntz/</code></td><td data-label="Artefakt"><code>outputs/Notizzettel.app</code></td></tr></tbody></table></div>
+<h2 id="bedienung">Bedienung</h2>
+<p><strong>Notizen anlegen</strong></p>
+<ol><li>Text in das Eingabefeld „Neue Notiz…" schreiben.</li><li>Formatierungsleiste über dem Feld nutzen (siehe Tabelle).</li><li>„Hinzufügen" speichert die Notiz, „Abbrechen" verwirft die Bearbeitung.</li></ol>
+<p><strong>Formatierungs-Toolbar</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Button</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Button">B</td><td data-label="Funktion">Fett</td></tr><tr><td data-label="Button">K</td><td data-label="Funktion">Kursiv</td></tr><tr><td data-label="Button">U</td><td data-label="Funktion">Unterstrichen</td></tr><tr><td data-label="Button">Liste</td><td data-label="Funktion">Aufzählungsliste</td></tr><tr><td data-label="Button">H</td><td data-label="Funktion">Überschrift (h3)</td></tr><tr><td data-label="Button">Häkchen</td><td data-label="Funktion">Checkliste (interaktiv abhakbar)</td></tr><tr><td data-label="Button">Zitat</td><td data-label="Funktion">Zitat</td></tr><tr><td data-label="Button">Linie</td><td data-label="Funktion">Trennlinie</td></tr><tr><td data-label="Button">Farbe</td><td data-label="Funktion">Farb-Tag <code>{c:farbe} Text {/c}</code></td></tr><tr><td data-label="Button">Pfeile</td><td data-label="Funktion">Cursor verschieben (↑↓←→)</td></tr><tr><td data-label="Button">Tastatur</td><td data-label="Funktion">Tastatur ein- oder ausblenden</td></tr></tbody></table></div>
+<p><strong>Notizenliste</strong></p>
+<ul><li><strong>Sammlung:</strong> Alle Notizen unterhalb als Kartenliste.</li><li><strong>Suche:</strong> Lupe in der Sammlung öffnet ein Suchfeld (Durchsuchen aller Notizen).</li><li><strong>Sortieren:</strong> Umschalten zwischen alphabetisch und nach Datum.</li><li><strong>Pinnen:</strong> Wichtige Notizen fixieren und oben halten.</li><li><strong>Bearbeiten/Löschen:</strong> über die jeweiligen Elemente auf den Karten.</li></ul>
+<p><strong>Schmierzettel-Modus</strong></p>
+<ul><li>Umschalten über das Stift-Symbol (oder <code>?mode=scratch</code> als URL-Parameter).</li><li>Der Inhalt wird bei jedem Tippen automatisch gespeichert.</li></ul>
+<p><strong>Themen</strong></p>
+<ul><li>Umschalten über das Theme-Symbol.</li><li>Verfügbar: Hell, Dunkel, Nord, Terminal, Snoopy; zusätzlich Gameboy/Retro über den Entwickler-Befehl <code>retro</code>.</li></ul>
+<p><strong>Daten sichern</strong></p>
+<ul><li><strong>Export:</strong> Speichert alle Notizen als JSON-Datei.</li><li><strong>Import:</strong> Liest eine JSON-Datei ein; Importe werden vor dem Einlesen auf schädliche Muster (<code>&lt;script&gt;</code>, <code>onerror</code> …) gescannt (XSS-Schutz).</li></ul>
+<p><strong>Kurzanleitung</strong></p>
+<ol><li>Notiz tippen → formatieren → Hinzufügen.</li><li>In der Sammlung suchen, sortieren, pinnen oder löschen.</li><li>Schmierzettel für schnelle Gedanken nutzen (speichert automatisch).</li><li>Regelmäßig exportieren als Backup; Importe sind automatisch geschützt (XSS-Scan).</li></ol>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Internet</td><td data-label="Kennung"><code>INTERNET</code></td><td data-label="Wird benötigt für">Sync-Kommunikation</td><td data-label="Ohne Freigabe">Keine Verbindung möglich</td></tr><tr><td data-label="Berechtigung">Netzwerkstatus</td><td data-label="Kennung"><code>ACCESS_NETWORK_STATE</code></td><td data-label="Wird benötigt für">Netzwerkkonnektivität prüfen</td><td data-label="Ohne Freigabe">Verbindungsprüfung eingeschränkt</td></tr><tr><td data-label="Berechtigung">WLAN-Status</td><td data-label="Kennung"><code>ACCESS_WIFI_STATE</code></td><td data-label="Wird benötigt für">WLAN-Informationen abrufen</td><td data-label="Ohne Freigabe">Keine WLAN-Infos verfügbar</td></tr><tr><td data-label="Berechtigung">WLAN-Multicast</td><td data-label="Kennung"><code>CHANGE_WIFI_MULTICAST_STATE</code></td><td data-label="Wird benötigt für">Multicast für LAN-Sync</td><td data-label="Ohne Freigabe">LAN-Sync funktioniert nicht</td></tr></tbody></table></div>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>NSLocalNetworkUsageDescription</code></td><td data-label="Wird benötigt für">LAN-Sync mit anderen Geräten</td><td data-label="Ohne Freigabe">Automatische Erkennung funktioniert nicht</td></tr></tbody></table></div>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Entwickler-Konsole:</strong> 5 × schnell (innerhalb von 2 Sekunden) auf die kleine Versionsnummer oben rechts tippen – oder per Shortcut/Konfiguration. Das Menü zeigt ein Passwortfeld sowie die Buttons Changelog (Versionshistorie), Reset Cache (erzwingt Service-Worker- und App-Refresh) und Schließen.</li><li><strong>Konsolen-Befehle:</strong> <code>godmode</code> fixiert die Konsole dauerhaft in der App, <code>lock</code> sperrt sie sofort, <code>exit</code> sperrt sie und schließt das Dev-Menü, <code>panic</code> macht einen Notfall-Reset (Standard-Theme und Tarnmodus), <code>help</code> listet alle Befehle und Syntax, <code>info</code> analysiert Browser, OS und Speicherbelegung, <code>changelog</code> zeigt den Verlauf der letzten App-Updates, <code>reload</code> erzwingt Service-Worker- und App-Refresh, <code>reset</code> setzt alle Daten zurück (Sicherheitsabfrage), <code>storage</code> analysiert den LocalStorage, <code>backup</code> erstellt und liest App-Snapshots, <code>daily</code> aktiviert den täglichen Export, <code>password</code> ändert das Konsolen-Passwort (Sicherheitsabfrage), <code>feedback</code> schaltet Bestätigungs-Toasts, <code>theme</code> wechselt das Design-Schema, <code>stats</code> zeigt Notiz-Anzahl und Todo-Fortschritt, <code>scratch</code> zählt Wörter und Zeichen des Schmierzettels, <code>deduplicate</code> entfernt identische Notizinhalte, <code>replace</code> sucht und ersetzt über alle Notizen, <code>clean</code> löscht bestimmte Markdown-Elemente (Todos, Zitate), <code>archive</code> löscht ungepinnte Notizen älter als 30 Tage, <code>unpin</code> löst alle Fixierungen, <code>del</code> löscht Notizen mit Suchwort, <code>guide</code> erzeugt Hilfsnotizen, <code>filter</code> reduziert die Ansicht (todo, quote, h3, styles), <code>sort</code> sortiert einmalig (<code>reverse</code>, <code>size+</code>, <code>size-</code>, <code>check+</code>), <code>export</code> legt einen JSON-Daten-Dump in die Zwischenablage, <code>import</code> überschreibt das <code>ntz</code>-Objekt per JSON-Import, <code>dump</code> gibt das Live-Objekt in der Browser-Konsole aus, <code>rocket</code> zeigt eine Raketen-Animation, <code>retro</code> aktiviert den 8-Bit-Gameboy-Modus inklusive Sound, <code>pacman</code> zeigt eine interaktive Mini-Animation im Toast. Befehle mit Sicherheitsabfrage verlangen eine Bestätigung.</li><li><strong>Update-Erkennung:</strong> Ist eine neue Version verfügbar, erscheint ein Banner mit „Jetzt aktualisieren".</li><li><strong>Autofokus und Barrierefreiheit:</strong> Nicht benötigte Elemente erhalten <code>tabindex="-1"</code>, damit Tab nur die wichtigen Eingabefelder erreicht.</li><li><strong>Starter-Notizen:</strong> Über den Befehl <code>guide</code> werden Einführungsnotizen angelegt.</li><li><strong>URL-Parameter:</strong> <code>?mode=scratch</code> startet im Schmierzettel, <code>?mode=debug</code> mit Debug-Konsole.</li><li><strong>Speicherung:</strong> Hauptdaten liegen im <code>localStorage</code>; optionale WLAN-Synchronisierung siehe oben, ein regelmäßiger Export wird dennoch empfohlen.</li></ul>
+    <p class="back"><a href="../../ntz/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unicode Name Fixer – Handbuch · Das Archiv</title>
+<meta name="description" content="Unicode Name Fixer: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/unf/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../unf/index.html">Unicode Name Fixer</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Unicode Name Fixer</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 28</p>
+      <h1>Unicode Name Fixer</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Datei</th><th>Architektur</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Datei"><code>UnicodeNameFixer</code></td><td data-label="Architektur">arm64</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Datei"><code>UnicodeNameFixer.exe</code></td><td data-label="Architektur">x64</td></tr></tbody></table></div>
+<p>Beide werden framework-dependent gebaut (.NET 8 Runtime muss installiert sein).</p>
+<h2 id="bedienung">Bedienung</h2>
+<p><strong>Menü</strong></p>
+<p>Ohne Argumente startet UnicodeNameFixer im interaktiven Menü:</p>
+<pre><code>+---------------------------------------------+
+|  Hauptmenü                                  |
++---------------------------------------------+
+|  [1]  Dry-Run starten                       |
+|  [2]  Änderungen ausführen                  |
+|  [3]  Dry-Run mit Dateinamen                |
+|  [4]  Änderungen mit Dateinamen             |
+|  [5]  Standardpfad festlegen                |
+|  [6]  Einstellungen anzeigen                |
+|  [0]  Beenden                               |
++---------------------------------------------+</code></pre>
+<p>Unter <code>[5]</code> lässt sich der Standardpfad für das aktuelle Betriebssystem speichern (wird in der INI gespeichert). <code>[6]</code> zeigt alle laufenden Einstellungen an.</p>
+<pre><code>UnicodeNameFixer                                 # interaktives Menü starten
+UnicodeNameFixer &lt;pfad&gt;                          # Dry-Run
+UnicodeNameFixer &lt;pfad&gt; --fix                    # nach Rückfrage ändern
+UnicodeNameFixer &lt;pfad&gt; --fix --yes              # ohne Rückfrage ändern
+UnicodeNameFixer &lt;pfad&gt; --fix --files --yes      # auch Dateinamen normalisieren
+UnicodeNameFixer --help                          # Hilfe anzeigen</code></pre>
+<p><strong>Optionen</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Option</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Option"><code>--fix</code></td><td data-label="Beschreibung">Führt die gefundenen Änderungen aus. Ohne diese Option läuft nur ein Dry-Run.</td></tr><tr><td data-label="Option"><code>--yes</code>, <code>-y</code></td><td data-label="Beschreibung">Führt Änderungen ohne Rückfrage aus. Sinnvoll zusammen mit <code>--fix</code>.</td></tr><tr><td data-label="Option"><code>--files</code></td><td data-label="Beschreibung">Prüft und normalisiert auch Dateinamen. Ordnernamen und <code>movie.nfo</code> werden immer geprüft.</td></tr><tr><td data-label="Option"><code>--help</code>, <code>-h</code>, <code>/?</code></td><td data-label="Beschreibung">Zeigt die Hilfe an.</td></tr></tbody></table></div>
+<p>Rückgabecodes: <code>0</code> in Ordnung, <code>1</code> Warnungen bzw. abgebrochen, <code>2</code> Pfad nicht gefunden.</p>
+<ol><li>App starten → <code>UnicodeNameFixer.ini</code> wird automatisch angelegt</li><li>INI öffnen und <code>RootPathMac</code> bzw. <code>RootPathWindows</code> bei Bedarf anpassen</li><li>Trockenlauf starten (Menüpunkt 1) und Treffer prüfen</li><li>Mit Menüpunkt 2 die Änderungen ausführen</li></ol>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Beim ersten Start wird automatisch eine <code>UnicodeNameFixer.ini</code> im App-Verzeichnis erzeugt. Standardpfade gibt es getrennt pro Betriebssystem – die App erkennt selbst, welches gilt.</p>
+<p>Ist die NAS-Freigabe unter macOS nicht eingehängt, hängt die App sie vor dem Scan automatisch ein (URL <code>smb://&lt;NasHost&gt;/&lt;Freigabe&gt;</code> mit kodiertem Freigabename, damit kein Auswahlfenster erscheint, Fortschritt „Warte auf Einhängen…", Wartezeit 15 × 500 ms); die Zugangsdaten liefert der macOS-Keychain. Ist die Freigabe bereits eingehängt, der konfigurierte Ordner aber nicht vorhanden, meldet das Programm die vorhandenen Einträge und versucht keinen Mount. Mit <code>AutoMount=false</code> entfällt der automatische Mount. Fehlende INI-Schlüssel werden beim Start automatisch nachgetragen. Unter Windows wird der UNC-Pfad direkt verwendet.</p>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Standard (macOS)</th><th>Standard (Windows)</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>RootPathMac</code></td><td data-label="Standard (macOS)"><code>/Volumes/#medien/Filme</code></td><td data-label="Standard (Windows)">–</td><td data-label="Beschreibung">Standardpfad unter macOS</td></tr><tr><td data-label="Schlüssel"><code>RootPathWindows</code></td><td data-label="Standard (macOS)">–</td><td data-label="Standard (Windows)"><code>\\192.168.178.110\#medien\Filme</code></td><td data-label="Beschreibung">Standardpfad unter Windows</td></tr><tr><td data-label="Schlüssel"><code>NasHost</code></td><td data-label="Standard (macOS)"><code>192.168.178.110</code></td><td data-label="Standard (Windows)"><code>192.168.178.110</code></td><td data-label="Beschreibung">NAS-Host für den automatischen Mount unter macOS</td></tr><tr><td data-label="Schlüssel"><code>AutoMount</code></td><td data-label="Standard (macOS)"><code>true</code></td><td data-label="Standard (Windows)"><code>true</code></td><td data-label="Beschreibung">NAS-Freigabe vor dem Scan automatisch einhängen</td></tr><tr><td data-label="Schlüssel"><code>IncludeFilesByDefault</code></td><td data-label="Standard (macOS)"><code>false</code></td><td data-label="Standard (Windows)"><code>false</code></td><td data-label="Beschreibung">Dateinamen standardmäßig mit prüfen</td></tr><tr><td data-label="Schlüssel"><code>AskBeforeFix</code></td><td data-label="Standard (macOS)"><code>true</code></td><td data-label="Standard (Windows)"><code>true</code></td><td data-label="Beschreibung">Vor echten Änderungen nachfragen</td></tr><tr><td data-label="Schlüssel"><code>ShowProgress</code></td><td data-label="Standard (macOS)"><code>true</code></td><td data-label="Standard (Windows)"><code>true</code></td><td data-label="Beschreibung">Fortschritt während des Scans anzeigen</td></tr><tr><td data-label="Schlüssel"><code>IgnoreMacVolumeNameNormalization</code></td><td data-label="Standard (macOS)"><code>true</code></td><td data-label="Standard (Windows)"><code>true</code></td><td data-label="Beschreibung">Mount-bedingte Namenszerlegung unter <code>/Volumes/...</code> ignorieren</td></tr><tr><td data-label="Schlüssel"><code>MaxPreviewItems</code></td><td data-label="Standard (macOS)"><code>200</code></td><td data-label="Standard (Windows)"><code>200</code></td><td data-label="Beschreibung">Max. Anzahl detaillierter Treffer (<code>0</code> = unbegrenzt)</td></tr><tr><td data-label="Schlüssel"><code>WriteUtf8BomForNfo</code></td><td data-label="Standard (macOS)"><code>false</code></td><td data-label="Standard (Windows)"><code>false</code></td><td data-label="Beschreibung">Normalisierte <code>movie.nfo</code> mit UTF-8 BOM speichern</td></tr></tbody></table></div>
+<p>Unterstützte Platzhalter für Pfade: <code>{UserProfile}</code>, <code>{Documents}</code>, <code>{Desktop}</code>, <code>{MyVideos}</code>.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<div class="table-wrap"><table><thead><tr><th>Datei</th><th>Inhalt</th></tr></thead><tbody><tr><td data-label="Datei"><code>Sources/Models.cs</code></td><td data-label="Inhalt">Enums, Records, <code>ScanResult</code>, <code>ApplyResult</code>, CLI-Optionen</td></tr><tr><td data-label="Datei"><code>Sources/AppSettings.cs</code></td><td data-label="Inhalt">Einstellungen inkl. INI-Lesen/Schreiben und Pfad-Platzhaltern</td></tr><tr><td data-label="Datei"><code>Sources/Scanner.cs</code></td><td data-label="Inhalt">Scan, Normalisierung, Umbenennen mit Kollisions- und Verifikationsprüfung</td></tr><tr><td data-label="Datei"><code>Sources/Program.cs</code></td><td data-label="Inhalt">Menü, CLI-Parsing, sämtliche Konsolenausgaben</td></tr></tbody></table></div>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>/Volumes/#medien/Filme/
+├── Affäre (2021)/              ← Ordnername zerlegt (NFD) → wird normalisiert
+│   ├── movie.nfo               ← Inhalt auf Form C geprüft
+│   ├── folder.jpg
+│   └── movie.mkv
+├── Tödlich (2019)/             ← Dateiname bei --files
+│   ├── movie.nfo
+│   └── Tödlich-Trailer.mkv
+└── Entführung (2023)/
+    ├── movie.nfo
+    └── poster.png</code></pre>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<pre><code>UnicodeNameFixer
+======================================================================
+Pfad        : /Volumes/#medien/Filme
+Modus       : Dry-Run
+Dateinamen  : nur Ordner
+movie.nfo   : Inhalte auf Unicode Form C prüfen
+
+Gefunden
+----------------------------------------------------------------------
+Geprüfte Ordner                   : 1204
+Entdeckte Ordner                  : 1204
+Ordnernamen mit zerlegtem Unicode : 3
+Dateinamen mit zerlegtem Unicode  : 0
+movie.nfo mit zerlegtem Unicode   : 2
+Warnungen                         : 0
+
+ORDNER
+----------------------------------------------------------------------
+/Volumes/#medien/Filme/Affäre (2021)
+  -&gt; /Volumes/#medien/Filme/Affäre (2021)
+
+Dry-Run: Es wurde nichts geändert. Mit --fix werden die Änderungen ausgeführt.</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<p><strong>Warum ein eigenes Werkzeug:</strong> UnicodeNameFixer benennt Ordner um – das zerstört Pfade in Jellyfin-/Kodi-Bibliotheken, wenn es zur falschen Zeit läuft. Das gehört in ein eigenes Tool mit eigenem Dry-Run-Standard, nicht in einen „fix everything"-Lauf. Es gibt keine inhaltliche Schnittmenge mit einem NFO-Fixer: UnicodeNameFixer normalisiert nur die Bytes/Zeichen der NFO, die Semantik-Reparatur ist orthogonal. Das Werkzeug funktioniert auf jedem Ordnerbaum (auch Musik/Fotos ohne eine einzige NFO), ein NFO-Fixer impliziert dagegen immer eine Filmbibliothek.</p>
+<p>Manche Dateisysteme und SMB/NAS-Freigaben liefern Namen unter macOS weiterhin in zerlegter Form zurück, obwohl dieselben Namen unter Windows korrekt erscheinen. Deshalb ignoriert die App mit <code>IgnoreMacVolumeNameNormalization=true</code> auf macOS unter <code>/Volumes/...</code> diese mount-bedingte Zerlegung – ein Dry-Run auf dem NAS bleibt damit konsistent zur Windows-Ausgabe.</p>
+<p><code>movie.nfo</code>-Inhalte sind davon <strong>nicht</strong> ausgenommen und werden weiter geprüft. Wer bewusst streng prüfen möchte, was macOS tatsächlich zurückliefert, setzt den Wert auf <code>false</code>.</p>
+<ol><li>Immer zuerst einen Dry-Run ohne <code>--fix</code> ausführen und die Trefferliste prüfen.</li><li>Erst danach mit <code>--fix</code> (ggf. <code>--yes</code>) ändern.</li><li>Bei großen Medienbibliotheken oder Netzlaufwerken vorher ein Backup anlegen.</li></ol>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelldatei <code>resources/unf_icon.png</code> stellt das Icon der App (u. a. für die Projektübersicht im ApkManager). Die Windows-Binary verwendet <code>work/con-unf/unf_icon.ico</code> über <code>ApplicationIcon</code> im Projekt.</p>
+    <p class="back"><a href="../../unf/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

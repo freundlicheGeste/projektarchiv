@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Video Quality Check</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 15 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 47</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Video Quality Check</h1>
-      <p class="chapter-sub">macOS · Version 0.7.7 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.7.7 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/vqc.png?v=3a589978" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Messumfang</strong> – wahlweise Gesamt oder Stichprobe.</li><li><strong>Gesamt:</strong> jedes Bild der Datei, gemessen in Abschnitten von 120 Sekunden (langsam, aber vollständig).</li><li><strong>Stichprobe:</strong> vier Abschnitte bei 10 %, 35 %, 60 % und 85 % der Laufzeit, je 60 Sekunden (bei kurzen Dateien entsprechend kürzer) – schnell und für die Praxis meist ausreichend. Die Lagen entsprechen den Probefenstern von FilmForge, sodass beide Programme dieselben Szenen bewerten. Vorgabe ist die Stichprobe.</li><li><strong>Gewichtung</strong> – die Werte der Abschnitte werden nach Frame-Anzahl gewichtet gemittelt. Liefert ein Abschnitt keine brauchbaren Werte (z. B. bei einer beschädigten letzten Sekunde), wird er ohne die letzte Sekunde wiederholt; bleibt er unbrauchbar, wird er übersprungen und im Protokoll vermerkt.</li><li><strong>Interlaced Quellen</strong> – enthält eine Datei Halbbilder (typisch bei DVD- und TV-Material), trägt ein Frame zwei Halbbilder aus zwei verschiedenen Zeitpunkten (bei 25 fps 1/50 s auseinander). Ein Vergleich gegen eine progressive, deinterlaced konvertierte Fassung zeigt dann scheinbar andere Bewegungsphasen und wird durch die Kamm-Artefakte dauerhaft schlechter bewertet.</li><li>Die Abtastung wird je Datei automatisch bestimmt: <code>field_order</code> aus ffprobe, bei unklarer Angabe zusätzlich kurze <code>idet</code>-Proben an drei Stellen der Datei (bei 10-Bit-Material vorher auf 8 Bit umgerechnet, nur für die Proben). Bleibt das Ergebnis unklar, gilt die Datei als „unbekannt“ und wird nicht verändert.</li><li>Ist eine Seite interlaced, wird nur diese Seite für den Vergleich mit <code>bwdif</code> (<code>mode=send_frame</code>, <code>deint=all</code>) deinterlaced – bei Messung, Einzelbildern und Videoclips gleichermaßen. Die Bildvergleiche zeigen dadurch denselben Moment.</li><li>Positive Erkennung ist Voraussetzung: gemeldet wird nur, wenn <code>field_order</code> <code>tt</code>/<code>bb</code>/<code>tb</code>/<code>bt</code> lautet oder <code>idet</code> überwiegend TFF/BFF erkennt. Progressives Material (1080p, UHD) bleibt unverändert – dort wird kein Filter eingefügt.</li><li>Im Protokoll, im Bericht und in der Karte „Dateien“ steht die erkannte Abtastung („progressiv – kein Deinterlacing“ bzw. „interlaced (Halbbilder) – deinterlaced“).</li><li>Grenze: Der Encoder kann einen anderen Deinterlacer verwendet haben; ein kleiner Restunterschied zwischen den Bildern bleibt daher möglich.</li><li>Erkennung und Filterkette liegen in der gemeinsamen Referenz <code>Sources/core/ComparisonCore.swift</code>, die in VideoQualityCheck und FilmForge (ffg) identisch ist; neue Vergleichs-Apps übernehmen genau diese Datei.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.7.7</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.7.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.7.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../vqc/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../vqc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vqc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../vqc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ffg/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Forge</span></a><a class="pager-next" href="../mst/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Media Standardizer</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../vin/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Video Inspector</span></a><a class="pager-next" href="../whs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Watch History</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

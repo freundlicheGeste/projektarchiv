@@ -12,6 +12,7 @@
   initTheme();
 
   ready(function () {
+    startSort();
     startFilter();
     startLightbox();
     startShortcuts();
@@ -61,12 +62,53 @@
     });
   }
 
+  function startSort() {
+    var list = document.querySelector(".chapter-list");
+    var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-sort]"));
+    if (!list || !buttons.length) return;
+
+    var rows = Array.prototype.slice.call(list.querySelectorAll(".chapter-row"));
+    var original = rows.slice();
+
+    function setPressed(mode) {
+      buttons.forEach(function (button) {
+        button.setAttribute("aria-pressed",
+          button.getAttribute("data-sort") === mode ? "true" : "false");
+      });
+    }
+
+    function apply(mode, persist) {
+      var ordered = mode === "chrono"
+        ? rows.slice().sort(function (a, b) {
+            var left = Number(a.getAttribute("data-number")) || 9999;
+            var right = Number(b.getAttribute("data-number")) || 9999;
+            return left - right ||
+              a.getAttribute("data-name").localeCompare(b.getAttribute("data-name"), "de");
+          })
+        : original.slice();
+      ordered.forEach(function (row) { list.appendChild(row); });
+      setPressed(mode);
+      if (persist) {
+        try { localStorage.setItem("arc-sort", mode); } catch (error) {}
+      }
+    }
+
+    var stored = null;
+    try { stored = localStorage.getItem("arc-sort"); } catch (error) { stored = null; }
+    apply(stored === "chrono" ? "chrono" : "alpha", false);
+
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        apply(button.getAttribute("data-sort"), true);
+      });
+    });
+  }
+
   function startFilter() {
     var input = document.querySelector("[data-filter]");
     if (!input) return;
 
     var rows = Array.prototype.slice.call(document.querySelectorAll(".chapter-row"));
-    var parts = Array.prototype.slice.call(document.querySelectorAll("[data-part]"));
     var empty = document.querySelector("[data-empty]");
 
     function apply() {
@@ -77,11 +119,6 @@
         var match = !term || row.getAttribute("data-search").indexOf(term) !== -1;
         row.classList.toggle("is-hidden", !match);
         if (match) visible += 1;
-      });
-
-      parts.forEach(function (part) {
-        var any = part.querySelector(".chapter-row:not(.is-hidden)");
-        part.hidden = !any;
       });
 
       if (empty) empty.hidden = visible > 0;

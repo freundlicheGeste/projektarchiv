@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Info Console SD – Handbuch · Das Archiv</title>
+<meta name="description" content="Vehicle Info Console SD: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vis/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../vis/index.html">Vehicle Info Console SD</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Vehicle Info Console SD</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 85</p>
+      <h1>Vehicle Info Console SD</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<p>Jede Aktion wird im Property Inspector eingerichtet.</p>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Einstellung</th><th>Verhalten</th></tr></thead><tbody><tr><td data-label="Aktion">Status</td><td data-label="Einstellung">Messwert, Warnschwellen</td><td data-label="Verhalten">Kurz drücken wechselt den Messwert, lang drücken öffnet die Fahrzeuginformationen</td></tr><tr><td data-label="Aktion">GUI öffnen/schließen</td><td data-label="Einstellung">Umschalten, Öffnen oder Schließen</td><td data-label="Verhalten">Zeigt den GUI-Zustand</td></tr><tr><td data-label="Aktion">Menü öffnen</td><td data-label="Einstellung">Zielmenü</td><td data-label="Verhalten">Öffnet die GUI und springt ins Menü</td></tr><tr><td data-label="Aktion">Dienst suchen</td><td data-label="Einstellung">Dienst und Modus</td><td data-label="Verhalten">Setzt die Route oder zeigt alle Standorte; lang drücken setzt den Dienst zurück</td></tr><tr><td data-label="Aktion">Dienst zurücksetzen</td><td data-label="Einstellung">–</td><td data-label="Verhalten">Entfernt Route und Treffer</td></tr><tr><td data-label="Aktion">INI neu laden</td><td data-label="Einstellung">–</td><td data-label="Verhalten">Lädt die INI neu</td></tr><tr><td data-label="Aktion">Themes neu laden</td><td data-label="Einstellung">–</td><td data-label="Verhalten">Lädt die Farbschemata neu</td></tr><tr><td data-label="Aktion">Fahrzeugfunktion</td><td data-label="Einstellung">eine der 19 Bool-Einstellungen, Umschalten/Ein/Aus</td><td data-label="Verhalten">Schaltet den Wert um oder setzt ihn fest</td></tr><tr><td data-label="Aktion">Fahrt zurücksetzen</td><td data-label="Einstellung">–</td><td data-label="Verhalten">Setzt die Fahrtwerte zurück</td></tr><tr><td data-label="Aktion">Fahrzeug ver-/entriegeln</td><td data-label="Einstellung">Umschalten, Verriegeln oder Entriegeln</td><td data-label="Verhalten">Steuert die Zentralverriegelung</td></tr><tr><td data-label="Aktion">Motor</td><td data-label="Einstellung">Umschalten, Ein oder Aus</td><td data-label="Verhalten">Steuert den Motor</td></tr><tr><td data-label="Aktion">Diagnose</td><td data-label="Einstellung">–</td><td data-label="Verhalten">Prüft die Verbindung</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<ul><li><strong>Port</strong> – Port der lokalen VIC-Brücke; Standard ist <code>8977</code> und muss mit <code>API PORT</code> in der VehicleInfoConsole.ini übereinstimmen.</li><li><strong>Token</strong> – Optionales Token; muss dem Wert <code>API TOKEN</code> in der INI entsprechen.</li><li><strong>Status-Messwert</strong> – Automatisch, Tank, Zustand, Schmutz oder Kombiniert.</li><li><strong>Warnschwellen</strong> – Tank, Zustand und Schmutz lassen sich pro Status-Taste einstellen.</li><li><strong>Menü, Dienst, Modus und Fahrzeugfunktion</strong> – werden pro Aktion im Property Inspector gewählt.</li></ul>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Windows-Rechner mit GTA V, ScriptHookV und ScriptHookVDotNet Enhanced.</li><li>VehicleInfoConsole mit lokaler Stream-Deck-Brücke (API-Version 1).</li><li>Stream Deck Software ab Version 7.1 mit Node.js 24 (wird von Stream Deck mitgeliefert).</li><li>Stream Deck Software und GTA V müssen auf demselben Rechner laufen.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Die Brücke hört ausschließlich auf <code>127.0.0.1</code>; es ist keine Firewall-Freigabe und kein Administratorrecht erforderlich.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Stream Deck SDK 3, TypeScript und esbuild; die Laufzeit stellt Stream Deck mit Node.js 24 bereit.</li><li>Die Tasten werden als SVG erzeugt und über <code>setImage</code> gesetzt; es werden keine externen Bildbibliotheken benötigt.</li><li>Ein gemeinsamer Verbindungsdienst fragt den Zustand etwa alle 750 ms ab, solange mindestens eine VIC-Taste sichtbar ist. Offline wird der Abstand auf drei Sekunden erhöht und die Taste zeigt den Fehlerzustand.</li><li>Befehle gehen als HTTP-Anfrage an die lokale Brücke; bei Fehlern zeigt die Taste einen Alert, die Diagnose nennt die Ursache.</li><li>Die Property-Inspector-Seiten nutzen die lokal mitgelieferte Bibliothek <code>sdpi-components</code>; die Plugin-Oberfläche funktioniert ohne Internetverbindung.</li><li>Das Property-Inspector-Kit in <code>work/deck-vis/src/kit/</code> liefert Felder, Zahlenfelder, Hinweise und Auswahllisten (<code>controls.ts</code>, <code>kit.css</code>); Farben und Maße stehen als CSS-Variablen an einer Stelle.</li><li>Auswahllisten im Property Inspector sind eigene Steuerelemente im VIC-Farbschema; die Auswahl erscheint in Gold statt im Systemblau, funktioniert mit Tastatur und schließt per Klick außerhalb.</li><li>Der Katalog mit Menüs, Diensten und Schaltern liegt zentral in <code>work/deck-vis/src/vic/catalog.ts</code> und wird auch für die Property-Inspector-Auswahl verwendet.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>VehicleInfoConsoleSD (vis)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── work/deck-vis/
+│   ├── manifest.json
+│   ├── package.json
+│   ├── build-plugin.sh
+│   ├── src/
+│   │   ├── plugin.ts
+│   │   ├── actions/
+│   │   ├── kit/
+│   │   ├── render/
+│   │   └── vic/
+│   └── de.freundlichegeste.vehicleinfoconsolesd.sdPlugin/
+│       ├── bin/plugin.js
+│       ├── imgs/
+│       ├── ui/
+│       └── manifest.json
+└── outputs/
+    └── VehicleInfoConsoleSD.streamDeckPlugin</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Das Plugin wird nicht im Elgato-Marketplace veröffentlicht; die Datei <code>VehicleInfoConsoleSD.streamDeckPlugin</code> wird per Doppelklick installiert. Sie ist nicht signiert, daher kann Windows beim ersten Öffnen nachfragen.</li><li>Mit der Umbenennung hat sich die Plugin-Kennung geändert: Eine ältere Installation „VIC Deck“ wird nicht überschrieben, und vorhandene Tastenbelegungen müssen im neuen Plugin einmal neu angelegt werden.</li><li>Nach einer Änderung an Port oder Token in der INI lädt „INI neu laden“ die Brücke neu; das Plugin übernimmt den neuen Port beim nächsten Poll.</li><li>Ist GTA V pausiert, antwortet die Brücke mit einer Zeitüberschreitung; die Tasten bleiben bedienbar und zeigen den letzten Zustand.</li><li>Die Status-Taste öffnet beim Drücken die Fahrzeuginformationen; die Menü-Taste ist für alle anderen Ziele gedacht.</li><li>Bei einem fremden, nicht verwalteten Fahrzeug verweigert VIC die fahrzeugbezogenen Menüs und Tasten; die Mod zeigt dafür einen Hinweis im Spiel.</li><li>Ein eigenes Stream-Deck-Profil für GTA V lässt sich in der Stream Deck Software anlegen und automatisch beim Spielstart aktivieren; das Plugin erzwingt keinen Profilwechsel.</li></ul>
+    <p class="back"><a href="../../vis/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

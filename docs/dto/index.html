@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discord to Obsidian · Das Archiv</title>
+<meta name="description" content="Discord-HTML-Exporte als sauberes Obsidian-Markdown.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dto/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Discord to Obsidian</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker"><span class="kicker-project">Kapitel 86</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
+      <h1>Discord to Obsidian</h1>
+      <p class="chapter-sub">Version 0.0.1 · Entstanden im Dezember 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/dto.png?v=bad51ec6" alt=""></span>
+  </header>
+  <div class="lead"><p>DiscordToObsidian ist eine Konsolen-App (.NET 8), die HTML-Exporte von Discord in Markdown-Dateien für Obsidian umwandelt. Sie liest eine einzelne Exportdatei oder einen ganzen Ordner mit Kanal-Exporten und schreibt pro Kanal eine Markdown-Datei mit YAML-Kopf für Server, Kanal und Exportdatum. Nachrichten bleiben in ihrer Reihenfolge erhalten und werden nach Tagen gegliedert; Autor, Uhrzeit, Text, Links und Anhänge gehen dabei nicht verloren. Formatierungen wie fett, kursiv, Codeblöcke, Zitate, Listen und Spoiler werden in Markdown übertragen, Discord-Erwähnungen bleiben als Text sichtbar. Die App arbeitet vollständig offline und benötigt weder Discord-Zugangsdaten noch eine Internetverbindung.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Stapelverarbeitung</strong> – Ein Ordner mit beliebig vielen Kanal-Exporten (<code>*.html</code>) wird in einem Lauf umgewandelt; eine einzelne Datei geht genauso.</li><li><strong>YAML-Kopf</strong> – Jede Markdown-Datei beginnt mit <code>server</code>, <code>channel</code>, <code>exported</code>, <code>source</code> und <code>messages</code>, damit Obsidian die Dateien filtern und sortieren kann.</li><li><strong>Tagesgliederung</strong> – Nachrichten werden nach Datum gruppiert (<code>## 12.11.2020</code>) und je Nachricht mit Autor und Uhrzeit überschrieben (<code>### Anna · 21:23</code>).</li><li><strong>Formatierung</strong> – Fett, kursiv, unterstrichen, durchgestrichen, Inline-Code, Codeblöcke mit Sprachangabe, Listen, Zitate und Spoiler werden zu Markdown.</li><li><strong>Links und Erwähnungen</strong> – Hyperlinks bleiben als <code>[Text](URL)</code> erhalten, Discord-Erwähnungen werden zu <code>@Name</code>.</li><li><strong>Anhänge</strong> – Jeder Anhang steht als eigene Zeile <code>Anhang: [dateiname](URL)</code> unter der Nachricht, Bilder und Dateien gleichermaßen.</li><li><strong>Antworten</strong> – Antworten behalten den Bezug als <code>&gt; Antwort auf **Autor**: Text</code>.</li><li><strong>Saubere Dateinamen</strong> – Der Dateiname kommt aus dem Kanalnamen, unzulässige Zeichen werden ersetzt; gleichnamige Kanäle werden durchnummeriert, damit nichts überschrieben wird.</li><li><strong>Fehlertoleranz</strong> – Eine defekte Datei bricht den Lauf nicht ab; die App meldet den Fehler und arbeitet mit der nächsten Datei weiter.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.1</span><span class="date">09.12.2026</span><span class="change">Erstversion: Discord-HTML-Exporte zu Obsidian-Markdown mit YAML-Kopf, Tagesgliederung, Formatierungen, Links, Erwähnungen und Anhängen</span></li></ol><p class="more"><a href="../dto/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dto/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dto/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dsl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Disc Slim</span></a><a class="pager-next" href="../fbg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Budget</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#gui">Mac und Windows</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Movie Collection Creator</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 68 · Mac und Windows</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 37</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
       <h1>Movie Collection Creator</h1>
-      <p class="chapter-sub">Mac und Windows · Version 0.0.10 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.0.10 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/mcc.png?v=02758b1d" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Drag &amp; Drop</strong> – einzelne Filmordner oder einen Sammelordner mit Filmordnern (z. B. <code>/Volumes/#MEDIEN/Filme/COLLECTION Miss Marple</code>) in das Zielfeld ziehen; zusätzlich per Ordnerdialog auswählen (mehrfach möglich).</li><li><strong>Automatische Erkennung</strong> – je Filmordner wird die passende NFO-Datei gesucht (<code>movie.nfo</code>, sonst <code>&lt;Dateiname der Videodatei&gt;.nfo</code>); fehlt jede NFO, wird eine neue <code>movie.nfo</code> mit <code>&lt;title&gt;</code> und <code>&lt;set&gt;</code> angelegt.</li><li><strong><code>&lt;set&gt;</code>-Schreiben</strong> – der Sammlungsname wird als Kodi/Jellyfin-Format <code>&lt;set&gt;&lt;name&gt;…&lt;/name&gt;&lt;overview&gt;…&lt;/overview&gt;&lt;/set&gt;</code> geschrieben (Overview nur bei ausgefüllter Beschreibung). Bereits vorhandene <code>&lt;set&gt;</code>-Blöcke werden <strong>ersetzt</strong>, alle anderen NFO-Inhalte bleiben unverändert (inkl. Zeichenkodierung und Einrückung).</li><li><strong>Sicherungskopie</strong> – vor jeder Änderung wird optional <code>*.nfo.bak</code> angelegt (INI-Schlüssel <code>NfoBackup</code>).</li><li><strong>Optionale Jellyfin-Anbindung</strong> – mit Server-URL und API-Key:</li><li>Verbindungstest (<code>/System/Info</code>, authentifiziert),</li><li>Zuordnung der Filme über Ordnernamen bzw. Videodateinamen,</li><li>Sammlung suchen bzw. anlegen (<code>/Collections</code>),</li><li>Filme zur Sammlung hinzufügen,</li><li>Bild als Sammlungsbild hochladen (<code>/Items/{id}/Images/Primary</code>),</li><li>Metadaten-Refresh je Film anstoßen.</li><li><strong>Protokoll</strong> – alle Schritte und Hinweise laufen ins Fensterprotokoll.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.10</span><span class="date">11.10.2026</span><span class="change">Sammlungsbild-Upload korrigiert: Jellyfin erwartet das Bild base64-kodiert im Request-Body (historisches Emby-Verhalten), rohe Bildbytes verursachten HTTP 500; Metadaten-Refresh nutzt jetzt <code>MetadataRefreshMode=Default</code> wie jlu (<code>Full</code> wird von Jellyfin 12 abgelehnt)</span></li><li><span class="version">0.0.9</span><span class="date">11.10.2026</span><span class="change">Bugfix: die <code>/Items</code>-Antworten von Jellyfin sind Objekte mit <code>Items</code>-Feld, nicht Arrays – das Parsen scheiterte mit „requires an element of type 'Array'"; die Item-Auswertung akzeptiert jetzt beides (Array oder <code>Items</code>-Feld)</span></li><li><span class="version">0.0.8</span><span class="date">11.10.2026</span><span class="change">Anmeldung an Jellyfin 12 korrigiert: der Server lehnt <code>X-Emby-Token</code> ab und verlangt <code>Authorization: MediaBrowser Token="…"</code> (gleiches Format wie jlu); zusätzlich wurde im Helper-Transport der Header korrekt als verschachteltes JSON-Objekt übergeben statt als serialisierter String, wodurch die Header bisher nie ankamen</span></li></ol><p class="more"><a href="../mcc/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../mcc/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../mcc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../mcc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../tlm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Text Loom</span></a><a class="pager-next" href="../msd/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">MKV Standardizer</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mtw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Tag Writer</span></a><a class="pager-next" href="../mcb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Movie Cover Backup</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

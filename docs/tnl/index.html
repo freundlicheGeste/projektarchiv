@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#gta">GTA V</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Tunnel Lights</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 81 · GTA V</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 79</span><span class="badges"><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
       <h1>Tunnel Lights</h1>
-      <p class="chapter-sub">GTA V · Version 0.2.2 · seit Dezember 2026</p>
+      <p class="chapter-sub">Version 0.2.2 · Entstanden im Dezember 2026</p>
     </div>
     <span class="tile tile-large"><span>tnl</span></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Tunnelerkennung</strong> – Deckenprüfung nach oben plus Wandprüfung nach links und rechts; Brücken und kurze Unterführungen werden dadurch nicht als Tunnel gewertet.</li><li><strong>Automatisches Fahrlicht</strong> – im Tunnel wird das Licht gesetzt und zusätzlich erzwungen, solange man drin ist; nach dem Verlassen wird der vorherige Zustand wiederhergestellt. Beim Ein- und Ausfahren erscheint bei aktivem <code>DebugLog</code> je ein Hinweis.</li><li><strong>Hysterese</strong> – Einschalt- und Ausschaltverzögerung getrennt einstellbar, damit das Licht an Portalen und Schatten nicht flackert.</li><li><strong>Tageszeitfilter</strong> – optional (<code>OnlyDuringDay</code>), standardmäßig aus. Bei aktivem Filter schaltet das Skript nur zwischen 7 und 19 Uhr; nachts übernimmt das Spiel.</li><li><strong>Verkehr</strong> – optional werden auch Fahrzeuge im Umkreis von 60 Metern geschaltet und beim Verlassen wieder zurückgesetzt.</li><li><strong>Vier Schaltwege</strong> – Standard ist <code>Key</code>: das Skript löst die Fahrzeuglichttaste (H) aus und prüft danach den Lichtzustand. Das ist der einzige Weg, der auch während der Fahrt greift, weil das Spiel den gescripteten Lichtzustand im Hauptthread laufend zurücksetzt. Beim Verlassen wird so oft gedrückt, bis Abblend- und Fernlicht aus sind (der Tastzyklus geht über das Fernlicht; die Drücke folgen dabei im Abstand von 300 ms, damit das Fernlicht nur kurz aufblitzt). War das Licht vor dem Tunnel schon an, bleibt es unverändert. Alternativ <code>Script</code> (Sequenz 3, 3 wie VehicleInfoConsole), <code>FullBeam</code> (Volllicht) oder <code>Native</code> (nur Legacy).</li><li><strong>Diagnose</strong> – bei aktivem <code>DebugLog</code> schreibt das Skript jede Messung nach <code>scripts/TunnelLights.log</code>, inklusive Abblendlicht und Fernlicht sowie dem Ergebnis jedes Schaltbefehls; <code>F22</code> schaltet je Tastendruck eine Testmethode weiter und blendet sie als Untertitel ein.</li><li><strong>INI-Konfiguration</strong> – alle Werte in <code>scripts/TunnelLights.ini</code>; fehlende Schlüssel werden beim Start automatisch nachgetragen.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.2</span><span class="date">06.12.2026</span><span class="change">Ausschalten beim Verlassen drückt im Abstand von 300 ms statt 900 ms, damit das Fernlicht nur kurz aufblitzt</span></li><li><span class="version">0.2.1</span><span class="date">06.12.2026</span><span class="change">Fernlicht zählt als „an“ (Ausschalten drückt jetzt bis aus), eigene Meldung „Licht bleibt an“ wenn das Licht vorher an war, Log mit Abblend-/Fernlicht und Ergebnis jedes Schaltbefehls, Konfiguration im Startlog</span></li><li><span class="version">0.2.0</span><span class="date">06.12.2026</span><span class="change">Standard LightMode=Key (simulierte Lichttaste) mit Zustandsprüfung, Abschalten beim Verlassen bis der Zustand aus ist, Schutz gegen wirkungslose Tastendrücke</span></li></ol><p class="more"><a href="../tnl/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../tnl/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../tnl/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../tnl/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mkt/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Menu Kit</span></a><a class="pager-next" href="../vdk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">VIC Deck</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../trl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Trail Tracker</span></a><a class="pager-next" href="../twb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Tweak Bar</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

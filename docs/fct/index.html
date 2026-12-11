@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#win">Windows und .NET</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Film Catalog</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 64 · Windows und .NET</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 34</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
       <h1>Film Catalog</h1>
-      <p class="chapter-sub">Windows und .NET · Version 0.0.2 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.0.2 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/fct.png?v=b1d52e1e" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Ablauf</strong> – prüft den Ordner (unter macOS wird die NAS-Freigabe bei Bedarf automatisch eingehängt), liest jedes Unterverzeichnis als Filmordner und schreibt die TXT-Datei.</li><li>Jahr aus <code>&lt;year&gt;</code>, sonst <code>(&lt;Jahr&gt;)</code> am Ende des Ordnernamens; Originaltitel aus <code>&lt;originaltitle&gt;</code>; Kinostart aus <code>&lt;releasedate&gt;</code> bzw. <code>&lt;premiered&gt;</code>.</li><li>Sortierung: Jahr, bei gleichem Jahr der Kinostart, sonst der Ordnername.</li><li>Abweichungen zwischen Ordnernamen-Jahr und <code>movie.nfo</code> werden als <code>HINWEIS:</code> gemeldet, die Sortierung folgt der <code>movie.nfo</code>.</li><li><strong>Wikidata-Vergleich</strong> – Suchbegriff → Entität, Filme des Darstellers bzw. der Reihe, deutsche Titel aus der deutschen Wikipedia; fehlende Filme erscheinen im Abschnitt <code>Nicht in der Collection</code>.</li><li><strong>Vergleichsdiagnose (<code>--diagnose</code>)</strong> – die Datei <code>Vergleichsdiagnose.txt</code> im Filmordner zeigt jede Zuordnung einzeln: welchem Ordner welches Wikidata-Objekt zugeordnet wurde (<code>=&gt; Q-ID</code>) und welche Einträge der Vergleichsquelle ohne Treffer bleiben (<code>=&gt; –</code>); so lässt sich nachvollziehen, warum ein Film als fehlend gilt.</li><li><strong>Sortierte Liste</strong> – mit <code>--ohne-wikipedia</code> entsteht nur die Liste nach Jahr, ohne Vollständigkeitsvergleich.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.2</span><span class="date">10.10.2026</span><span class="change">Neue Option --diagnose schreibt Vergleichsdiagnose.txt (Ordner- und Wikidata-Zuordnung), zweistufiger Titelabgleich (exakte Treffer zuerst, danach Ähnlichkeit) mit festgelegter Reihenfolge, Schwelle für die Titelähnlichkeit von 0,86 auf 86 Prozent korrigiert, automatische Wiederholung mit Wartezeit bei HTTP 429 (Wikidata-Rate-Limit), Wikidata-Suche zuerst auf Deutsch und danach auf Englisch, Kandidatenreihenfolge passend zum Vergleichstyp (Filmreihe vor Franchise, Schauspieler vor anderen Personen), Ausnahmen achten auf das Jahr und ausgeschlossene Filme erscheinen nicht mehr als fehlend, Titelabgleich behandelt römische Ziffern wie Ziffern (Rocky II = Rocky 2), damit Bestandteile aus dem Ordner und aus Wikidata nicht doppelt als fehlend erscheinen, Sammlungsnamen in der TXT-Datei ohne COLLECTION-Präfix, Kompilierfehler bei der Datumserkennung behoben</span></li><li><span class="version">0.0.1</span><span class="date">10.10.2026</span><span class="change">Erstversion: erzeugt eine Filmreihenfolge nach Jahr für einen Filmordner (movie.nfo + Ordnernamen), sortiert nach Jahr und Kinostart, optionaler Vollständigkeitsvergleich über Wikidata (Besetzung oder Filmreihe), Zuordnung in Sammlungen.txt, Ausnahmen pro Sammlung, Schreiben der TXT-Datei in den Filmordner</span></li></ol><p class="more"><a href="../fct/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../fct/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fct/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../fct/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../qnt/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Quick Notes</span></a><a class="pager-next" href="../cdk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Color Deck</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fbg/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Budget</span></a><a class="pager-next" href="../fff/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Filter</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

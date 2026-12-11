@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Film Forge</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 14 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 46</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Film Forge</h1>
-      <p class="chapter-sub">macOS · Version 0.23.3 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.23.3 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/ffg.png?v=96646759" alt=""></span>
   </header>
@@ -54,11 +54,11 @@
 <ul><li><strong>Warteschlange</strong> – die Datei <code>~/Library/Application Support/FilmForge/Warteschlange.json</code> enthält die Warteschlange mit Zielname, gemessener Datenrate, erwarteter Größe, Entscheidung und Status je Datei. Die Datei überlebt jeden Programmstart; war beim Beenden noch ein Lauf offen, wird er beim nächsten Start automatisch fortgesetzt.</li><li><strong>Protokolldatei</strong> – <code>~/Library/Application Support/FilmForge/Protokoll.log</code> enthält dasselbe Protokoll wie im Fenster, mit Zeitstempel, zum Nachlesen am nächsten Morgen.</li><li><strong>Preset-Ordner</strong> – <code>~/Library/Application Support/FilmForge/Presets/</code> enthält eigene HandBrake-Presets je Filmart (<code>uhd.json</code>, <code>bluray.json</code>, <code>dvd.json</code>). Der Import in den Einstellungen („Presets importieren“) übernimmt einen HandBrake-JSON-Export und ergänzt bzw. ersetzt die Presets gleichen Namens; die mitgelieferten Stufen bleiben erhalten. Vor dem Aufnehmen vergleicht der Import auch die tatsächlichen Einstellwerte (Videokodierer, Qualität/Bitrate, Bild, Ton, Untertitel): ein gleichwertiges Preset unter anderem Namen wird nicht ein zweites Mal gespeichert, sondern als „gleichwertig vorhanden“ gemeldet. Ein Preset mit fester Durchschnittsbitrate (<code>VideoQualityType=1</code>) läuft als 2-Pass-Kodierung mit genau dieser Bitrate – so lässt sich z. B. eine DVD-Stufe „2-Pass“ als Qualitätsstufe zuordnen.</li><li><strong>Gemeinsame Preset-Quelle:</strong> Die drei Dateien in <code>resources/presets/</code> sind vollständige HandBrake-Exporte und dienen FilmForge und der HandBrake-Oberfläche zugleich. Über den Preset-Import lassen sie sich unverändert in HandBrake einlesen. Je Filmart gibt es eine Qualitätsstufe, eine Deckelstufe („… (2-Pass, Bitrate je Film)“) und – bei BluRay und UHD – eine Stufe für körnige Filme; dazu kommt je ein Handbedienungs-Preset mit festem Beispielwert („… (2-Pass, NNNN kbps)“), dessen Bitrate man in der HandBrake-Oberfläche selbst an Laufzeit und Deckel anpasst. Im Batchbetrieb nutzt FilmForge die Deckelstufe und rechnet die Bitrate je Film. Der Platzhalter der Deckelstufe nennt dabei die Bitrate, die in der HandBrake-Oberfläche steht: BluRay 3900 kbit/s (rund 3,5 GB Video für zwei Stunden), UHD 10300 kbit/s (rund 9,3 GB), DVD 2040 kbit/s (rund 1,8 GB). Solange keine eigene Datei importiert wurde, gilt ausschließlich die mitgelieferte Fassung aus dem Programm; die drei Dateien sind damit die einzige Preset-Quelle.</li><li><strong>Wachhalten</strong> – während eines Laufs hält die App macOS mit einer Aktivität wach (App Nap wird verhindert) und führt die Kodierwarteschlange mit Benutzerpriorität aus. Das Protokoll nennt zusätzlich die Parallelität, die SVT-Konfiguration und die durchschnittliche Bildrate von HandBrakeCLI, damit ein ungewöhnlich langsamer Lauf sofort erkennbar ist.</li><li><strong>Beenden-Sperre</strong> – solange eine Umwandlung oder Nachbearbeitung läuft, fragt die App vor dem Beenden nach: bei ⌘Q, beim Schließen des Fensters und bei einem Quit über AppleScript. Erst nach „Trotzdem beenden“ endet das Werkzeug, der Zwischenstand wird kontrolliert entfernt und der Auftrag wieder auf „wartet“ gestellt. Beendigungssignale (SIGTERM, SIGINT, SIGHUP) werden während eines Auftrags ignoriert; ein <code>kill -9</code> lässt sich technisch nicht abfangen, die Warteschlange setzt den Auftrag dann beim nächsten Start automatisch fort. Nach einem Absturz beendet die App beim nächsten Start gezielt noch laufende Werkzeuge, die an der Zwischendatei <code>&lt;Zielname&gt;.part.mkv</code> im Ausgabeordner schreiben, und löscht diese Datei – so schreiben nie zwei Läufe in dieselbe Datei.</li><li><strong>Zweiter Start</strong> – ein zweiter Start der App ist gesperrt, damit die Warteschlange nicht doppelt läuft.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.23.3</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.23.2</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.23.1</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../ffg/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../ffg/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../ffg/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../ffg/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mtw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Tag Writer</span></a><a class="pager-next" href="../vqc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Video Quality Check</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fff/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Filter</span></a><a class="pager-next" href="../fid/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Index</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -67,8 +67,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#gta">GTA V</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Coord Saver</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 75 · GTA V</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 72</span><span class="badges"><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
       <h1>Coord Saver</h1>
-      <p class="chapter-sub">GTA V · Version 0.0.5 · seit November 2026</p>
+      <p class="chapter-sub">Version 0.0.5 · Entstanden im November 2026</p>
     </div>
     <span class="tile tile-large"><span>crd</span></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Koordinatenanzeige</strong> – zeigt dauerhaft X, Y, Z und die Richtung der Spielfigur oben links im Bild, ein- und ausschaltbar über die INI.</li><li><strong>Namensfenster per F5</strong> – öffnet ein abgedunkeltes Eingabefeld mit den Koordinaten der aktuellen Position; die Spielfigur wird während der Eingabe nicht gesteuert.</li><li><strong>Speichern mit Enter</strong> – schreibt Name, Koordinaten, Richtung und Zeitstempel als neue Zeile in die Textdatei; die Datei wird angelegt, falls sie noch nicht existiert.</li><li><strong>Koordinatenliste per Shift+F5</strong> – lädt die gespeicherten Punkte aus der Textdatei und zeigt sie als auswählbare Liste mit Name, Koordinaten und Richtung.</li><li><strong>Teleport mit Enter</strong> – springt zur ausgewählten Position und setzt die Spielfigur sauber auf den Boden; sitzt sie in einem Fahrzeug, wird das Fahrzeug mit versetzt und aufgesetzt, sofern <code>TeleportWithVehicle</code> aktiv ist. Liegt das Ziel in einem Innenraum, bleibt das Fahrzeug mit einem Hinweis in der Liste zurück.</li><li><strong>Abbrechen mit Esc</strong> – schließt das Fenster oder die Liste, ohne etwas zu speichern, und öffnet dabei nicht das Pause-Menü.</li><li><strong>Freie Tastenzuordnung</strong> – die Öffnungstaste wird in der INI festgelegt (z. B. <code>F5</code>, <code>F6</code>, <code>Insert</code>).</li><li><strong>Freier Zielpfad</strong> – Ordner und Dateiname der Textdatei stehen in der INI; relative Pfade beziehen sich auf den GTA-V-Spielordner.</li><li><strong>Nachfassen fehlender INI-Schlüssel</strong> – eine vorhandene INI aus einer älteren Version wird beim Start automatisch um fehlende Schlüssel ergänzt, ohne eigene Kommentare zu verändern.</li><li><strong>Protokoll</strong> – Hinweise und Fehler beim Laden der INI oder beim Schreiben der Datei landen in <code>CoordSaver.log</code> neben der DLL.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.5</span><span class="date">28.11.2026</span><span class="change">Esc im Namensfenster und in der Liste öffnet kein Pause-Menü mehr; neues INI-Setting TeleportWithVehicle, bei Innenräumen wird das Fahrzeug mit Hinweis zurückgelassen</span></li><li><span class="version">0.0.4</span><span class="date">28.11.2026</span><span class="change">Teleport im Fahrzeug behoben: Fahrzeug wird jetzt mitgenommen</span></li><li><span class="version">0.0.3</span><span class="date">28.11.2026</span><span class="change">Koordinatenliste per Shift+F5 mit Auswahl und sicherem Teleport (Bodenprüfung, Fahrzeug wird aufgesetzt), Datum als yyyy-mm-dd, Bezeichnung „Richtung“ statt „Kurs“</span></li></ol><p class="more"><a href="../crd/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../crd/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../crd/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../crd/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../arc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Projektarchiv</span></a><a class="pager-next" href="../phs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Phone Silencer</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../cdk/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Color Deck</span></a><a class="pager-next" href="../csp/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Cursor Spot</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

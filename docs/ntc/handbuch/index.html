@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nfo Tag Cleaner – Handbuch · Das Archiv</title>
+<meta name="description" content="Nfo Tag Cleaner: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/ntc/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../ntc/index.html">Nfo Tag Cleaner</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Nfo Tag Cleaner</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 38</p>
+      <h1>Nfo Tag Cleaner</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ol><li>App starten – Standardordner ist vorausgewählt</li><li>Bei Bedarf Ordner per „…“ wechseln, in der Prüfliste die gewünschten Tags wählen</li><li><strong>Prüfen</strong> – Treffer erscheinen in der Tabelle; die Prüfung lässt sich auch über das Menü <strong>NfoTagCleaner → Prüfen (⌘P)</strong> starten.</li><li>Zeilen markieren und <strong>Auswahl entfernen</strong> klicken oder <strong>Alle Treffer entfernen</strong></li><li>Ergebnis und Details im Protokoll ablesen</li></ol>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Standard</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Standard">System</td><td data-label="Beschreibung">Farbschema: System, Hell oder Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Standard">Blau</td><td data-label="Beschreibung">Farbe der Schaltflächen und Hervorhebungen (Vorgaben oder eigene Farbe)</td></tr><tr><td data-label="Einstellung">Fenster</td><td data-label="Standard">Vorgaben</td><td data-label="Beschreibung">Breite, Höhe, Vorgaben und „Setzen“</td></tr><tr><td data-label="Einstellung">Ordner</td><td data-label="Standard"><code>/Volumes/#MEDIEN/Filme</code></td><td data-label="Beschreibung">Verzeichnis, das geprüft wird</td></tr><tr><td data-label="Einstellung">Freigabe automatisch einhängen</td><td data-label="Standard">an</td><td data-label="Beschreibung">NAS-Freigabe bei Bedarf automatisch mounten</td></tr><tr><td data-label="Einstellung">NAS-Host</td><td data-label="Standard"><code>192.168.178.110</code></td><td data-label="Beschreibung">Host der NAS-Freigabe für den Mount</td></tr><tr><td data-label="Einstellung">Sicherungskopie anlegen</td><td data-label="Standard">an</td><td data-label="Beschreibung"><code>*.nfo.bak</code> vor jeder Änderung schreiben</td></tr><tr><td data-label="Einstellung">Prüfliste zurücksetzen</td><td data-label="Standard">–</td><td data-label="Beschreibung">Prüfliste auf <code>collectionnumber</code> und <code>set</code> zurücksetzen</td></tr></tbody></table></div>
+<p>Die aktive Prüfliste (Tags und Haken) wird beim Beenden gemerkt und beim nächsten Start wiederhergestellt.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Netzwerklaufwerke</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">SMB-Freigaben unter <code>/Volumes</code> lesen/schreiben</td><td data-label="Ohne Freigabe">Zugriff auf Freigaben nicht möglich, falls nicht bereits eingebunden</td></tr></tbody></table></div>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>/Volumes/#MEDIEN/Filme/
+├── Independence Day (1996)/
+│   ├── movie.nfo          # enthält &lt;collectionnumber&gt; und &lt;set&gt;
+│   ├── folder.jpg
+│   └── backdrop.jpg
+└── Motel (2007)/
+    └── movie.nfo          # enthält keine der geprüften Tags</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<p>Beim ersten Zugriff auf einen Ordner unter <code>/Volumes</code> kann macOS nach einer Freigabe des Ordnerzugriffs fragen. Die App ist nicht sandboxed und braucht deshalb keine weiteren Berechtigungen – im Systemdialog „Erlauben“ wählen.</p>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelldatei <code>resources/ntc_icon.png</code> stellt das Icon der App. <code>build-app.sh</code> erzeugt daraus automatisch die <code>AppIcon.icns</code> des Bundles. Die PNG kann jederzeit durch ein eigenes Bild ersetzt werden.</p>
+    <p class="back"><a href="../../ntc/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

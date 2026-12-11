@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#rust">Rust</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Rust UI Reference</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 71 · Rust</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 82</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
       <h1>Rust UI Reference</h1>
-      <p class="chapter-sub">Rust · Version 0.0.1 · seit Dezember 2026</p>
+      <p class="chapter-sub">Version 0.0.1 · Entstanden im Dezember 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/rui.png?v=0b1bfd7d" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Kopfzeile</strong> – App-Symbol als 48-Punkt-Kachel in der Akzentfarbe, Name, Untertitel und das Segment „App | Einstellungen“ mit 240 Punkt Breite.</li><li><strong>Hauptzeile</strong> – Pfadfeld, „Ordner wählen“ und „Demo starten“; während einer laufenden Arbeit erscheint stattdessen „Abbrechen“.</li><li><strong>Karten-Layout</strong> – Leitlinien, Schaltflächen, Formulare, Flächen &amp; Farben, Zustände &amp; Sperre, Fortschritt &amp; Regler, Dialoge und Protokoll als eigenständige Karten mit 12 Punkt Radius und 1-Punkt-Rahmen.</li><li><strong>UI-Kit</strong> – <code>theme.rs</code> (Palette, Akzentfarben, Erscheinungsbild), <code>kit/controls.rs</code> (Segment, Schalter, Kontrollkästchen, Textfeld, Schaltflächen, Regler, Fortschrittsbalken, Karte, einklappbare Karte, Hinweisbanner, Kopfzeile, Dropdown) und <code>kit/dialogs.rs</code> (Hinweis-, Fehler-, Bestätigungs- und Über-Dialog).</li><li><strong>Akzentfarbe</strong> – acht feste Vorgaben (Azur, Türkis, Grün, Oliv, Orange, Rot, Pink, Signalrot) plus eigene Farbe über den Kreis „Eigene Farbe“; unter macOS öffnet er den System-Farbwähler. Die gewählte Farbe erscheint in Hell und Dunkel exakt gleich, nur Alpha-Varianten unterscheiden sich.</li><li><strong>Erscheinungsbild</strong> – System, Hell oder Dunkel; unter macOS wird zusätzlich die native Fensterleiste mit umgestellt.</li><li><strong>Dialoge</strong> – Hinweis, Fehler, Bestätigung und Über als eigene Karten in der Fenstermitte mit abgedunkeltem Hintergrund und Akzentrahmen. Return bestätigt; Esc schließt nur Bestätigung und Über, Hinweis und Fehler bleiben bewusst gesperrt.</li><li><strong>Menü unter macOS</strong> – ausschließlich „Über RustUIReference“, „Demo starten“ (⌘D) und „Beenden“ (⌘Q); kein Bearbeiten-, Datei- oder Fenstermenü.</li><li><strong>Textbearbeitung</strong> – ⌘X, ⌘C, ⌘V, ⌘A, ⌘Z und ⌘⇧Z wirken im Textfeld ohne Menüeintrag.</li><li><strong>Fensterkachel</strong> – Breite und Höhe in Punkten, Vorgaben Desktop/Minimal/Standard, „Setzen“ zentriert das Fenster; die Größe wird gespeichert.</li><li><strong>Werkzeugkachel</strong> – erkennt ffmpeg, ffprobe, mkvmerge, mkvpropedit und HandBrakeCLI in den Standardpfaden und erlaubt einen abweichenden Ordner je Programm.</li><li><strong>Protokoll</strong> – einklappbare Karte mit Zeitstempel <code>HH:mm:ss</code>, maximal 400 Zeilen und „Leeren“.</li><li><strong>Demo-Lauf</strong> – Hintergrund-Thread mit Fortschrittsanzeige, Abbruch und gesperrten Eingaben; zeigt Sperrlogik und Fußleiste.</li><li><strong>Einstellungen</strong> – plattformübergreifend als JSON gespeichert, keine INI-Datei.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.1</span><span class="date">07.12.2026</span><span class="change">Erstversion: Referenz-Oberfläche mit UI-Kit, Akzentfarben, Dialogen, Menü, Fenster- und Werkzeugkachel</span></li></ol><p class="more"><a href="../rui/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../rui/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../rui/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../rui/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ins/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Ini Studio</span></a><a class="pager-next" href="../vts/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Vic Theme Studio</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../rot/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Rule of Three</span></a><a class="pager-next" href="../sbm/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Savegame Backup Manager</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wuerfelspiel – Handbuch · Das Archiv</title>
+<meta name="description" content="Wuerfelspiel: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/knf/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../knf/index.html">Wuerfelspiel</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Wuerfelspiel</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 06</p>
+      <h1>Wuerfelspiel</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Technologie</th><th>Mindestversion</th><th>Codeordner</th><th>Artefakt</th></tr></thead><tbody><tr><td data-label="Plattform">Android</td><td data-label="Technologie">WebView (HTML/CSS/JS) + Kotlin-Bridge</td><td data-label="Mindestversion">Android 8.0 (API 26)</td><td data-label="Codeordner"><code>work/android-knf/</code></td><td data-label="Artefakt"><code>outputs/wuerfelspiel-knf-debug.apk</code></td></tr><tr><td data-label="Plattform">macOS</td><td data-label="Technologie">SwiftUI</td><td data-label="Mindestversion">macOS 12.0 (Monterey)</td><td data-label="Codeordner"><code>work/mac-knf/</code></td><td data-label="Artefakt"><code>outputs/Kniffel.app</code></td></tr></tbody></table></div>
+<h2 id="bedienung">Bedienung</h2>
+<ol><li><strong>Spiel starten.</strong></li><li><strong>Würfeln</strong> (Würfel-Button / Spielfeld).</li><li>Gewünschte Würfel <strong>halten/markieren</strong> (abhaken) – nur die nicht markierten werden beim nächsten Wurf neu gewürfelt.</li><li>Erneut würfeln, solange Würfe verfügbar sind.</li><li><strong>Kategorie wählen</strong> und Punkte eintragen.</li><li>Wiederholen, bis alle 13 Kategorien gefüllt sind.</li></ol>
+<p><strong>Würfel halten – zwei Modi</strong></p>
+<ul><li><strong>Würfel ablegen: An (klassisch):</strong> Markierte Würfel wandern in den Bereich „Zur Seite gelegt".</li><li><strong>Würfel ablegen: Aus:</strong> Markierte Würfel bleiben in der Reihe und werden nur mit der Akzentfarbe hervorgehoben.</li></ul>
+<p><strong>Punkte eintragen</strong></p>
+<ul><li><strong>Direkt:</strong> Ein Tipp trägt den Wert sofort ein.</li><li><strong>2 Tipps:</strong> Erster Tipp markiert, zweiter Tipp bestätigt.</li><li>Bei fester Feldreihenfolge (siehe Wurf-Schema) wird diese Einstellung ausgegraut.</li></ul>
+<p><strong>Pausieren &amp; Menüs</strong></p>
+<ul><li>Das Spiel kann jederzeit <strong>pausiert</strong> werden.</li><li>Einstellungen, Profil und Statistiken öffnen sich als <strong>Overlays</strong>.</li><li>Während eines laufenden Spiels sind bestimmte Einstellungen gesperrt (kein Regelwechsel mitten im Spiel).</li></ul>
+<p><strong>Kurzanleitung</strong></p>
+<ol><li>Spiel starten → Würfeln → Würfel halten → erneut würfeln.</li><li>Freie Kategorie wählen und Punkte eintragen.</li><li>Alle 13 Felder füllen → Endwertung mit Boni.</li><li>Statistiken, Level und Themes über das Menü verwalten; Export für Backups nutzen.</li></ol>
+<h3 id="macos">macOS</h3>
+<ul><li><strong>Menüleiste</strong> – ausschließlich mit <strong>Über Kniffel</strong>, <strong>Würfeln (⌘R)</strong> und <strong>Beenden (⌘Q)</strong>.</li><li><strong>Kopfzeile</strong> – mit Segment-Toggle <strong>App | Einstellungen</strong> und Hauptzeile mit Statuszeile plus Hauptaktions-Button (<strong>Würfeln</strong> bzw. <strong>Neues Spiel</strong>).</li><li><strong>Spielbedienung</strong> – im Spiel: Würfel anklicken zum Halten, freie Kategorie im Punktefeld anklicken zum Eintragen der Punkte (Vorschau der erreichbaren Punkte ist sichtbar).</li><li><strong>Einstellungen</strong> – alle Einstellungen liegen in <code>UserDefaults</code> (keine INI-Datei).</li></ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<ul><li><strong>Würfe pro Zug</strong> – 1–5, Standard 3.</li><li><strong>Oberer Bonus</strong> – +35 ab 63 Punkten, Standard an.</li><li><strong>Sound und Toasts</strong> – getrennt schaltbar.</li><li><strong>Header-Info</strong> – Aus / Name / Bestleistung.</li><li><strong>Zeitlimit und Zugzeit</strong> – 10–60 Sekunden pro Zug, optional.</li><li><strong>Wurf-Schema</strong> – Feld-Reihenfolge, Ablege-Pflicht, Ansparen.</li></ul>
+<p><strong>macOS (Kartenfolge)</strong></p>
+<ol><li><strong>Erscheinungsbild</strong> – Segment <code>System</code> / <code>Hell</code> / <code>Dunkel</code> (Standard <code>System</code>).</li><li><strong>Akzentfarbe</strong> – 8 Vorgaben plus eigene Farbe; die gewählte Farbe sieht in Hell und Dunkel identisch aus (kein Aufhellen).</li><li><strong>Spielregeln</strong></li><li>Würfe pro Zug (1–5, Standard 3, UserDefaults-Schlüssel <code>rollsPerTurn</code>)</li><li>Oberer Bonus +35 ab 63 Punkten (Standard an, Schlüssel <code>upperBonusEnabled</code>)</li><li><strong>Statistik</strong> – Bestleistung, gespielte Partien, Durchschnitt, XP &amp; Level (XP = Punkte ÷ 2, Level-Aufstieg alle <code>100 + Level × 50</code> XP), Reset-Möglichkeit.</li><li><strong>Fenster</strong> – Breite und Höhe in Punkten, Vorgaben <code>Desktop</code>, <code>Minimal</code> und <code>Standard</code>; „Setzen“ übernimmt die Größe und zentriert das Fenster.</li><li><strong>Über</strong> – App-Name mit <code>CFBundleShortVersionString</code> und Kurzbeschreibung.</li></ol>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Hinweis zur Konfiguration:</strong> Manche Optionen beeinflussen andere absichtlich (z. B. feste Feldreihenfolge deaktiviert „Punkte eintragen"-Modus; „1 Wurf pro Zug" deaktiviert Ansparen).</li><li><strong>Klassisch spielen:</strong> Oberer Bonus an, Punkt- und Zeit-Bonus aus, Feldreihenfolge aus, Ablegen-Pflicht aus, Ansparen aus.</li><li><strong>Strategisch spielen:</strong> Feldreihenfolge, Ablegen-Pflicht und Ansparen aktivieren, Header-Info und Toasts einschalten.</li><li>Die native macOS-App folgt den mac-ui-Konventionen nach den Mac-UI-Konventionen (Referenz <code>MacUIReference</code>); Icon-Quelle bleibt <code>resources/knf_icon.png</code>.</li></ul>
+    <p class="back"><a href="../../knf/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Level Match</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 27 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 60</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Level Match</h1>
-      <p class="chapter-sub">macOS · Version 0.9.5 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.9.5 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/lvm.png?v=ba2ee263" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Sprachanalyse</strong> – dialoggestützte Lautheit nach EBU R128 und ITU-R BS.1770-4, gemessen nur in erkannten Sprachpassagen; ohne Center-Spur dient die Phantom-Mitte aus Links und Rechts als Quelle.</li><li><strong>Pegelabgleich</strong> – Ziel-Sprachpegel von −30 bis −14 LUFS, Abstand zwischen Sprache und Action von 0 bis 16 dB; die Action wird nur abgesenkt, leise Passagen bleiben unverändert.</li><li><strong>Stimmen-Klarheit</strong> – Präsenzanhebung um 3,2 kHz, nur während erkannter Sprache.</li><li><strong>Limiter</strong> – Schwelle gleich der lautesten Sprachspitze plus einstellbarem Abstand; der Regelbereich endet an der Sicherheitsgrenze von −1,5 dBFS und ist damit immer wirksam.</li><li><strong>Downmix</strong> – Center und Surround je −3 dB (einstellbar), LFE standardmäßig verworfen; die maximale Absenkung der Action (Standard 12 dB) begrenzt, wie weit laute Action höchstens abgesenkt wird.</li><li><strong>Sprachbereiche</strong> – die Erkennung markiert Sprachpassagen im Verlauf; ein aufgezogener Bereich lässt sich als Sprache oder als keine Sprache markieren, Pegel, Abstand und alle Kurven werden sofort neu berechnet, „Zurücksetzen“ stellt die automatische Erkennung wieder her.</li><li><strong>Vergleich</strong> – Umschalter „Original | Angepasst“ oder ⌘B wechselt die Wiedergabe ohne Versatz; Kennzahlen zeigen vorher und nachher den dialoggestützten Sprachpegel, die Gesamtlautheit, den Abstand zwischen Sprache und Action, die Lautheitsspanne und den Spitzenpegel.</li><li><strong>Sammlung</strong> – mehrere Dateien oder ein ganzer Ordner werden nacheinander gelesen, angepasst und eingefügt; „Nur messen“ ermittelt den Median des Sprachpegels über alle Filme, ohne etwas zu schreiben, und lässt sich als gemeinsames Ziel übernehmen.</li><li><strong>Vorlagen</strong> – Fernsehen (−20 LUFS, 8 dB), Spätabends (−24 LUFS, 12 dB) und Wohnzimmer laut (−18 LUFS, 6 dB).</li><li><strong>Ausgabe</strong> – AC-3 Stereo mit 192, 224, 256, 320 oder 384 kbit/s (Standard 224) oder FLAC 24 Bit; wahlweise direktes Einmuxen als erste Tonspur mit Standardkennung oder nur Schreiben der Tonspur.</li><li><strong>Sicheres Ersetzen</strong> – die Originaldatei wandert nach dem Austausch in den Papierkorb oder bleibt auf Wunsch als „(Original).mkv“ erhalten; ein gemeinsamer Ausgabeordner sammelt alle erzeugten Tonspuren.</li><li><strong>Sammlungsprotokoll</strong> – alle Ergebnisse werden in <code>LevelMatch-Sammlung.json</code> festgehalten (Pfad, Einstellungen, Messwerte, Ausgabedatei); die Datei liegt im Ausgabeordner oder unter <code>~/Library/Application Support/LevelMatch/</code>.</li><li><strong>Wiedererkennung</strong> – bereits angepasste Dateien erkennt die App an der Spur „LevelMatch“ und überspringt sie.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.9.5</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.9.4</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.9.3</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../lvm/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../lvm/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../lvm/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../lvm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../kfg/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Key Forge</span></a><a class="pager-next" href="../bst/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Bar Stats</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../lwk/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Lan Waker</span></a><a class="pager-next" href="../lnr/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Lohnrechner</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

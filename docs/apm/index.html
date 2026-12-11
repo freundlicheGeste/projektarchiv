@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>App Manager</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 02 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 14</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>App Manager</h1>
-      <p class="chapter-sub">macOS · Version 2.4.2 · seit September 2026</p>
+      <p class="chapter-sub">Version 2.4.2 · Entstanden im September 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/apm.png?v=3f21e319" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Tab-Register Android / GUI / Konsole / macOS / Rust / Windows</strong> – zeigt alle Projekte der jeweiligen Plattform alphabetisch sortiert (GUI-Tab: Avalonia-Projekte aus <code>work/gui-*</code>, Rust-Tab: Rust-Projekte aus <code>work/rst-*</code>)</li><li><strong>Ordner durchsuchen</strong> – durchsucht einen wählbaren Ordner (Default: CodeLab-Root) nach Android-Projekten (<code>work/android-*/build-apk.sh</code>), GUI-Projekten (<code>work/gui-*/build-app.sh</code>), Konsolen-Projekten (<code>work/con-*/build-app.sh</code>), macOS-Projekten (<code>work/mac-*/build-app.sh</code>), Rust-Projekten (<code>work/rst-*/build-app.sh</code>) und Windows-Projekten (<code>work/win-*/build-app.sh</code>); bleibt das Einlesen länger als 20 Sekunden ohne Ergebnis, erscheint statt des Endlos-Ladezeichens ein Hinweis auf eine vom System blockierte Ordnerfreigabe.</li><li><strong>Oberfläche</strong> – SwiftUI-Oberfläche nach der ntc-Referenz; Umschalter <strong>App | Einstellungen</strong> am oberen Rand; Menü nur mit „Über AppManager", „Aktualisieren" (⌘R) und „Beenden" (⌘Q); gedämpftes helles Theme.</li><li><strong>Einstellungen</strong> – als Karten: <strong>Erscheinungsbild</strong> (System / Hell / Dunkel), <strong>Akzentfarbe</strong> (acht Vorgaben + eigener Farbwähler, gilt für Schaltflächen und Hervorhebungen), <strong>Ordner</strong> (Standardordner), <strong>Protokollbereich</strong>, <strong>Aktiver Reiter beim Start</strong>, <strong>Fenster</strong> (Breite, Höhe, Vorgaben und „Setzen“) und <strong>Über</strong> (Version + Kurzbeschreibung).</li><li><strong>Kachel-Raster</strong> – responsiv: so viele Spalten wie Platz haben, alle Kacheln einer Reihe bündig.</li><li><strong>Kopfbereich</strong> – Projektpfad + Anzahl gefundener Projekte, Geräte-Pill mit Verbindungsstatus (aktualisiert sich alle 15 Sekunden automatisch; unterscheidet „offline" und „wartet auf Freigabe am Gerät"), Ordner- und Aktualisieren-Button.</li><li><strong>Leere Tabs</strong> – zeigen einen Hinweis („Keine Android-/GUI-/Konsolen-/macOS-/Rust-/Windows-Projekte gefunden").</li><li><strong>App-Kachel</strong> – je App Icon, Versions-Badge und Status-Badge („aktuell" grün, „Code" orange, „Kein APK"/„Keine App"/„Kein Build" rot), Paketname bzw. Bundle-ID; zwei ausgerichtete Infospalten: „Gebaut / Code" über „Debug / Release" (macOS-Kacheln „App / macOS", Konsole „macOS / Windows", Windows „EXE / Framework", GUI „App / Windows", Rust „Binär / Edition").</li><li><strong>Aktionen je App</strong> – erscheinen auf Klick auf die Kachel: <strong>Bauen (orange)</strong> = <code>./build-apk.sh</code> bzw. <code>./build-app.sh</code>, <strong>Senden (grün)</strong> = <code>adb install -r</code> (nur Android; bei mehreren Geräten erscheint eine Geräteauswahl), <strong>Info (blau)</strong> = Versions-/SDK-Infos ins Protokoll, <strong>Backup</strong> = Junk-Dateien (build/.gradle/dist/target/__pycache__/.DS_Store) mit Vorschau und Bestätigung löschen, dann ZIP-Backup nach <code>ProjektBackups/</code> (neben dem Projektordner) erstellen; erneuter Klick blendet die Aktionen wieder aus.</li><li><strong>Protokoll</strong> – Live-Build-/Installations-Protokoll im unteren Bereich; solange ein Job läuft, erscheint ein <strong>Abbrechen</strong>-Button neben dem Spinner, der laufende Prozesse beendet; der Button <strong>Protokoll einblenden/ausblenden</strong> in der Fußleiste klappt den Protokollbereich ein und aus.</li><li><strong>Weitere Einstellungen</strong> – die Karten <strong>Protokollbereich</strong> (legt fest, ob das Protokoll beim Öffnen „Sichtbar“ oder „Ausgeblendet“ ist – der Fußleisten-Button schaltet unabhängig davon) und <strong>Aktiver Reiter beim Start</strong> (Android / GUI / Konsole / macOS / Rust / Windows, Default macOS).</li><li><strong>Übersicht</strong> – in der Fußleiste zeigt eine formatierte Projektübersicht aller Apps (Android + GUI + Konsole + macOS + Rust + Windows) mit Versions-, SDK- und Bundle-ID-Informationen und bietet einen Button zum Speichern als Markdown</li><li><strong>Textbefehle</strong> – im Textfeld (⌘X/⌘C/⌘V/⌘A/⌘Z/⌘⇧Z) funktionieren ohne Menüeintrag, Klick außerhalb beendet die Texteingabe.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">2.4.2</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">2.4.1</span><span class="date">07.12.2026</span><span class="change">Rust-Reiter alphabetisch vor Windows einsortiert; Rust-Projekte erkennen den Binärnamen aus <code>[[bin]]</code> in der <code>Cargo.toml</code> (nötig für IniStudio)</span></li><li><span class="version">2.4.0</span><span class="date">07.12.2026</span><span class="change">Neuer Reiter Rust: Rust-Projekte (<code>work/rst-*</code> mit <code>build-app.sh</code>) werden mit Version, Crate-Name und Edition aus <code>Cargo.toml</code> gelesen, in der Übersicht geführt und beim Backup um den Ordner <code>target</code> bereinigt</span></li></ol><p class="more"><a href="../apm/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../apm/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../apm/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../apm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../adb/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">ADB Devices</span></a><a class="pager-next" href="../cpk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Caps Key</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../adb/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">ADB Devices</span></a><a class="pager-next" href="../amr/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">App Mirror</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

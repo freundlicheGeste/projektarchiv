@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Movie Collection Creator – Handbuch · Das Archiv</title>
+<meta name="description" content="Movie Collection Creator: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/mcc/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../mcc/index.html">Movie Collection Creator</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Movie Collection Creator</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 37</p>
+      <h1>Movie Collection Creator</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Min. Version</th><th>Technologie</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Min. Version">12 Monterey</td><td data-label="Technologie">C#, .NET 8, Avalonia 12</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Min. Version">10 x64</td><td data-label="Technologie">C#, .NET 8, Avalonia 12</td></tr></tbody></table></div>
+<p>Beide Plattformen teilen sich EINE Codebasis (<code>work/gui-mcc/</code>).</p>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<div class="table-wrap"><table><thead><tr><th>Abschnitt</th><th>Schlüssel</th><th>Bedeutung</th><th>Default</th></tr></thead><tbody><tr><td data-label="Abschnitt"><code>Jellyfin</code></td><td data-label="Schlüssel"><code>ServerUrl</code></td><td data-label="Bedeutung">URL des Jellyfin-Servers</td><td data-label="Default">leer</td></tr><tr><td data-label="Abschnitt"><code>Jellyfin</code></td><td data-label="Schlüssel"><code>ApiKey</code></td><td data-label="Bedeutung">API-Key, AES-verschlüsselt (<code>enc:...</code>) gespeichert</td><td data-label="Default">leer</td></tr><tr><td data-label="Abschnitt"><code>Jellyfin</code></td><td data-label="Schlüssel"><code>AutoRefresh</code></td><td data-label="Bedeutung">nach dem Schreiben einen Metadaten-Refresh anstoßen</td><td data-label="Default"><code>true</code></td></tr><tr><td data-label="Abschnitt"><code>Nfo</code></td><td data-label="Schlüssel"><code>NfoBackup</code></td><td data-label="Bedeutung">vor jeder Änderung <code>*.nfo.bak</code> anlegen</td><td data-label="Default"><code>true</code></td></tr><tr><td data-label="Abschnitt"><code>Allgemein</code></td><td data-label="Schlüssel"><code>LastImageDir</code></td><td data-label="Bedeutung">zuletzt gewählter Ordner für das Sammlungsbild</td><td data-label="Default">leer</td></tr></tbody></table></div>
+<p>Speicherort:</p>
+<ul><li>Windows: <code>MovieCollectionCreator.ini</code> neben der <code>MovieCollectionCreator.exe</code></li><li>macOS: <code>~/Library/Application Support/MovieCollectionCreator/MovieCollectionCreator.ini</code></li></ul>
+<p>Fehlende Schlüssel werden beim Start automatisch nachgetragen. Der API-Key wird AES-256 (CBC, Schlüssel aus Maschinenname + Salt) verschlüsselt abgelegt – gleiches Verfahren wie bei JellyfinLibraryUpdater.</p>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">SMB-Freigaben unter <code>/Volumes</code> einbinden/finden</td><td data-label="Ohne Freigabe">Zugriff auf Freigaben nicht möglich, falls nicht bereits eingebunden</td></tr><tr><td data-label="Berechtigung">Ordner „Desktop“</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Ausgewählte Dateien verarbeiten</td><td data-label="Ohne Freigabe">Ohne Freigabe ist der Zugriff auf ausgewählte Ordner eingeschränkt</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<pre><code>work/gui-mcc/
+├── MovieCollectionCreator.csproj
+├── build-app.sh                  # baut .app und .exe
+├── app.manifest, Info.plist
+└── Sources/
+    ├── Program.cs, App.axaml(.cs), MainWindow.axaml(.cs)
+    ├── Models/MovieFolder.cs
+    ├── Services/                 # Scanner, NFO, Jellyfin-API, INI, AES
+    └── ViewModels/</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Sammlungsbilder</strong> lassen sich nur über die Jellyfin-API setzen (NFO kennt kein Set-Bild). Deshalb ist die Server-Anbindung nötig, wenn das Bild automatisch gesetzt werden soll; sonst in Jellyfin manuell als Poster hinterlegen.</li><li>In manchen Jellyfin-Versionen legt <code>&lt;set&gt;</code> allein keine Sammlung an (offenes Thema, z. B. jellyfin#12722). Die App umgeht das über die API und fügt die Filme explizit hinzu; zusätzlich wird bei aktiviertem <code>AutoRefresh</code> der Metadaten-Refresh angestoßen, damit <code>&lt;set&gt;</code> auch in der Jellyfin-Datenbank ankommt.</li><li><strong>macOS „Lokales Netzwerk“</strong> – macOS 15+ fragt eine Berechtigung, wenn eine App LAN-Geräte anspricht. Da .NET sich über POSIX-Sockets verbindet (wofür macOS keinen Dialog zeigt), enthält das Bundle den Helper <code>LocalNetCheck</code> (Swift, Network.framework), der den Systemdialog auslöst – beim ersten Verbindungsversuch „Erlauben“ klicken. Ohne <code>NSLocalNetworkUsageDescription</code> in der Info.plist blockiert macOS dagegen stillschweigend („No route to host“), die App taucht dann auch nicht in den Systemeinstellungen unter „Lokales Netzwerk“ auf.</li><li>Die Zuordnung zum Server erfolgt über den <strong>Ordnernamen</strong> bzw. den <strong>Videodateinamen</strong> – diese müssen auf Client und Server übereinstimmen (unterschiedliche Mount-Pfade wie <code>/Volumes/#MEDIEN/...</code> vs. <code>/media/...</code> sind unkritisch).</li><li>Bilder für die Sammlung: JPG oder PNG.</li></ul>
+    <p class="back"><a href="../../mcc/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

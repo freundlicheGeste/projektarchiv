@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MKV Standardizer – Handbuch · Das Archiv</title>
+<meta name="description" content="MKV Standardizer: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/msd/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../msd/index.html">MKV Standardizer</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">MKV Standardizer</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 41</p>
+      <h1>MKV Standardizer</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Mindestversion</th><th>Technologie</th><th>Codeordner</th><th>Artefakt</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Mindestversion">12 Monterey</td><td data-label="Technologie">C#, .NET 8, Avalonia</td><td data-label="Codeordner"><code>work/gui-msd/</code></td><td data-label="Artefakt"><code>outputs/MKVStandardizer.app</code></td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Mindestversion">10 x64 (1607)</td><td data-label="Technologie">C#, .NET 8, Avalonia</td><td data-label="Codeordner"><code>work/gui-msd/</code></td><td data-label="Artefakt"><code>outputs/MKVStandardizer.exe</code></td></tr></tbody></table></div>
+<h2 id="bedienung">Bedienung</h2>
+<ol><li>App starten.</li><li>In das Feld „Video track title“ einen Filmtitel eingeben, z. B. <code>In the Line of Fire 1993</code> oder <code>In the Line of Fire (1993)</code>.</li><li>Beim Wechsel ins Feld „File name“ wird je nach gewähltem Format automatisch ein Vorschlag erzeugt, z. B. <code>In the Line of Fire (1993) [UT, BluRay]</code>.</li><li>Sprache und Optionen auswählen.</li><li>Datei oder Dateien per Button oder Drag-and-Drop laden.</li><li>Die Vorschau prüfen und die Verarbeitung bestätigen.</li></ol>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>Language</code></td><td data-label="Bedeutung">Standard-Sprache der Video-Tracks (<code>eng</code>, <code>ger</code>, <code>ita</code>)</td></tr><tr><td data-label="Schlüssel"><code>MovieNamingFormatIndex</code></td><td data-label="Bedeutung">Gewähltes Film-Namensformat (0/1)</td></tr><tr><td data-label="Schlüssel"><code>VideoTitleFormatIndex</code></td><td data-label="Bedeutung">Videotitelformat der Videospur (0 = Format 1 mit TMDb-ID, Standard; 1 = Format 2 mit kbps)</td></tr><tr><td data-label="Schlüssel"><code>DeleteOriginalFile</code></td><td data-label="Bedeutung">Originaldatei nach der Verarbeitung löschen</td></tr><tr><td data-label="Schlüssel"><code>DeleteCopyFile</code></td><td data-label="Bedeutung">Backup-Kopie (<code>*.copy.mkv</code>) nach der Verarbeitung löschen</td></tr><tr><td data-label="Schlüssel"><code>PlaySoundOnFinish</code></td><td data-label="Bedeutung">Am Ende einen Systemton abspielen</td></tr><tr><td data-label="Schlüssel"><code>EmptyTextBoxOnClick</code></td><td data-label="Bedeutung">Videotitle-Feld beim Klick leeren</td></tr><tr><td data-label="Schlüssel"><code>ShowTooltips</code></td><td data-label="Bedeutung">Tooltips ein- und ausschalten (<code>True</code>/<code>False</code>)</td></tr><tr><td data-label="Schlüssel"><code>WindowLeft</code> / <code>WindowTop</code></td><td data-label="Bedeutung">Gespeicherte Fensterposition</td></tr><tr><td data-label="Schlüssel"><code>HasWindowLocation</code></td><td data-label="Bedeutung">Fensterposition gültig</td></tr></tbody></table></div>
+<h3 id="abschnitt-colors-optionen">Abschnitt [Colors] (Optionen)</h3>
+<p>Alle Werte sind Hex-Farben mit <code>#</code> (z. B. <code>#4E93CE</code>) bzw. ganzzahlig beim Radius. Fehlende Schlüssel werden beim Laden automatisch nachgetragen.</p>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>PanelBackground</code></td><td data-label="Bedeutung">Hauptfläche (dunkles Panel)</td></tr><tr><td data-label="Schlüssel"><code>ControlBackground</code></td><td data-label="Bedeutung">Hintergrund von Buttons, ComboBoxen, Statusleiste</td></tr><tr><td data-label="Schlüssel"><code>TextBoxBackground</code></td><td data-label="Bedeutung">Hintergrund der Eingabefelder</td></tr><tr><td data-label="Schlüssel"><code>ControlBorder</code></td><td data-label="Bedeutung">Rahmenfarbe der Bedienelemente</td></tr><tr><td data-label="Schlüssel"><code>TextPrimary</code> / <code>TextSecondary</code></td><td data-label="Bedeutung">Beschriftungs- bzw. Eingabetext</td></tr><tr><td data-label="Schlüssel"><code>Accent</code> / <code>AccentHover</code> / <code>AccentForeground</code></td><td data-label="Bedeutung">Auswahl, Caret, Checkbox-Häkchen, Hervorhebungen, Fensterrahmen</td></tr><tr><td data-label="Schlüssel"><code>FileButtonBorder</code> / <code>CloseButtonBorder</code></td><td data-label="Bedeutung">Rahmenfarben der SET-FILE-/CLOSE-/ABORT-Buttons</td></tr><tr><td data-label="Schlüssel"><code>StatusIdle</code> / <code>StatusOk</code> / <code>StatusError</code></td><td data-label="Bedeutung">Farben der Statusleiste (bereit / fertig / Fehler)</td></tr><tr><td data-label="Schlüssel"><code>BorderRadius</code></td><td data-label="Bedeutung">Eckenradius in Pixeln (Standard <code>5</code>; <code>0</code> = eckig)</td></tr><tr><td data-label="Schlüssel"><code>DropdownHighlight</code></td><td data-label="Bedeutung">Hintergrund der ausgewählten Eintragung im Dropdown</td></tr><tr><td data-label="Schlüssel"><code>DropdownHighlightHover</code></td><td data-label="Bedeutung">Hervorhebung bei Maus über ausgewählter Dropdown-Eintragung</td></tr><tr><td data-label="Schlüssel"><code>TextBoxBorderHover</code></td><td data-label="Bedeutung">Rahmenfarbe der Eingabefelder bei Mausberührung</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12+ oder Windows 10/11 mit installierter .NET-8-Runtime</li><li>macOS: Homebrew für die externen Tools</li><li>Windows: externe Tools im <code>Software</code>-Ordner neben der EXE</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Ordner „Desktop“</td><td data-label="Kennung"><code>kTCCServiceSystemPolicyDesktopFolder</code></td><td data-label="Wird benötigt für">Ausgewählte Dateien und Ordner verarbeiten</td><td data-label="Ohne Freigabe">Ohne Freigabe ist der Zugriff auf ausgewählte Ordner eingeschränkt</td></tr></tbody></table></div>
+<h3 id="windows">Windows</h3>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<p><strong>Windows</strong></p>
+<p>Alles identisch zum ursprünglichen WinForms-Stand:</p>
+<ul><li>Log-Datei: <code>MKVStandardizer.log</code> im Verzeichnis der EXE.</li><li>Externe Tools im Unterordner <code>Software</code> neben der EXE: <code>mkvmerge.exe</code>, <code>mkvpropedit.exe</code> und <code>MediaInfo.exe</code>.</li><li>Einstellungen: <code>MKVStandardizer.ini</code> neben der EXE.</li><li>Beim Start prüft die App, ob die <code>Software</code>-Dateien vorhanden sind; fehlt etwas, wird der Status rot angezeigt und die Bedienung gesperrt.</li></ul>
+<p><strong>macOS</strong></p>
+<ul><li>Beim Start wird geprüft, ob die benötigte Software per Homebrew installiert ist (<code>mkvmerge</code>, <code>mkvpropedit</code> aus <code>mkvtoolnix</code> sowie <code>mediainfo</code>).</li><li>Fehlt etwas, zeigt die App den Terminal-Befehl zum Installieren an: <code>brew install mkvtoolnix mediainfo</code>.</li><li>Log-Datei und Einstellungen liegen unter <code>~/Library/Application Support/MKVStandardizer/</code> (das <code>.app</code>-Bundle wird bei jedem Build neu erzeugt).</li><li>Native Menüleiste nach den Mac-UI-Konventionen (Referenz <code>MacUIReference</code>): nur „Über MKVStandardizer“, „Dateien wählen“ (⌘O) und „Beenden“ (⌘Q) – die Standard-Einträge von Avalonia („About Avalonia“, „Services“, „Hide“, „Quit“) sind unterdrückt.</li></ul>
+<p><strong>Batch-Dateien</strong></p>
+<p>Wenn mehrere Dateien gleichzeitig verarbeitet werden, sucht die App im Ordner der Dateien zusätzlich nach <code>titles.txt</code> für die Video-Titel und <code>names.txt</code> für die neuen Dateinamen. Die Dateien werden zeilenweise in der Reihenfolge der sortierten Dateiliste zugeordnet. Leere oder fehlende Zeilen fallen auf das Standardverhalten zurück; bei abweichender Zeilenanzahl zeigt die Vorschau eine Warnung an.</p>
+<p><strong>Benennung</strong></p>
+<p>Verfügbare Filmformate sind <code>Titel [Jahr][UT] BluRay</code> und <code>Titel (Jahr) [UT, BluRay]</code>. Für Serien kann ein Muster wie <code>Meine Serie S01E01</code> verwendet werden; bei mehreren Dateien wird die Episodennummer automatisch hochgezählt.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Wenn das Feld „File name“ leer bleibt, wird der Original-Dateiname verwendet.</li><li>Bei Namenskonflikten erzeugt die Verarbeitung automatisch ein Zeitstempel-Suffix.</li><li>Während der Verarbeitung erscheint ein Abbrechen-Button, ohne dass Eingabefelder geleert werden.</li><li>Details zu Fehlern und Verarbeitungsschritten landen in der Logdatei.</li><li><code>MediaInfo</code> wird per XML-Ausgabe ausgewertet.</li></ul>
+    <p class="back"><a href="../../msd/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

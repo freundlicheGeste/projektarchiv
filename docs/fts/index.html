@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#android">Android</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Fotos App</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 44 · Android</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 09</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
       <h1>Fotos App</h1>
-      <p class="chapter-sub">Android · Version 1.6.0 · seit August 2026</p>
+      <p class="chapter-sub">Version 1.6.0 · Entstanden im August 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/fts.png?v=72cc0c62" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Foto-Grid-Ansicht:</strong> Alle Fotos aus den gewählten Ordnern werden als quadratische Thumbnails in einem 3-Spalten-Grid angezeigt, sortiert nach Aufnahmedatum (neueste zuerst, bei fehlendem Aufnahmedatum nach dem Datum des Hinzufügens).</li><li><strong>Ordner-Auswahl:</strong> Per Toolbar-Menü-Icon (⚙) lassen sich die Ordner auswählen, aus denen Fotos geladen werden. Standard: <code>DCIM/Camera</code> und <code>Pictures/Screenshots</code>.</li><li><strong>Mehrfachauswahl:</strong> Long-Click auf ein Foto aktiviert den Auswahl-Modus. Weitere Klicks markieren/entfernen weitere Fotos. Die Toolbar zeigt "X ausgewählt" mit Aktionen:</li><li><strong>Teilen:</strong> Ausgewählte Fotos über Android-Share-Sheet teilen (auch mehrere gleichzeitig).</li><li><strong>Favorit:</strong> Favorit-Status der ausgewählten Fotos umschalten.</li><li><strong>Papierkorb:</strong> Ausgewählte Fotos in den Papierkorb-Ordner verschieben.</li><li><strong>Detailansicht:</strong> Tipp auf ein Foto öffnet es im Vollbild-Swipe-Viewer (links/rechts wischen). Oben links zeigt eine Seitenanzeige die Position ("X von Y").</li><li><strong>Bottom-Bar</strong> in der Detailansicht mit fünf sichtbaren Buttons – im Werkzeug-Modus werden Teilen, Favorit und Info durch die Werkzeuge ersetzt:</li><li><strong>Teilen:</strong> Foto über Android-Share-Sheet teilen.</li><li><strong>Favorit:</strong> Foto als Favorit markieren (Herz-Icon wechselt zwischen leer und gefüllt). Favoriten werden in SharedPreferences gespeichert.</li><li><strong>Info:</strong> BottomSheet mit Metadaten (Name, Datum, Größe, Abmessungen, MIME-Typ, Pfad).</li><li><strong>Papierkorb:</strong> Foto in den gewählten Papierkorb-Ordner verschieben und danach aus MediaStore löschen. Die dazu nötigen Löschrechte werden erst beim Löschen angefragt, nicht beim Start.</li><li><strong>Werkzeuge:</strong> Wechselt in den Werkzeug-Modus:</li><li><strong>Drehen:</strong> Foto um 90° im Uhrzeigersinn drehen und als <strong>Kopie</strong> speichern (das Original bleibt unverändert).</li><li><strong>Zuschneiden:</strong> Foto zuschneiden (eigene Crop-UI mit Handles und Drittel-Grid) und als Kopie speichern.</li><li><strong>Komprimieren:</strong> Foto in drei Qualitätsstufen (30%/60%/80%) komprimieren und als JPEG-Kopie speichern.</li><li><strong>Favoriten-Filter:</strong> Ein Klick auf den Toolbar-Titel wechselt zwischen "Fotos" und "Favoriten".</li><li><strong>Favoriten-Import/Export:</strong> In den Einstellungen können Favoriten als JSON-Datei exportiert und importiert werden (mit Hinzufügen- oder Ersetzen-Option).</li><li><strong>Papierkorb-Ordner:</strong> In den Einstellungen per Android-Ordner-Wähler (SAF) auswählen. Die App erhält persistente Schreibrechte für diesen Ordner.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.6.0</span><span class="date">09.10.2026</span><span class="change">Alle Befunde der App-Analyse umgesetzt: EXIF-Orientierung beim Laden (Drehen, Zuschneiden und Komprimieren wirken korrekt), Laden, Speichern und Löschen auf Hintergrund-Threads, Löschrechte nur noch beim Löschen angefragt, geprüfte Papierkorb-Kopie vor dem Löschen der Originaldateien mit Benennung fehlgeschlagener Vorgänge, Komprimieren als JPEG-Kopie und Zuschneiden bis 4096 px, Datei-Provider-Konfiguration entfernt, Info-Ansicht ohne RELATIVE_PATH auf Android 8/9, Sortierung nach Aufnahmedatum, Standard-Ordner Pictures/Screenshots, Schreibrecht bis Android 10, einheitliche Farben in colors.xml, Menütexte in strings.xml, Seiten- und Ladeanzeige in der Detailansicht, Speicherfehler abgefangen</span></li><li><span class="version">1.4.5</span><span class="date">26.09.2026</span><span class="change">Splash-Icon nutzt natives Attribut (ab Android 12 wirksam) und wird in den Schutzkreis des Systems (2/3 der Icon-Box) skaliert – kein blauer Kasten, kein Beschnitt</span></li><li><span class="version">1.4.4</span><span class="date">26.09.2026</span><span class="change">Splash-Screen-Icon zeigt künftig die unveränderte Quell-PNG aus resources/; iconColor gilt nur noch für den Launcher-Hintergrund</span></li></ol><p class="more"><a href="../fts/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../fts/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fts/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../fts/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../kla/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Kleinanzeigen</span></a><a class="pager-next" href="../jmc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Jellyfin Movie Collection</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fdl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Folder Lens</span></a><a class="pager-next" href="../htc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Heat Cost</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

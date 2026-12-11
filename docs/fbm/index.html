@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Backup Manager · Das Archiv</title>
+<meta name="description" content="Ordner als ZIP sichern, manuell oder im Intervall.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fbm/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Folder Backup Manager</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker"><span class="kicker-project">Kapitel 87</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+      <h1>Folder Backup Manager</h1>
+      <p class="chapter-sub">Version 0.0.1 · Entstanden im Dezember 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/fbm.png?v=e2e8dc3c" alt=""></span>
+  </header>
+  <div class="lead"><p>FolderBackupManager sichert einen Ordner als ZIP-Datei, wahlweise von Hand oder in einem festen Intervall. Quelle, Ziel und Sicherungsname werden in der App eingetragen; die Sicherung läuft im Hintergrund und schreibt jede Meldung in ein Protokoll. Auf Wunsch wird nur dann gesichert, wenn sich seit dem letzten Lauf eine Datei geändert hat. Die App ist für macOS und Windows gedacht und teilt eine Codebasis.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Manuelle Sicherung</strong> – Ein Klick packt den Quellordner in eine ZIP-Datei.</li><li><strong>Intervall</strong> – Sichert automatisch alle 5 bis 240 Minuten; <code>0</code> schaltet den Automatikbetrieb aus.</li><li><strong>Nur bei Änderungen</strong> – Vergleicht den jüngsten Dateizeitstempel und überspringt unveränderte Ordner.</li><li><strong>Zielordner</strong> – Wird bei Bedarf angelegt; die ZIP-Datei trägt Sicherungsname und Zeitstempel.</li><li><strong>Protokoll</strong> – Zeigt Start, Fortschritt, Ergebnis und Fehler der laufenden Sitzung.</li><li><strong>Darstellung</strong> – System, Hell oder Dunkel sowie acht Akzentfarben.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.1</span><span class="date">09.12.2026</span><span class="change">Erstversion: manuelle Sicherung, Intervall, Änderungsprüfung, Protokoll</span></li></ol><p class="more"><a href="../fbm/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fbm/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fbm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fid/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Index</span></a><a class="pager-next" href="../fdl/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Folder Lens</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

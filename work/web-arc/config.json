@@ -6,18 +6,28 @@
   "base_url": "https://freundlichegeste.github.io/projektarchiv",
   "exclude": [],
   "media": false,
-  "themes": [
-    { "id": "mac", "label": "macOS" },
-    { "id": "android", "label": "Android" },
-    { "id": "cross", "label": "Mac und Android" },
-    { "id": "win", "label": "Windows und .NET" },
-    { "id": "gui", "label": "Mac und Windows" },
-    { "id": "rust", "label": "Rust" },
-    { "id": "web", "label": "Web" },
-    { "id": "gta", "label": "GTA V" },
-    { "id": "ets", "label": "Euro Truck Simulator" },
-    { "id": "streamdeck", "label": "Stream Deck" },
-    { "id": "touchportal", "label": "Touch Portal" },
-    { "id": "other", "label": "Weitere" }
-  ]
+  "platforms": {
+    "mac": ["macOS"],
+    "android": ["Android"],
+    "win": ["Windows"],
+    "con": ["macOS", "Windows"],
+    "gui": ["macOS", "Windows"],
+    "rst": ["macOS", "Windows"],
+    "web": ["Web"],
+    "deck": ["macOS", "Windows"],
+    "tpp": ["macOS", "Windows"],
+    "shdn": ["Windows"]
+  },
+  "languages": {
+    "mac": ["Swift"],
+    "android": ["Kotlin"],
+    "win": ["C#"],
+    "con": ["C#"],
+    "gui": ["C#"],
+    "rst": ["Rust"],
+    "deck": ["TypeScript"],
+    "tpp": ["TypeScript"],
+    "web": ["HTML/CSS/JS"],
+    "shdn": ["C#"]
+  }
 }

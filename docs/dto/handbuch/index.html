@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discord to Obsidian – Handbuch · Das Archiv</title>
+<meta name="description" content="Discord to Obsidian: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dto/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../dto/index.html">Discord to Obsidian</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Discord to Obsidian</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#12-11-2020">12.11.2020</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 86</p>
+      <h1>Discord to Obsidian</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Datei</th><th>Architektur</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Datei"><code>DiscordToObsidian</code></td><td data-label="Architektur">arm64</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Datei"><code>DiscordToObsidian.exe</code></td><td data-label="Architektur">x64</td></tr></tbody></table></div>
+<p>Beide Varianten werden framework-dependent gebaut (.NET 8 Runtime muss installiert sein).</p>
+<h2 id="bedienung">Bedienung</h2>
+<pre><code>DiscordToObsidian &lt;Eingabe&gt; [Ausgabe]</code></pre>
+<div class="table-wrap"><table><thead><tr><th>Aufruf</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Aufruf"><code>DiscordToObsidian ~/Downloads/DiscordExport</code></td><td data-label="Bedeutung">Ganzen Ordner umwandeln, Ausgabe in <code>~/Downloads/DiscordExport/obsidian</code></td></tr><tr><td data-label="Aufruf"><code>DiscordToObsidian "general.html"</code></td><td data-label="Bedeutung">Einzelne Datei umwandeln, Ausgabe im Unterordner <code>obsidian</code> daneben</td></tr><tr><td data-label="Aufruf"><code>DiscordToObsidian ~/Downloads/DiscordExport ~/Documents/Obsidian/Chat</code></td><td data-label="Bedeutung">Zielordner selbst festlegen</td></tr><tr><td data-label="Aufruf"><code>DiscordToObsidian --help</code></td><td data-label="Bedeutung">Hilfe anzeigen</td></tr></tbody></table></div>
+<p>Der Aufruf ohne Argumente zeigt die Hilfe. Im Ordner werden nur Dateien direkt auf der obersten Ebene gelesen – Unterordner bleiben unberührt, damit die Ausgabe nicht erneut eingelesen wird. Bereits vorhandene Markdown-Dateien werden ersetzt.</p>
+<p>Die HTML-Dateien stammen aus einem Discord-Export-Werkzeug, das den Chatverlauf als Seite mit <code>chatlog__message-group</code>-Blöcken speichert. Fehlt diese Struktur, entsteht eine Datei mit 0 Nachrichten und die Konsole weist darauf hin.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>.NET 8 Runtime auf dem Zielrechner</li><li>HTML-Exporte eines Discord-Kanals (eine Datei pro Kanal)</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Dateizugriff (Lesen)</td><td data-label="Kennung">–</td><td data-label="Wird benötigt für">HTML-Exporte in der angegebenen Datei oder im Ordner lesen</td><td data-label="Ohne Freigabe">Es kann keine Datei umgewandelt werden</td></tr><tr><td data-label="Berechtigung">Dateizugriff (Schreiben)</td><td data-label="Kennung">–</td><td data-label="Wird benötigt für">Markdown-Dateien im Zielordner anlegen</td><td data-label="Ohne Freigabe">Es entsteht keine Markdown-Datei</td></tr></tbody></table></div>
+<p>Weitere Systemfreigaben werden nicht verwendet. Liegt der Eingabe- oder Zielordner in einem geschützten Bereich (etwa <code>~/Desktop</code>, <code>~/Documents</code> oder <code>~/Downloads</code>), fragt macOS beim ersten Zugriff nach der Freigabe für den Ordner.</p>
+<h2 id="technik">Technik</h2>
+<p><code>work/con-dto/Sources/</code> enthält neun Dateien (Namespace <code>DiscordToObsidian</code>, Blockform):</p>
+<div class="table-wrap"><table><thead><tr><th>Datei</th><th>Inhalt</th></tr></thead><tbody><tr><td data-label="Datei"><code>Program.cs</code></td><td data-label="Inhalt">Einstieg, Dateisuche, Ablaufsteuerung, Zusammenfassung</td></tr><tr><td data-label="Datei"><code>CommandLine.cs</code></td><td data-label="Inhalt">Auswertung von Eingabe, Ausgabe und Hilfe</td></tr><tr><td data-label="Datei"><code>ChatExportParser.cs</code></td><td data-label="Inhalt">Einlesen der HTML-Exporte mit HtmlAgilityPack, Autor, Zeitstempel, Antworten, Anhänge</td></tr><tr><td data-label="Datei"><code>MarkdownConverter.cs</code></td><td data-label="Inhalt">Umwandlung der HTML-Knoten in Markdown</td></tr><tr><td data-label="Datei"><code>ExportWriter.cs</code></td><td data-label="Inhalt">YAML-Kopf, Tagesgliederung, Dateinamen</td></tr><tr><td data-label="Datei"><code>ConsoleUi.cs</code></td><td data-label="Inhalt">Kopfzeile, Hilfe, Status- und Fehlermeldungen</td></tr><tr><td data-label="Datei"><code>AppDefaults.cs</code>, <code>CssClass.cs</code>, <code>Models.cs</code></td><td data-label="Inhalt">App-Name und Version, Klassenprüfung, Datenklassen</td></tr></tbody></table></div>
+<p>Der HTML-Zugriff erfolgt über das NuGet-Paket <code>HtmlAgilityPack</code>. Zeitstempel werden aus dem <code>title</code>-Attribut gelesen und über mehrere bekannte Formate geparst; schlägt das fehl, bleibt der Originaltext erhalten.</p>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<pre><code>---
+server: "Beispielserver"
+channel: "general"
+exported: "2026-12-09 19:48"
+source: "Beispielserver - general [1234567890].html"
+messages: 3
+---
+
+# general
+
+&gt; Server: Beispielserver
+
+&gt; Export: 3 Nachricht(en)
+</code></pre>
+<h2 id="12-11-2020">12.11.2020</h2>
+<h3 id="anna-21-23">Anna · 21:23</h3>
+<p>Hallo zusammen! Die Doku liegt unter <a href="https://example.com/doku">example.com/doku</a>.</p>
+<h3 id="ben-08-10">Ben · 08:10</h3>
+<blockquote><p>Der Termin ist Freitag</p></blockquote>
+<p>Gut, dann bis Freitag.</p>
+<p>Anhang: notizen.txt</p>
+<pre><code></code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Das Exportdatum ist der Änderungszeitpunkt der HTML-Datei; Discord selbst schreibt kein Exportdatum in die Seite.</li><li>Anhänge werden verlinkt, nicht kopiert. Die Dateien liegen im Exportordner unter <code>attachments/</code>; sollen die Links in Obsidian funktionieren, muss dieser Ordner mitwandern.</li><li>Ein Kanalname, der in zwei Dateien vorkommt, erhält <code>(2)</code>, <code>(3)</code> und so weiter.</li><li>Die Konsole gibt je Datei eine Zeile mit Dateiname und Nachrichtenzahl aus, am Ende folgt die Zusammenfassung.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelldatei <code>resources/dto_icon.png</code> ist das Standardicon der Konsolenprojekte. Die Windows-Binary verwendet <code>work/con-dto/dto_icon.ico</code> über <code>ApplicationIcon</code> im Projekt.</p>
+    <p class="back"><a href="../../dto/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

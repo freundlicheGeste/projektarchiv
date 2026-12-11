@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rule of Three – Handbuch · Das Archiv</title>
+<meta name="description" content="Rule of Three: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/rot/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../rot/index.html">Rule of Three</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Rule of Three</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 26</p>
+      <h1>Rule of Three</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Element</th><th>Funktion</th></tr></thead><tbody><tr><td data-label="Element">Felder „Wert 1"/„Wert 2" (Überschrift „Einheit/Wert")</td><td data-label="Funktion">Einheit bzw. Spalten-Label, frei benennbar (z. B. „Kaffee (g)" / „Wasser (ml)")</td></tr><tr><td data-label="Element">Hinweis „Berechnung:"</td><td data-label="Funktion">Graue, mittige Zwischenzeile zwischen Einheitenfeldern und der „Gegeben"-Zeile</td></tr><tr><td data-label="Element">Obere Reihe (Gegeben)</td><td data-label="Funktion">Zwei bekannte Zahlen</td></tr><tr><td data-label="Element">Untere Reihe (Gesucht)</td><td data-label="Funktion">Eine Zahl + eine <code>?</code>-Lücke</td></tr><tr><td data-label="Element">Tipp auf <code>?</code></td><td data-label="Funktion">Gesuchte Größe auf die andere Seite tauschen</td></tr><tr><td data-label="Element">Ergebnis-Banner</td><td data-label="Funktion">Live-Ergebnis, farbig sobald drei Zahlen stehen; Einheit aus der Label-Klammer</td></tr><tr><td data-label="Element">„So wird gerechnet"</td><td data-label="Funktion">Erklärung in Alltagssprache (inkl. Hälfte/Bruch-Erkennung)</td></tr><tr><td data-label="Element">History-Icon (Toolbar)</td><td data-label="Funktion">Letzte 10 Rechnungen als getrennte Karten, antippen = wiederherstellen, ✕ je Karte = Eintrag löschen</td></tr></tbody></table></div>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Plattform:</strong> Android (min. SDK 26 / Android 8.0, Ziel SDK 34).</li><li><strong>Sprache:</strong> Kotlin mit ViewBinding, XML-Layouts (kein Compose, kein WebView).</li><li><strong>Architektur:</strong> 1 Activity, reine Rechenlogik in <code>Calculator.kt</code> (unabhängig von der UI), Verlauf in <code>HistoryStore.kt</code> via SharedPreferences/JSON, eigener Adapter (<code>HistoryAdapter.kt</code>) für die Verlaufsliste.</li><li><strong>Rechnung:</strong> Dreisatz, rein proportional – <code>a2 = a1 × b2 ÷ b1</code>.</li><li><strong>Einheit aus Label:</strong> Endet das Spalten-Label auf <code>(xyz)</code>, wird xyz als Einheit für Ergebnis und Erklärung verwendet.</li><li><strong>Erklärung:</strong> Bruch-Erkennung mit Toleranz für ½, ⅓, ⅔, ¼, ¾, ⅕, ⅒ und 2×–10×.</li><li><strong>Package:</strong> <code>de.freundlichegeste.rot</code></li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Beispiel Kaffee: Labels „Kaffee (g)" / „Wasser (ml)", Gegeben 30 ↔ 500, Gesucht <code>?</code> ↔ 250 ⇒ <strong>15 g</strong>. Tipp auf <code>?</code>, Zielwert 14 eintragen ⇒ 233,33 ml.</li><li>Beispiel Saft: Gegeben 200 ↔ 4000 (4 l als 4000), Gesucht <code>?</code> ↔ 50 ⇒ 2,5 ml.</li><li>APK bauen: <code>./work/android-rot/build-apk.sh</code> (Debug-Build, installiert automatisch auf gekoppeltem Gerät).</li></ul>
+    <p class="back"><a href="../../rot/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Film Budget</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 38 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 71</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Film Budget</h1>
-      <p class="chapter-sub">macOS · Version 0.0.3 · seit November 2026</p>
+      <p class="chapter-sub">Version 0.0.3 · Entstanden im November 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/fbg.png?v=020ef638" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Videodeckel</strong> – Für jede Datei entsteht die 2-Pass-Bitrate, mit der die Videospur höchstens die eingestellte Größe erreicht. Die Reserve (Standard 2 Prozent) fängt ab, wenn der Encoder knapp überzieht.</li><li><strong>VBV-Deckel</strong> – Zur Bitrate gehört der passende Ausdruck <code>vbv-maxrate</code>/<code>vbv-bufsize</code> für einen einzigen Lauf mit RF 22. Damit ist die Obergrenze durch die Konstruktion garantiert und nicht nur geschätzt.</li><li><strong>Zielgesamtgröße</strong> – Dieselbe Rechnung für die fertige Datei, inklusive Tonspuren, Untertiteln und Container-Zuschlag.</li><li><strong>Tonvergleich</strong> – AC3-Größen sind exakt (Bitrate mal Laufzeit, je Tonspur). Die Passthru-Größe stammt aus der Quelldatei; geschätzte Werte sind mit einem Stern markiert. So ist auf einen Blick zu sehen, wie viel eine AC3-Tonspur gegenüber Passthru spart.</li><li><strong>RF-22-Prognose</strong> – Auf Wunsch kodiert die App einige kurze Fenster mit genau dem gewählten Preset (ohne Bitraten-Deckel) und nennt Mittelwert und obere Grenze. Liegt die obere Grenze unter dem Deckel, reicht RF 22; sonst meldet die Zeile „2-Pass nötig“.</li><li><strong>Deckelwarnung</strong> – Enthält das Preset einen festen <code>vbv-maxrate</code>, der unter der nötigen Bitrate liegt, weist die App darauf hin und liefert den ersetzenden Ausdruck.</li><li><strong>Kopieren</strong> – Bitrate, Extra Options, HandBrakeCLI-Befehl und die komplette Liste landen per Klick in der Zwischenablage.</li><li><strong>Protokoll</strong> – Jeder Lese- und Messvorgang wird mit Zeitstempel festgehalten, höchstens 400 Zeilen.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.3</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.0.2</span><span class="date">16.11.2026</span><span class="change">Info- und Entfernen-Schaltfläche der Zeile zeigen ihr Symbol mittig; die Kopier-Schaltfläche der Zeile legt die Bitrate ab</span></li><li><span class="version">0.0.1</span><span class="date">16.11.2026</span><span class="change">Erstversion: Videodeckel und Zielgesamtgröße rechnen, AC3 gegen Passthru vergleichen, VBV-Deckel ausgeben, RF-22-Prognose per Probenmessung</span></li></ol><p class="more"><a href="../fbg/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../fbg/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fbg/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../fbg/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../qpr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Quality Probe</span></a><a class="pager-next" href="../rmr/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Repo Manager</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dto/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Discord to Obsidian</span></a><a class="pager-next" href="../fct/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Catalog</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

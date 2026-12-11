@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Project Bar</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 18 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 50</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Project Bar</h1>
-      <p class="chapter-sub">macOS · Version 0.3.1 · seit Oktober 2026</p>
+      <p class="chapter-sub">Version 0.3.1 · Entstanden im Oktober 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/pjb.png?v=b79f60cc" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Automatische Projekterkennung</strong> – scannt <code>~/Documents/CodeLab</code> nach den Ordnern <code>work/mac-&lt;code&gt;/</code>, <code>work/gui-&lt;code&gt;/</code> und <code>work/rst-&lt;code&gt;/</code>. Bei mac- und GUI-Projekten stammen Name und Kennung aus der jeweiligen <code>Info.plist</code> (<code>CFBundleDisplayName</code>, <code>CFBundleIdentifier</code>, <code>LSUIElement</code>); bei Rust-Projekten kommt der Name aus dem Projektordner und die Kennung aus dem gebauten Bundle.</li><li><strong>Vier Gruppen im Popover</strong> – „Menüleisten-Apps“, „Fenster-Apps“, „GUI-Apps“ und „Rust-Apps“, innerhalb der Gruppen alphabetisch sortiert.</li><li><strong>Installierte Apps hervorgehoben</strong> – ist ein Projekt in <code>/Applications/freundlicheGeste</code> installiert, erscheint es mit der Pille „Installiert“ und öffnet genau diese installierte App. Nicht installierte, aber gebaute Projekte zeigen „Build“ und öffnen den Build aus <code>outputs/</code>.</li><li><strong>Noch nicht gebaute Projekte</strong> – erscheinen gedämpft mit „Nicht gebaut“ und sind nicht anklickbar.</li><li><strong>Status-Item</strong> – zeigt optional die Anzahl installierter Projekte (<code>3/45</code>) neben dem Symbol; Info und Symbol sind getrennt schaltbar.</li><li><strong>Suche</strong> – filtert die Projektliste nach Name oder Kennung; das Suchfeld lässt sich in der Steuerung ein- und ausblenden.</li><li><strong>Anpinnen</strong> – das Pin-Symbol rechts in einer Zeile legt das Projekt in die Gruppe „Gepinnt“ oben; über „Gepinnte Apps anzeigen“ in der Steuerung lässt sich diese Gruppe ein- und ausblenden.</li><li><strong>Gruppen einklappen</strong> – die Überschriften der Gruppen lassen sich anklicken; der Zustand wird gespeichert.</li><li><strong>Beim Öffnen aktuell</strong> – die Projekte werden bei jedem Öffnen des Popovers neu eingelesen; ein Zeitstempel und eine Aktualisieren-Aktion sind dadurch entbehrlich.</li><li><strong>Schnellzugriff</strong> – „Projektordner öffnen“ zeigt alle Projekte im Finder.</li><li><strong>Einstellungsfenster</strong> – Erscheinungsbild, Akzentfarbe, Popover-Maße, Kopfzeile und Über-Kachel mit Versionsnummer.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.1</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.3.0</span><span class="date">08.12.2026</span><span class="change">Suchfeld nutzt das Kit-Control <code>BarTextField</code> aus der Referenz MenuBarReference; Textbefehle ⌘X/⌘C/⌘V/⌘A/⌘Z/⌘⇧Z ohne Bearbeiten-Menü</span></li><li><span class="version">0.2.3</span><span class="date">08.12.2026</span><span class="change">Suchfeld nutzt ein eigenes Textfeld: Markierungsfarbe und Cursor folgen sofort der geänderten Akzentfarbe</span></li></ol><p class="more"><a href="../pjb/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../pjb/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../pjb/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../pjb/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mcw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Mkv Chapter Writer</span></a><a class="pager-next" href="../twb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Tweak Bar</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ptf/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Portfolio</span></a><a class="pager-next" href="../arc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Projektarchiv</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

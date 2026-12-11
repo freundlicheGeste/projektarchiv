@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Info Console TP – Handbuch · Das Archiv</title>
+<meta name="description" content="Vehicle Info Console TP: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vit/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../vit/index.html">Vehicle Info Console TP</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Vehicle Info Console TP</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#zustaende">Zustände</a></li><li><a href="#fertige-seite">Fertige Seite</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 91</p>
+      <h1>Vehicle Info Console TP</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<p>Die Aktionen werden in Touch Portal auf Buttons oder in Flows gelegt. Werte mit Auswahl erscheinen auf Deutsch; das Plugin bildet sie auf die Kennungen der Mod ab.</p>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Eingabe</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Aktion">GUI öffnen/schließen</td><td data-label="Eingabe">Umschalten, Öffnen, Schließen</td><td data-label="Wirkung">Steuert die VIC-Oberfläche.</td></tr><tr><td data-label="Aktion">Menü öffnen</td><td data-label="Eingabe">eines von zwölf Menüs</td><td data-label="Wirkung">Öffnet die Oberfläche direkt im Menü.</td></tr><tr><td data-label="Aktion">Dienst suchen</td><td data-label="Eingabe">Dienst und Modus</td><td data-label="Wirkung">Setzt die Route oder zeigt alle Standorte an.</td></tr><tr><td data-label="Aktion">Dienst zurücksetzen</td><td data-label="Eingabe">–</td><td data-label="Wirkung">Entfernt Route, Blips und Treffer.</td></tr><tr><td data-label="Aktion">Fahrzeugfunktion</td><td data-label="Eingabe">eine der 19 Einstellungen, Umschalten/Ein/Aus</td><td data-label="Wirkung">Schaltet den Wert um oder setzt ihn fest.</td></tr><tr><td data-label="Aktion">Fahrzeug ver-/entriegeln</td><td data-label="Eingabe">Umschalten, Verriegeln, Entriegeln</td><td data-label="Wirkung">Steuert die Zentralverriegelung.</td></tr><tr><td data-label="Aktion">Motor</td><td data-label="Eingabe">Umschalten, Ein, Aus</td><td data-label="Wirkung">Steuert den Motor.</td></tr><tr><td data-label="Aktion">INI neu laden</td><td data-label="Eingabe">–</td><td data-label="Wirkung">Liest <code>VehicleInfoConsole.ini</code> neu ein.</td></tr><tr><td data-label="Aktion">Themes neu laden</td><td data-label="Eingabe">–</td><td data-label="Wirkung">Liest die Farbschemata neu ein.</td></tr><tr><td data-label="Aktion">Fahrt zurücksetzen</td><td data-label="Eingabe">–</td><td data-label="Wirkung">Setzt die Fahrtwerte zurück.</td></tr><tr><td data-label="Aktion">Diagnose</td><td data-label="Eingabe">–</td><td data-label="Wirkung">Prüft die Verbindung und zeigt eine Benachrichtigung.</td></tr></tbody></table></div>
+<h2 id="zustaende">Zustände</h2>
+<div class="table-wrap"><table><thead><tr><th>Zustand</th><th>Werte</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Zustand">VIC erreichbar</td><td data-label="Werte">Ja / Nein</td><td data-label="Bedeutung">Verbindung zur lokalen Brücke.</td></tr><tr><td data-label="Zustand">Fahrzeugmodell</td><td data-label="Werte">Text</td><td data-label="Bedeutung">Modell des aktiven Fahrzeugs.</td></tr><tr><td data-label="Zustand">Kennzeichen</td><td data-label="Werte">Text</td><td data-label="Bedeutung">Kennzeichen des aktiven Fahrzeugs.</td></tr><tr><td data-label="Zustand">Tankinhalt</td><td data-label="Werte">Prozent und Liter</td><td data-label="Bedeutung">Tankfüllstand; Elektroautos zeigen „Elektrisch“.</td></tr><tr><td data-label="Zustand">Fahrzeugzustand</td><td data-label="Werte">Prozent</td><td data-label="Bedeutung">Zustand von Karosserie, Motor und Tank.</td></tr><tr><td data-label="Zustand">Schmutzgrad</td><td data-label="Werte">Prozent</td><td data-label="Bedeutung">Verschmutzung des Fahrzeugs.</td></tr><tr><td data-label="Zustand">Oberfläche</td><td data-label="Werte">Offen / Geschlossen / Öffnet / Schließt</td><td data-label="Bedeutung">Zustand der VIC-Oberfläche.</td></tr><tr><td data-label="Zustand">Dienst und Entfernung</td><td data-label="Werte">Text</td><td data-label="Bedeutung">Aktiver Dienst mit Entfernung oder Anzahl der Standorte.</td></tr><tr><td data-label="Zustand">Zentralverriegelung</td><td data-label="Werte">Verriegelt / Offen</td><td data-label="Bedeutung">Zustand des aktiven Fahrzeugs.</td></tr><tr><td data-label="Zustand">Motor</td><td data-label="Werte">Läuft / Aus</td><td data-label="Bedeutung">Zustand des Motors.</td></tr><tr><td data-label="Zustand">Antwortzeit</td><td data-label="Werte">Millisekunden</td><td data-label="Bedeutung">Dauer der letzten Statusabfrage.</td></tr><tr><td data-label="Zustand">Mod-Version</td><td data-label="Werte">Text</td><td data-label="Bedeutung">Version der VehicleInfoConsole.</td></tr><tr><td data-label="Zustand">Letzter Fehler</td><td data-label="Werte">Text</td><td data-label="Bedeutung">Grund der letzten abgelehnten Aktion oder Verbindung.</td></tr><tr><td data-label="Zustand">Fahrzeugfunktion (19×)</td><td data-label="Werte">AN / AUS</td><td data-label="Bedeutung">Schaltzustand je Einstellung.</td></tr></tbody></table></div>
+<h2 id="fertige-seite">Fertige Seite</h2>
+<p>Die Seite <code>VehicleInfoConsoleTP.tpz</code> liegt im Ausgabeordner und wird in Touch Portal über Seiten → Import Page eingelesen. Sie umfasst 6 Spalten und 8 Reihen mit 48 Tasten; alle Statuswerte werden über Zustandsplatzhalter und ein Auto-Update-Event live aktualisiert.</p>
+<div class="table-wrap"><table><thead><tr><th>Reihe</th><th>Tasten</th></tr></thead><tbody><tr><td data-label="Reihe">1</td><td data-label="Tasten">Fahrzeug, Tank, Zustand, Schmutz, Verbindung mit Antwortzeit, Dienst</td></tr><tr><td data-label="Reihe">2</td><td data-label="Tasten">GUI, Fahrzeuginformationen, Fahrzeugfunktionen, Steuerung, Ambientebeleuchtung, Diagnose</td></tr><tr><td data-label="Reihe">3</td><td data-label="Tasten">Tankstelle, Reparatur, Waschanlage, Werkstatt, Dienst zurücksetzen, letzter Fehler</td></tr><tr><td data-label="Reihe">4</td><td data-label="Tasten">Ver-/Entriegeln, Motor, Fahrt zurücksetzen, INI neu laden, Themes neu laden, Hauptmenü</td></tr><tr><td data-label="Reihe">5–7</td><td data-label="Tasten">18 Fahrzeugfunktionen mit Live-Zustand</td></tr><tr><td data-label="Reihe">8</td><td data-label="Tasten">letzte Fahrzeugfunktion, gespeicherte Fahrzeuge, Verriegelung &amp; Alarm, Türen &amp; Markierungen, Fahrassistenz &amp; Sicherheit, Fahrzeugdienste</td></tr></tbody></table></div>
+<p>Die drei Dienst-Tasten setzen jeweils die Route zum nächsten Standort; der Modus „Alle“ lässt sich in jeder Aktion umstellen. Die Schalter-Tasten zeigen AN oder AUS und schalten beim Druck um. Die Seite wird von <code>tools/make-page.mjs</code> erzeugt; <code>node tools/make-page.mjs --install</code> kopiert sie zusätzlich in den Seitenordner von Touch Portal.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Einstellung">Port</td><td data-label="Standard"><code>8977</code></td><td data-label="Bedeutung">Port der lokalen VIC-Brücke; muss mit <code>API PORT</code> in der <code>VehicleInfoConsole.ini</code> übereinstimmen.</td></tr><tr><td data-label="Einstellung">Token</td><td data-label="Standard">leer</td><td data-label="Bedeutung">Optionales Token; muss dem Wert <code>API TOKEN</code> in der INI entsprechen.</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Windows-Rechner mit GTA V, ScriptHookV und ScriptHookVDotNet Enhanced.</li><li>VehicleInfoConsole mit lokaler Stream-Deck-Brücke (API-Version 1).</li><li>Touch Portal ab Version 4.5 (API 12) auf demselben Rechner.</li><li>Node.js 20 oder neuer auf demselben Rechner; das Plugin startet darüber seinen Dienst.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Verbindung zum Touch-Portal-Dienst auf <code>127.0.0.1:12136</code> und zur VIC-Brücke auf <code>127.0.0.1:8977</code></td><td data-label="Ohne Freigabe">Keine Steuerung; die Zustände melden „Nein“ und den Fehler.</td></tr><tr><td data-label="Berechtigung">Prozessstart</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Start von <code>plugin.js</code> über <code>start.cmd</code> beziehungsweise <code>start.sh</code>, ausgelöst durch Touch Portal</td><td data-label="Ohne Freigabe">Das Plugin startet nicht und wird als getrennt angezeigt.</td></tr><tr><td data-label="Berechtigung">Node.js ausführen</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Betrieb des gebündelten Dienstes</td><td data-label="Ohne Freigabe">Kein Pairing mit Touch Portal; keine Aktionen oder Zustände.</td></tr><tr><td data-label="Berechtigung">Dateisystem</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Kein Zugriff nötig; das Plugin liest und schreibt keine Dateien</td><td data-label="Ohne Freigabe">Keine Einschränkung.</td></tr></tbody></table></div>
+<p>Touch Portal selbst benötigt für seine Oberfläche und die Geräteverbindung eigene Freigaben; das Plugin fordert darüber hinaus nichts an.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>TypeScript und esbuild; ausgeliefert wird ein Bündel (<code>plugin.js</code>), das Touch Portal über <code>start.cmd</code> beziehungsweise <code>start.sh</code> mit Node.js startet.</li><li>Die Verbindung zu Touch Portal läuft als TCP-Client auf <code>127.0.0.1:12136</code>; jede Nachricht ist eine JSON-Zeile. Nach dem Pairing sendet Touch Portal Einstellungen und Aktionen.</li><li>Die VIC-Brücke wird über HTTP angesprochen: <code>/state</code> und <code>/ping</code> per GET, <code>/command</code> per POST mit <code>action</code> und Parametern. Ein Token geht als Kopfzeile <code>X-VIC-Token</code> mit.</li><li>Solange das Plugin läuft, fragt es den Zustand etwa alle 750 ms ab; offline wächst der Abstand auf drei Sekunden.</li><li>Zustände werden nur bei Änderung gesendet. Jeder Button mit einem Zustandsplatzhalter trägt zusätzlich ein Auto-Update-Event, damit Touch Portal den Text laufend ersetzt.</li><li><code>entry.tp</code> trägt die Ganzzahl <code>1</code> für Version 0.0.1 (MAJOR × 10000 + MINOR × 100 + PATCH), weil Touch Portal nur ganze Zahlen akzeptiert.</li><li>Die Seite ist eine ZIP-Datei mit <code>pages/VehicleInfoConsole.tml</code>; das Raster nutzt 6 mal 8 von 15 möglichen Spalten und Reihen.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>VehicleInfoConsoleTP (vit)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── resources/
+│   └── vit_icon.png
+├── work/tpp-vit/
+│   ├── entry.tp
+│   ├── package.json
+│   ├── build-tpp.sh
+│   ├── src/
+│   │   ├── plugin.ts
+│   │   ├── actions.ts
+│   │   ├── catalog.json
+│   │   ├── tp/
+│   │   └── vic/
+│   ├── tools/
+│   └── page/VehicleInfoConsole.tml
+└── outputs/
+    ├── VehicleInfoConsoleTP.tpp
+    └── VehicleInfoConsoleTP.tpz</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Das Plugin wird über Einstellungen → Plugins mit <code>VehicleInfoConsoleTP.tpp</code> installiert; die Seite danach über Seiten → Import Page mit <code>VehicleInfoConsoleTP.tpz</code>. Unter macOS ist die Endung <code>.tpp</code> nicht mit Touch Portal verknüpft, ein Doppelklick öffnet dort nichts.</li><li>Erst das Plugin installieren, dann die Seite importieren: Die Tasten verweisen auf die Aktionen und Zustände des Plugins.</li><li>Beim ersten Start fragt Touch Portal nach der Freigabe für das Plugin; danach startet der Dienst automatisch mit Touch Portal.</li><li>Der Pfad zum Plugin-Ordner darf keine Leerzeichen enthalten; Touch Portal setzt <code>%TP_PLUGIN_FOLDER%</code> vor den Ordnernamen.</li><li>Nach einer Änderung an Port oder Token in der INI müssen die Werte auch in den Plugin-Einstellungen von Touch Portal angepasst werden; „INI neu laden“ liest nur die Mod-Konfiguration neu ein.</li><li>Ist GTA V pausiert, antwortet die Brücke mit einer Zeitüberschreitung; die Zustände behalten den letzten Wert und der Fehlerzustand nennt die Ursache.</li><li>Bei einem fremden, nicht verwalteten Fahrzeug verweigert VIC die fahrzeugbezogenen Menüs und Tasten; die Mod zeigt dafür einen Hinweis im Spiel.</li><li>Das Plugin wird nicht im Elgato-Marketplace veröffentlicht und ist unabhängig vom Stream-Deck-Plugin <code>VehicleInfoConsoleSD</code>.</li><li>Das Plugin benötigt keine Internetverbindung; alle Anfragen bleiben auf dem Rechner.</li></ul>
+    <p class="back"><a href="../../vit/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

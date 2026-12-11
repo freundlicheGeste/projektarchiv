@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#cross">Mac und Android</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Notizzettel</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 55 · Mac und Android</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 23</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Swift</span><span class="badge badge-language">Kotlin</span></span></p>
       <h1>Notizzettel</h1>
-      <p class="chapter-sub">Mac und Android · Version 1.3.2 · seit September 2026</p>
+      <p class="chapter-sub">Version 1.3.2 · Entstanden im September 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/ntz.png?v=26a12fb9" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Notizen</strong> – freie Texte mit Markdown-Formatierung (Fett, Kursiv, Listen, Überschriften, Checklisten, Zitate, Trennlinien, Farb-Tags).</li><li><strong>Schmierzettel</strong> – ein großer Freitext-Bereich als Gedanken-Deponie, der beim Tippen automatisch gespeichert wird.</li><li><strong>Datensicherheit</strong> – UUID-System (<code>crypto.randomUUID()</code>) für eindeutige Notiz-IDs, keine Konflikte beim Zusammenführen von Backups.</li><li><strong>Privacy First</strong> – 100 % lokal im <code>localStorage</code>, keine Cloud, kein Tracking; optionaler WLAN-Sync nur im eigenen Heimnetz (Pairing-Code geschützt).</li><li><strong>Themes</strong> – Hell, Dunkel, Nord, Terminal, Snoopy (verspielt) sowie ein 8-Bit-Gameboy-Modus.</li><li><strong>WLAN-Synchronisierung</strong> – Geräte im selben WLAN synchronisieren Notizen und Schmierzettel automatisch (stilles Sync beim Öffnen sowie Button „Jetzt synchronisieren" in den Einstellungen).</li><li>Auf allen Geräten denselben Pairing-Code (4–8 Zahlen) in den Einstellungen unter „WLAN-Synchronisierung" hinterlegen.</li><li>Die Geräte finden sich per UDP-Discovery im lokalen Netzwerk und tauschen Änderungen als Peer-to-Peer aus – keine Cloud, alles bleibt im WLAN.</li><li>Konflikte löst die neueste Version nach Zeitstempel (Last-Write-Wins).</li><li>Der Pairing-Code schützt vor Fremden im selben WLAN; manche öffentlichen oder isolierten WLANs blockieren die Geräte-Erkennung (AP-Isolation).</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.3.2</span><span class="date">08.10.2026</span><span class="change">Android: Kommentare, Build-Hinweise und interne Meldungen von ae/oe/ue-Ersatzformen auf echte Umlaute umgestellt; CHANGELOG-Eintrag v1.3.2 ergänzt</span></li><li><span class="version">1.3.2</span><span class="date">08.10.2026</span><span class="change">macOS: Kommentare in build-app.sh und Web-Assets auf echte Umlaute umgestellt</span></li><li><span class="version">1.3.1</span><span class="date">08.10.2026</span><span class="change">macOS: Build-Skript baut atomar in einem Temp-Ordner und tauscht die App erst am Ende aus – schlägt swiftc, Icon-Erzeugung oder die Web-Asset-Kopierung fehl, bleibt die bisherige App in outputs/ unverändert; Temp-Ordner wird bei Fehlern automatisch aufgeräumt</span></li></ol><p class="more"><a href="../ntz/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../ntz/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../ntz/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../ntz/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../pwd/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Chiffre</span></a><a class="pager-next" href="../rcn/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Reconnect</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ntc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Nfo Tag Cleaner</span></a><a class="pager-next" href="../phs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Phone Silencer</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

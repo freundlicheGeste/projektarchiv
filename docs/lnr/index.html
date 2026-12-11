@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#android">Android</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Lohnrechner</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 46 · Android</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 21</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
       <h1>Lohnrechner</h1>
-      <p class="chapter-sub">Android · Version 1.0.13 · seit September 2026</p>
+      <p class="chapter-sub">Version 1.0.13 · Entstanden im September 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/lnr.png?v=0a4f86dd" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Eingabe und Berechnung</strong> – Arbeitswochen pro Jahr, Wochenstunden und Stundenlohn (€); Monatsbrutto und Netto (Steuerklasse 4, BW) aktualisieren sich live während der Eingabe.</li><li><strong>Aufschlüsselung der Abzüge</strong> – Krankenversicherung, Rentenversicherung, Pflegeversicherung, Arbeitslosenversicherung und Lohnsteuer.</li><li><strong>Lokal und offline</strong> – Berechnung ausschließlich im Browser bzw. auf dem Gerät, keine Datenübertragung an Server; der Service Worker macht die App komplett ohne Internet nutzbar.</li><li><strong>Berechnungsgrundlage</strong> – Monatsbrutto = (Wochen × Wochenstunden × Stundenlohn) ÷ 12.</li><li><strong>Krankenversicherung:</strong> 8,1 % + 0,85 % Zusatzbeitrag</li><li><strong>Rentenversicherung:</strong> 9,3 %</li><li><strong>Pflegeversicherung:</strong> 2,3 %</li><li><strong>Arbeitslosenversicherung:</strong> 1,3 %</li><li><strong>Lohnsteuer:</strong> approximative Berechnung Steuerklasse 4 (Steuerfreibetrag 11.784 €, linearer Ansatz)</li><li><strong>Speichern und Verwalten</strong> – identische Berechnungen (gleicher Lohn + Stunden + Wochen) werden nicht doppelt gespeichert; Standard ist „neu zuerst“, gepinnte Einträge stehen immer oben.</li><li><strong>Zahlenformat</strong> – deutsche Währungs- und Zahlenformatierung (z. B. 1.234,56 €).</li><li><strong>Daten-Backup</strong> – Export aller Einträge als JSON-Datei (<code>lohnrechner_backup_DATUM.json</code>), Import einer zuvor exportierten Datei; bereits vorhandene Einträge (gleiche ID) werden übersprungen, die Auswahl „Hinzufügen" oder „Ersetzen" erfolgt per Toast-Button.</li><li><strong>Themes</strong> – Hell (Standard), Dunkel sowie das Nord-Easter-Egg (Frost-Farben, Aurora-Grün); der Theme wird dauerhaft gespeichert und wiederhergestellt.</li><li><strong>Toasts und Haptik</strong> – alle Meldungen erscheinen als Toast statt Popup (mit Fortschrittsbalken), Vibration bei Fehlern, Speichern und Löschen; Import- und Update-Toasts bleiben stehen, bis eine Entscheidung getroffen wird.</li><li><strong>Update-Hinweise</strong> – beim App-Update erscheint ein Changelog-Toast mit den Neuerungen und einem „OK"-Button.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.0.13</span><span class="date">13.10.2026</span><span class="change">Krankenversicherung: Anzeige des Zusatzbeitrags korrigiert (0,85 % statt 1,1 %), konsistent zur Berechnung</span></li><li><span class="version">1.0.12</span><span class="date">26.09.2026</span><span class="change">Splash-Icon wird in den Schutzkreis des Systems (2/3 der Icon-Box) skaliert – Inhalt ist nicht mehr beschnitten</span></li><li><span class="version">1.0.11</span><span class="date">26.09.2026</span><span class="change">Splash-Screen-Icon zeigt künftig die unveränderte Quell-PNG aus resources/; iconColor gilt nur noch für den Launcher-Hintergrund</span></li></ol><p class="more"><a href="../lnr/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../lnr/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../lnr/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../lnr/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../jmc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Jellyfin Movie Collection</span></a><a class="pager-next" href="../rot/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Rule of Three</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../lvm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Level Match</span></a><a class="pager-next" href="../lgs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Luggage Sorter</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

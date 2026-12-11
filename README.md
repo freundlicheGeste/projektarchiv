@@ -15,7 +15,7 @@ Keine Downloads, keine Werbung, keine Tracker.
 | `docs/` | erzeugte Seite: Offline-Vorschau und GitHub-Pages-Auslieferung |
 | `outputs/` | Build-Ausgabe, nicht im Repository |
 
-Die Kapitel liegen bei den Projekten selbst: Der Generator liest die Projektordner neben diesem Ordner und übernimmt `info/Beschreibung.md`, `info/Changelog.md` und `info/Versionshistorie.md`. Daraus entstehen Inhaltsverzeichnis, Kapitelseiten, Dokumentation, Versionshistorien und die Chronik.
+Die Kapitel liegen bei den Projekten selbst: Der Generator liest die Projektordner neben diesem Ordner und übernimmt `info/Beschreibung.md`, `info/Changelog.md` und `info/Versionshistorie.md`. Daraus entstehen Inhaltsverzeichnis, Kapitelseiten, Handbuch, Versionshistorien und die Chronik.
 
 ## Bauen
 
@@ -44,7 +44,7 @@ GitHub Pages liefert `docs/` aus dem Branch `main` aus.
 
 Jedes Projekt mit `info/Beschreibung.md` erscheint automatisch als Kapitel. Für ein ausgebautes Kapitel kommen im jeweiligen Projekt dazu:
 
-- `info/web/meta.json` – Thema, Status, Kurzzeile, auszublendende Abschnitte
+- `info/web/meta.json` – Plattform- oder Sprach-Badges, Status, Kurzzeile, auszublendende Abschnitte
 - `info/web/kapitel.md` – Erzähltext des Kapitels
 - `info/web/media/` – Aufmachervideo, Standbild, Screenshots
 

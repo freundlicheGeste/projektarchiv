@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stream Pilot · Das Archiv</title>
+<meta name="description" content="OBS-Aufnahme, Szenen, Marker und Countdown direkt vom Stream Deck.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/stp/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Stream Pilot</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker"><span class="kicker-project">Kapitel 89</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">TypeScript</span></span></p>
+      <h1>Stream Pilot</h1>
+      <p class="chapter-sub">Version 0.4.5 · Entstanden im Dezember 2026</p>
+    </div>
+    <span class="tile tile-large tile-icon"><img src="../assets/icons/stp.png?v=63eeb1b4" alt=""></span>
+  </header>
+  <div class="lead"><p>StreamPilot ist ein Stream-Deck-Plugin, das die Aufnahme in OBS Studio über die WebSocket-Schnittstelle steuert. Sieben Tasten decken den Aufnahmeablauf ab: starten und stoppen, pausieren, den Replay-Puffer schalten und speichern, zwischen zwei Szenen wechseln, Marker setzen und die Aufnahmelänge im Blick behalten. Marker landen als Zeile in einer Protokolldatei neben der Aufnahme oder als vollständige Kapiteldatei, die ohne Nacharbeit in eine MKV wandert. Jede Taste zeigt ihren Zustand selbst: Aufnahmezeit, Pufferzustand, Szenenname, Restzeit oder einen Fehler, wenn OBS nicht erreichbar ist. Das Plugin spricht ausschließlich OBS WebSocket in Version 5 und benötigt weder zusätzliche Programme noch eine Internetverbindung.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Aufnahme umschalten</strong> – Ein Tastendruck startet die Aufnahme in OBS Studio oder beendet sie. Der Zustand wird vor jedem Umschalten frisch bei OBS abgefragt, damit die Taste auch nach einem Neustart von OBS oder Stream Deck richtig reagiert.</li><li><strong>Aufnahmepause</strong> – Pausiert die laufende Aufnahme und setzt sie beim nächsten Druck fort. Die Taste zeigt „PAUSIERT“ in Gelb und die stehende Aufnahmezeit.</li><li><strong>Replay-Puffer</strong> – Schaltet den Replay-Puffer in OBS ein oder aus und zeigt „AKTIV“ beziehungsweise „AUS“.</li><li><strong>Replay speichern</strong> – Sichert die letzten Sekunden aus dem Replay-Puffer als Datei. Ist der Puffer ausgeschaltet, meldet die Taste das mit einem roten Signal statt still zu scheitern.</li><li><strong>Szene wechseln</strong> – Wechselt zwischen zwei im Property Inspector gewählten Szenen. Steht nur eine Szene im Feld, springt die Taste immer dorthin.</li><li><strong>Marker setzen</strong> – Schreibt beim Druck Datum, Aufnahmezeit und Markertext als Zeile in eine Protokolldatei neben der Aufnahme oder als Kapitel in eine Kapiteldatei. Der Markertext ist je Taste frei wählbar und mit Schnellwahl hinterlegt.</li><li><strong>Kapiteldatei für mkvmerge</strong> – Im Dateiformat <code>xml</code> entsteht eine vollständige Kapiteldatei mit Startkapitel, Zeitangaben in Millisekunden und Kapitelnamen. Sie lässt sich direkt mit <code>mkvpropedit</code> oder <code>mkvmerge</code> in die MKV übernehmen und ergibt dort funktionierende Kapitel.</li><li><strong>Countdown-Timer</strong> – Zählt die Länge der Aufnahme herunter, mit frei einstellbarer Dauer und Schnellwahl für 20, 30 und 40 Minuten. Standardmäßig startet er mit der Aufnahme, hält bei der Aufnahmepause an und meldet sich, sobald die eingestellte Aufnahmelänge erreicht ist. Alternativ lässt er sich auf Tastendruck starten.</li><li><strong>Laufende Aufnahmezeit</strong> – Während der Aufnahme zeigen die Aufnahme- und die Markertaste die von OBS gemeldete Dauer im Format <code>mm:ss</code>; ab einer Stunde erscheint automatisch <code>hh:mm:ss</code>.</li><li><strong>Zustandsanzeige und Fehlerhinweise</strong> – Bereit, Aufnahme, Pause, Puffer, Szene und Fehler haben eigene Tastendarstellungen. Bei fehlender Verbindung nennt die Taste die Ursache, etwa ein falsches Passwort, einen nicht erreichbaren Port oder eine Zeitüberschreitung.</li><li><strong>Verbindungstest</strong> – Der Property Inspector prüft die eingegebenen Verbindungsdaten auf Knopfdruck und meldet OBS-Version, WebSocket-Version und Antwortzeit.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.4.5</span><span class="date">10.12.2026</span><span class="change">Pause zählt als aktive Aufnahme (OBS meldet im Pausenzustand outputActive=false); Aufnahmetaste bleibt gelb auf PAUSIERT, Stoppen funktioniert auch aus der Pause.</span></li><li><span class="version">0.4.4</span><span class="date">10.12.2026</span><span class="change">Szenentaste funktioniert auch mit nur einer eingetragenen Szene und meldet kein "bereits aktiv" mehr.</span></li><li><span class="version">0.4.3</span><span class="date">09.12.2026</span><span class="change">Beim Wechsel des OBS-Rechners werden Szene, Aufnahmeordner und Version zurückgesetzt, damit keine Werte der alten Verbindung weiterverwendet werden.</span></li></ol><p class="more"><a href="../stp/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../stp/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../stp/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../zzz/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Sleep Timer</span></a><a class="pager-next" href="../spt/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Stream Pilot TP</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

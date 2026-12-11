@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#cross">Mac und Android</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Data Beam</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 52 · Mac und Android</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 17</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Swift</span><span class="badge badge-language">Kotlin</span><span class="badge badge-language">C#</span></span></p>
       <h1>Data Beam</h1>
-      <p class="chapter-sub">Mac und Android · Version 1.4.4 · seit September 2026</p>
+      <p class="chapter-sub">Version 1.4.4 · Entstanden im September 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/dbm.png?v=c719c881" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Automatische Geräteerkennung</strong> – Andere DataBeam-Geräte im Netzwerk werden automatisch per UDP-Broadcast angezeigt.</li><li><strong>TLS-Verschlüsselung</strong> – Alle HTTP-Verbindungen sind TLS-verschlüsselt. Jedes Gerät erzeugt beim Start ein selbstsigniertes Zertifikat; der SHA-256-Fingerprint wird im Discovery-Broadcast mitgesendet.</li><li><strong>Dateien &amp; Ordner senden</strong> – Wähle beliebige Dateien oder Ordner aus und sende sie per Tipp auf das Zielgerät.</li><li><strong>Drei Übertragungsmodi:</strong></li><li><strong>Bestätigung</strong> (Standard) – Empfänger muss jede Übertragung freigeben.</li><li><strong>Quick Send</strong> – Senden ohne Nachfrage beim Empfänger.</li><li><strong>PIN</strong> – Sender gibt einen 4-stelligen Code ein; Empfänger akzeptiert automatisch.</li><li><strong>Konfigurierbarer Zielordner</strong> – Standard: <code>Downloads/SND</code> (optional änderbar).</li><li><strong>Alias-Name</strong> – Optional eigener Name, der auf anderen Geräten angezeigt wird.</li><li><strong>PIN-Code</strong> – Bei App-Start wird automatisch ein zufälliger 4-stelliger PIN generiert; optional eigener Code einstellbar.</li><li><strong>Kollisionsbehandlung</strong> – Bei bestehenden Dateien: Umbenennen, Überschreiben oder Überspringen; Konfiguration als Modus oder Einzelfall-Abfrage.</li><li><strong>Konfigurierbare Ports</strong> – HTTPS- und Discovery-Port in den Einstellungen änderbar (Defaults: 48765/48766).</li><li><strong>Moderne UI</strong> – Dark-Theme mit Glasoptik-Elementen und sanften Animationen.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.4.4</span><span class="date">11.10.2026</span><span class="change">Windows/macOS: TLS-Fix – die Extended-Key-Usage-Extension des Zertifikats wurde leer erzeugt, dadurch konnte das andere Gerät keine Verbindung aufbauen (Mac→Windows schlug mit „SSL connection could not be established" fehl); EKU wird jetzt korrekt kodiert und fehlerhafte Zertifikate beim Start automatisch neu erzeugt; Fingerprint in der INI folgt automatisch dem aktuellen Zertifikat</span></li><li><span class="version">1.4.3</span><span class="date">10.10.2026</span><span class="change">Windows/macOS: Empfangsdialog erscheint jetzt immer (automatischer Tab-Wechsel); TLS 1.2; Zertifikat aus P12 statt Windows-Store; TLS-Fingerprint-Logging; alle Icons als SVG; UI: Reiter gleichmäßig, ComboBox-Akzentfarbe, ToggleSwitch ThemeFarbe, Geräte-Icons zentriert, PIN-Icon SVG; Systemvoraussetzungen in Beschreibung.md</span></li><li><span class="version">1.4.2</span><span class="date">10.10.2026</span><span class="change">Windows/macOS: Single-EXE wiederhergestellt; app.manifest mit type="win32" und 4-teiliger assemblyIdentity-Version (behebt „side by side configuration is incorrect" 0x800736B3)</span></li></ol><p class="more"><a href="../dbm/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../dbm/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dbm/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../dbm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../tpm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Tapo Monitor</span></a><a class="pager-next" href="../jlu/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Jellyfin Library Updater</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ccp/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Cut Compare</span></a><a class="pager-next" href="../dfg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Disc Forge</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tweak Bar – Handbuch · Das Archiv</title>
+<meta name="description" content="Tweak Bar: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/twb/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../twb/index.html">Tweak Bar</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Tweak Bar</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 51</p>
+      <h1>Tweak Bar</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ul><li>Menüleistensymbol (Slider-Symbol) öffnet das Popover mit den Tweak-Schaltern, „Badge entfernen“, „FRITZ!Box-Reconnect“ und dem Einstellungszugang.</li><li>Fußleiste → „Tweaks“ zeigt alle Schalter und Aktionen; Fußleiste → „Steuerung“ enthält Tastatur-Verhalten, Benachrichtigungen, Autostart, Ausnahmen beim Maximieren und „Einstellungen öffnen“.</li><li>Das Einstellungsfenster im Kit-Stil enthält Erscheinungsbild, Akzentfarbe, Popover-Maße, Kopfzeile, FRITZ!Box-Adresse und Über.</li><li>Tastatursperre per ⌘⇧⌥L umschalten.</li></ul>
+<p><strong>Prüfungen von der Kommandozeile</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Aufruf</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Aufruf"><code>TweakBar.app/Contents/MacOS/TweakBar --diagnose</code></td><td data-label="Wirkung">Zeigt den Berechtigungsstand, sucht den grünen Knopf des Fensters im Vordergrund, prüft den Treffer und führt Maximieren samt Wiederherstellen aus.</td></tr><tr><td data-label="Aufruf"><code>TweakBar.app/Contents/MacOS/TweakBar --selftest</code></td><td data-label="Wirkung">Rendert alle Oberflächen (Reiter „App“, „Einstellungen“, Übersicht, Einstellungen-Karten) und prüft, dass sie mit Inhalt gezeichnet werden.</td></tr><tr><td data-label="Aufruf"><code>TweakBar.app/Contents/MacOS/TweakBar --energy</code></td><td data-label="Wirkung">Schaltet Keep Awake ein, zeigt die Assertion in <code>pmset -g assertions</code> und schaltet danach wieder aus.</td></tr><tr><td data-label="Aufruf"><code>TweakBar.app/Contents/MacOS/TweakBar --reconnect</code></td><td data-label="Wirkung">Führt einen echten FRITZ!Box-Reconnect aus und gibt das Ergebnis samt neuer Adresse aus.</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Typ</th><th>Vorgabe</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>maximizeEnabled</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>true</code></td><td data-label="Bedeutung">Fenster-Maximieren aktiv</td></tr><tr><td data-label="Schlüssel"><code>excludedApps</code></td><td data-label="Typ">[String]</td><td data-label="Vorgabe"><code>[]</code></td><td data-label="Bedeutung">Bundle-IDs, die nicht maximiert werden</td></tr><tr><td data-label="Schlüssel"><code>capsLockDisabled</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>false</code></td><td data-label="Bedeutung">Caps-Lock-Taste wirkungslos</td></tr><tr><td data-label="Schlüssel"><code>keepAwakeEnabled</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>false</code></td><td data-label="Bedeutung">Keep Awake aktiv</td></tr><tr><td data-label="Schlüssel"><code>keepDisplayAwake</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>false</code></td><td data-label="Bedeutung">Display ebenfalls wachhalten</td></tr><tr><td data-label="Schlüssel"><code>blockAutoUpdates</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>false</code></td><td data-label="Bedeutung">Automatische macOS-Updates blockiert</td></tr><tr><td data-label="Schlüssel"><code>keyboardOverlay</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>true</code></td><td data-label="Bedeutung">Sperr-Indikator anzeigen</td></tr><tr><td data-label="Schlüssel"><code>keyboardSounds</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>true</code></td><td data-label="Bedeutung">Ton-Feedback beim Sperren</td></tr><tr><td data-label="Schlüssel"><code>keyboardHotkey</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>true</code></td><td data-label="Bedeutung">Hotkey ⌘⇧⌥L aktiv</td></tr><tr><td data-label="Schlüssel"><code>fritzHost</code></td><td data-label="Typ">String</td><td data-label="Vorgabe"><code>fritz.box</code></td><td data-label="Bedeutung">Adresse der FRITZ!Box</td></tr><tr><td data-label="Schlüssel"><code>fritzPort</code></td><td data-label="Typ">Int</td><td data-label="Vorgabe"><code>49000</code></td><td data-label="Bedeutung">Port der FRITZ!Box</td></tr><tr><td data-label="Schlüssel"><code>appearance</code></td><td data-label="Typ">String</td><td data-label="Vorgabe"><code>system</code></td><td data-label="Bedeutung"><code>system</code>, <code>light</code> oder <code>dark</code></td></tr><tr><td data-label="Schlüssel"><code>accentHex</code></td><td data-label="Typ">String</td><td data-label="Vorgabe"><code>2173ED</code></td><td data-label="Bedeutung">Akzentfarbe als Hex-Wert</td></tr><tr><td data-label="Schlüssel"><code>launchAtLogin</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>false</code></td><td data-label="Bedeutung">Start bei der Anmeldung</td></tr><tr><td data-label="Schlüssel"><code>showNotifications</code></td><td data-label="Typ">Bool</td><td data-label="Vorgabe"><code>true</code></td><td data-label="Bedeutung">Benachrichtigungen anzeigen</td></tr></tbody></table></div>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Eingabehilfen</td><td data-label="Kennung"><code>kTCCServiceAccessibility</code></td><td data-label="Wird benötigt für">Fenster verschieben/skalieren, Hotkeys verarbeiten</td><td data-label="Ohne Freigabe">Fensteraktionen funktionieren nicht</td></tr><tr><td data-label="Berechtigung">Eingabeüberwachung</td><td data-label="Kennung"><code>kTCCServiceListenEvent</code></td><td data-label="Wird benötigt für">Globale Hotkeys erkennen</td><td data-label="Ohne Freigabe">Shortcuts funktionieren nicht</td></tr><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>NSLocalNetworkUsageDescription</code></td><td data-label="Wird benötigt für">Verbindung zur FRITZ!Box im LAN</td><td data-label="Ohne Freigabe">FRITZ!-Status/Router-Aktionen nicht verfügbar</td></tr><tr><td data-label="Berechtigung">Mitteilungen</td><td data-label="Kennung"><code>UNUserNotificationCenter</code></td><td data-label="Wird benötigt für">Hinweise anzeigen</td><td data-label="Ohne Freigabe">Keine Benachrichtigungen</td></tr></tbody></table></div>
+<p>Eingabehilfen und Eingabeüberwachung fragt TweakBar beim ersten Start an; danach prüft die App alle zwei Sekunden, ob die Freigabe inzwischen erteilt wurde. „Lokales Netzwerk“ erscheint erst beim ersten Reconnect („… nach Geräten in der Nähe suchen“) und wird nur dafür gebraucht. Das Administratorpasswort wird nur für „Badge entfernen“ und das Sperren der automatischen Updates abgefragt; es wird nicht gespeichert.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Sprache: Swift 6, SwiftUI-Oberfläche, AppKit-Menüleiste.</li><li>Popover und Einstellungen folgen dem Kit aus <code>Sources/ui/kitbar/</code> (BarTheme, BarControls, BarPopover, BarHeader, BarSection, BarStatusRow, BarToggleCard, BarActionRow, BarFooter, BarAboutCard).</li><li>Build: <code>work/mac-twb/build-app.sh</code> (swiftc, Codesign „freundlicheGeste“, Fallback ad-hoc, ICNS aus <code>resources/twb_icon.png</code>).</li><li>Mindestversion: macOS 12 (Monterey), Programm ist eine Menüleisten-App (<code>LSUIElement</code>).</li><li>Das Maximieren ist eine eigene Umsetzung (AX-Hit-Test auf den Zoom-Knopf, Animation über AX-Position/-Größe auf <code>NSScreen.visibleFrame</code>). Die Idee ist angelehnt an das GPL-3.0-Projekt vorssaint; es wurde kein Code übernommen.</li></ul>
+<p><strong>Ordner</strong></p>
+<pre><code>TweakBar (twb)/
+├── info/            Beschreibung.md, Versionshistorie.md
+├── resources/       twb_icon.png (Icon-Quelle, 1024×1024)
+├── work/mac-twb/    Swift-Quellen, Info.plist, build-app.sh
+└── outputs/         TweakBar.app</code></pre>
+    <p class="back"><a href="../../twb/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

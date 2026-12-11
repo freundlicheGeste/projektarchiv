@@ -24,8 +24,8 @@ OUT = PROJECT / "outputs" / "website"
 
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni",
           "Juli", "August", "September", "Oktober", "November", "Dezember"]
-ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
-         "XI", "XII", "XIII", "XIV", "XV"]
+PLATFORM_ORDER = ["macOS", "Windows", "Android", "Web"]
+LANGUAGE_ORDER = ["Swift", "Kotlin", "C#", "Rust", "TypeScript", "HTML/CSS/JS"]
 
 DEFAULT_HIDDEN = ["Start & Bau"]
 
@@ -129,39 +129,20 @@ def detect_platforms(project):
     return platforms
 
 
-def is_gta(project, platforms):
-    if "shdn" in platforms:
-        return True
-    for path in project.glob("work/*/**/*.csproj"):
-        try:
-            text = read(path)
-        except OSError:
-            continue
-        if "ScriptHookVDotNet" in text:
-            return True
-    return False
-
-
-def classify(project, platforms, meta):
-    if meta.get("theme"):
-        return meta["theme"]
-    if is_gta(project, platforms):
-        return "gta"
-    if "rst" in platforms:
-        return "rust"
-    if {"mac", "android"} <= platforms:
-        return "cross"
-    if "mac" in platforms:
-        return "mac"
-    if "android" in platforms:
-        return "android"
-    if "gui" in platforms:
-        return "gui"
-    if platforms & {"win", "con"}:
-        return "win"
-    if "web" in platforms:
-        return "web"
-    return "other"
+def badge_labels(platforms, table, order, override=None):
+    """Expand the work-folder prefixes into labels, deduplicated and ordered."""
+    labels = []
+    if override:
+        labels = [str(label) for label in override]
+    else:
+        for prefix in sorted(platforms):
+            labels.extend(table.get(prefix, []))
+    unique = []
+    for label in labels:
+        if label not in unique:
+            unique.append(label)
+    rank = {label: index for index, label in enumerate(order)}
+    return sorted(unique, key=lambda label: (rank.get(label, len(order)), label))
 
 
 def first_sentence(text, limit=150):
@@ -258,7 +239,12 @@ def discover(config):
             title = re.sub(r"\s*\(%s\)\s*$" % re.escape(code), "", title).strip()
         history = parse_history(info / "Versionshistorie.md")
         platforms = detect_platforms(entry)
-        theme = classify(entry, platforms, meta)
+        platform_badges = badge_labels(platforms, config.get("platforms", {}),
+                                       PLATFORM_ORDER, meta.get("platforms"))
+        language_badges = badge_labels(platforms, config.get("languages", {}),
+                                       LANGUAGE_ORDER, meta.get("languages"))
+        if not platform_badges:
+            warn("%s: keine Plattform erkannt" % entry.name)
 
         version = meta.get("version") or (history[0]["version"] if history else read_version(entry))
         code_version = read_version(entry)
@@ -289,7 +275,6 @@ def discover(config):
             "dir": entry,
             "name": meta.get("name") or display_name(title or name),
             "code": meta.get("code") or code,
-            "theme": theme,
             "status": meta.get("status"),
             "tagline": meta.get("tagline") or first_sentence(intro),
             "intro": intro,
@@ -301,51 +286,34 @@ def discover(config):
             "hidden": DEFAULT_HIDDEN + list(meta.get("hideSections", [])),
             "icon": icon,
             "platforms": sorted(platforms),
+            "platform_badges": platform_badges,
+            "language_badges": language_badges,
             "meta": meta,
         })
 
     return projects
 
 
-def arrange(config, projects):
-    order = [theme["id"] for theme in config["themes"]]
-    labels = {theme["id"]: theme["label"] for theme in config["themes"]}
-    groups = {theme_id: [] for theme_id in order}
-
+def number_projects(projects):
+    """Number projects chronologically by their first entry, oldest starting at 01."""
+    dated = sorted([project for project in projects if project["first_date"]],
+                   key=lambda item: (item["first_date"], item["name"].casefold(),
+                                     item["code"]))
+    for index, project in enumerate(dated, start=1):
+        project["number"] = index
     for project in projects:
-        groups.setdefault(project["theme"], []).append(project)
+        project.setdefault("number", None)
+    return projects
 
-    for theme_id, items in groups.items():
-        items.sort(key=lambda item: (item["first_date"] or date(9999, 1, 1),
-                                     item["name"].lower()))
 
-    counter = 0
-    parts = []
-    for index, theme_id in enumerate(order):
-        items = groups.get(theme_id, [])
-        if not items:
-            continue
-        for project in items:
-            counter += 1
-            project["number"] = counter
-            project["part"] = labels[theme_id]
-        parts.append({
-            "id": theme_id,
-            "label": labels[theme_id],
-            "roman": ROMAN[index] if index < len(ROMAN) else str(index + 1),
-            "items": items,
-        })
+def order_projects(projects):
+    return sorted(projects, key=lambda item: (item["name"].casefold(), item["code"]))
 
-    leftovers = groups.get("other", [])
-    if leftovers and not any(part["id"] == "other" for part in parts):
-        for project in leftovers:
-            counter += 1
-            project["number"] = counter
-            project["part"] = labels.get("other", "Weitere")
-        parts.append({"id": "other", "label": labels.get("other", "Weitere"),
-                      "roman": ROMAN[len(parts)], "items": leftovers})
 
-    return parts, counter
+def project_kicker(project):
+    if project["number"]:
+        return "Kapitel %02d" % project["number"]
+    return "Kapitel"
 
 
 def asset_version():
@@ -452,12 +420,20 @@ def tile(project, size="normal", prefix=""):
             % (size, esc(project["code"])))
 
 
-def render_contents(config, parts, projects, prefix=""):
+def badges(labels, kind="platform"):
+    if not labels:
+        return ""
+    items = "".join('<span class="badge badge-%s">%s</span>' % (kind, esc(label))
+                    for label in labels)
+    return '<span class="badges">%s</span>' % items
+
+
+def render_contents(config, projects, prefix=""):
     out = ['<section class="cover">',
            '<p class="kicker">%s</p>' % esc(config["author"]),
            '<h1>%s</h1>' % esc(config["title"]),
            '<p class="subtitle">%s</p>' % esc(config["subtitle"]),
-           '<p class="stats"><span>%d Projekte</span></p>' % len(projects),
+           '<p class="stats"><span>%d Kapitel</span></p>' % len(projects),
            '</section>']
 
     foreword_path = WORK / "content" / "vorwort.md"
@@ -467,37 +443,44 @@ def render_contents(config, parts, projects, prefix=""):
                    % renderer.render(read(foreword_path)))
 
     out.append('<section class="contents">')
-    out.append('<div class="contents-head"><h2>Inhalt</h2>'
+    out.append('<div class="contents-head"><h2>Inhaltsverzeichnis</h2>'
+               '<div class="sort-toggle" role="group" aria-label="Sortierung">'
+               '<button type="button" data-sort="alpha" aria-pressed="true">Alphabetisch</button>'
+               '<button type="button" data-sort="chrono" aria-pressed="false">Chronologisch</button>'
+               '</div>'
                '<label class="filter"><span>Filtern</span>'
                '<input type="search" data-filter placeholder="Projekt oder Kürzel" '
-               'aria-label="Projekte filtern"></label></div>')
+               'aria-label="Projekte filtern"></label>'
+               '</div>')
     out.append('<p class="filter-empty" data-empty hidden>Kein Projekt gefunden.</p>')
 
-    for part in parts:
-        out.append('<section class="part" data-part id="%s">' % esc(part["id"]))
-        out.append('<h2 class="part-title"><span class="part-no">%s</span>'
-                   '<span class="part-label">%s</span>'
-                   '<span class="part-count">%d</span></h2>'
-                   % (part["roman"], esc(part["label"]), len(part["items"])))
-        out.append('<ol class="chapter-list">')
-        for project in part["items"]:
-            search = " ".join([project["name"], project["code"], project["tagline"],
-                               project["part"]]).lower()
-            out.append('<li class="chapter-row" data-search="%s">' % esc(search))
-            out.append('<a href="%s%s/index.html">' % (prefix, project["code"]))
-            out.append('<span class="chapter-no">%02d</span>' % project["number"])
-            out.append(tile(project, "small", prefix))
-            out.append('<span class="chapter-main"><span class="chapter-name">%s</span>'
-                       '<span class="chapter-tag">%s</span></span>'
-                       % (esc(project["name"]), esc(project["tagline"])))
-            meta_bits = []
-            if project["version"]:
-                meta_bits.append(esc(project["version"]))
-            if project["first_date"]:
-                meta_bits.append(str(project["first_date"].year))
-            out.append('<span class="chapter-meta">%s</span>' % " · ".join(meta_bits))
-            out.append('</a></li>')
-        out.append('</ol></section>')
+    out.append('<ol class="chapter-list">')
+    for project in projects:
+        number = project["number"] or 0
+        search = " ".join([project["name"], project["code"], project["tagline"],
+                           "Kapitel %02d" % number if number else ""]
+                          + project["platform_badges"] + project["language_badges"]).lower()
+        out.append('<li class="chapter-row" data-search="%s" data-name="%s" data-number="%03d">'
+                   % (esc(search), esc(project["name"]), number))
+        out.append('<a href="%s%s/index.html">' % (prefix, project["code"]))
+        out.append(tile(project, "small", prefix))
+        out.append('<span class="chapter-main"><span class="chapter-name">%s</span>'
+                   '<span class="chapter-tag">%s</span></span>'
+                   % (esc(project["name"]), esc(project["tagline"])))
+        info_bits = []
+        if project["number"]:
+            info_bits.append('<span class="chapter-number">Kapitel %02d</span>'
+                             % project["number"])
+        if project["version"]:
+            info_bits.append('<span class="chapter-version">%s</span>'
+                             % esc(project["version"]))
+        meta_bits = []
+        if info_bits:
+            meta_bits.append('<span class="chapter-info">%s</span>' % " · ".join(info_bits))
+        meta_bits.append(badges(project["platform_badges"]))
+        out.append('<span class="chapter-meta">%s</span>' % "".join(meta_bits))
+        out.append('</a></li>')
+    out.append('</ol>')
 
     out.append('</section>')
     return "\n".join(out)
@@ -508,7 +491,7 @@ def page_links(config, project, depth):
     return {
         "home": prefix + "index.html",
         "chapter": prefix + project["code"] + "/index.html",
-        "docs": prefix + project["code"] + "/funktionen/index.html",
+        "docs": prefix + project["code"] + "/handbuch/index.html",
         "changelog": prefix + project["code"] + "/changelog/index.html",
         "chronik": prefix + "chronik/index.html",
     }
@@ -545,7 +528,7 @@ def section_titles(project, hidden):
     return [title for title, _ in project["sections"] if title not in hidden]
 
 
-def chapter_page(config, project, parts, links, depth):
+def chapter_page(config, project, projects, links, depth):
     prefix = "../" * depth
     hidden = project["hidden"]
     renderer = Renderer(lambda href: resolve_link(project, links, href))
@@ -608,16 +591,15 @@ def chapter_page(config, project, parts, links, depth):
                   '<p class="more"><a href="%s">Alle Versionen ansehen</a></p></section>'
                   % ("".join(items), links["changelog"]))
 
-    meta_bits = [esc(project["part"])]
-    if project["status"]:
-        meta_bits.append(esc(project["status"]))
+    meta_bits = []
     if project["version"]:
         meta_bits.append("Version %s" % esc(project["version"]))
     if project["first_date"]:
-        meta_bits.append("seit %s %d" % (MONTHS[project["first_date"].month - 1],
-                                         project["first_date"].year))
+        meta_bits.append("Entstanden im %s %d"
+                         % (MONTHS[project["first_date"].month - 1],
+                            project["first_date"].year))
 
-    previous, following = neighbours(project, parts)
+    previous, following = neighbours(project, projects)
     pager = ['<nav class="pager" aria-label="Kapitel blättern">']
     if previous:
         pager.append('<a class="pager-prev" href="%s%s/index.html">'
@@ -634,11 +616,11 @@ def chapter_page(config, project, parts, links, depth):
     pager.append('</nav>')
 
     body = """
-<nav class="crumbs"><a href="%(home)s">Inhalt</a><span>/</span><a href="%(home)s#%(part_id)s">%(part)s</a></nav>
+<nav class="crumbs"><a href="%(home)s">Inhalt</a><span>/</span><span>%(name)s</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel %(number)02d · %(part)s</p>
+      <p class="kicker"><span class="kicker-project">%(kicker)s</span>%(badges)s</p>
       <h1>%(name)s</h1>
       <p class="chapter-sub">%(meta)s</p>
     </div>
@@ -650,16 +632,17 @@ def chapter_page(config, project, parts, links, depth):
   <div class="features">%(features)s</div>
   %(recent)s
   <nav class="chapter-links">
-    <a class="book-link" href="%(docs)s"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="%(docs)s"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="%(changelog)s"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
 %(pager)s
 """ % {
-        "home": links["home"], "part": esc(project["part"]),
-        "part_id": esc(project["theme"]),
-        "number": project["number"], "name": esc(project["name"]),
+        "home": links["home"], "kicker": esc(project_kicker(project)),
+        "name": esc(project["name"]),
         "meta": " · ".join(meta_bits), "tile": tile(project, "large", prefix),
+        "badges": badges(project["platform_badges"]) + badges(project["language_badges"],
+                                                              "language"),
         "lead": lead, "narrative": narrative, "media": media_block,
         "features": features, "recent": recent,
         "docs": links["docs"], "changelog": links["changelog"], "pager": "".join(pager),
@@ -669,13 +652,10 @@ def chapter_page(config, project, parts, links, depth):
                   page_description=project["tagline"])
 
 
-def neighbours(project, parts):
-    flat = []
-    for part in parts:
-        flat.extend(part["items"])
-    index = flat.index(project)
-    previous = flat[index - 1] if index > 0 else None
-    following = flat[index + 1] if index + 1 < len(flat) else None
+def neighbours(project, projects):
+    index = projects.index(project)
+    previous = projects[index - 1] if index > 0 else None
+    following = projects[index + 1] if index + 1 < len(projects) else None
     return previous, following
 
 
@@ -685,7 +665,7 @@ def docs_page(config, project, links, depth):
     renderer = Renderer(lambda href: resolve_link(project, links, href))
 
     sections = [(title, text) for title, text in project["sections"]
-                if title not in hidden]
+                if title not in hidden and title != "Funktionen"]
     extras = []
     controls = project["dir"] / "info" / "Tastenbelegung-und-Funktionen.md"
     if controls.is_file():
@@ -714,14 +694,14 @@ def docs_page(config, project, links, depth):
 <div class="doc-layout">
   <aside class="doc-toc">
     <p class="kicker">%(name)s</p>
-    <h2>Funktionen und Steuerung</h2>
+    <h2>Handbuch</h2>
     <ol>%(toc)s</ol>
   </aside>
   <article class="doc">
     <header class="doc-head">
-      <p class="kicker">%(part)s</p>
+      <p class="kicker">%(kicker)s</p>
       <h1>%(name)s</h1>
-      <p class="chapter-sub">Funktionen, Einstellungen, Abhängigkeiten und Steuerung</p>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
     </header>
     %(body)s
     <p class="back"><a href="%(chapter)s">← Zurück zum Kapitel</a></p>
@@ -729,12 +709,13 @@ def docs_page(config, project, links, depth):
 </div>
 """ % {
         "home": links["home"], "chapter": links["chapter"], "name": esc(project["name"]),
-        "part": esc(project["part"]), "toc": toc_html, "body": "\n".join(body_parts),
+        "kicker": esc(project_kicker(project)), "toc": toc_html,
+        "body": "\n".join(body_parts),
     }
-    return layout(config, "%s – Funktionen und Steuerung" % project["name"],
+    return layout(config, "%s – Handbuch" % project["name"],
                   body, depth, active="contents",
-                  page_path=project["code"] + "/funktionen/",
-                  page_description="%s: Funktionen, Einstellungen und Steuerung im Überblick."
+                  page_path=project["code"] + "/handbuch/",
+                  page_description="%s: Bedienung, Einstellungen und Voraussetzungen im Überblick."
                                    % project["name"])
 
 
@@ -765,7 +746,7 @@ def changelog_page(config, project, links, depth):
 <nav class="crumbs"><a href="%(home)s">Inhalt</a><span>/</span><a href="%(chapter)s">%(name)s</a></nav>
 <article class="worklog">
   <header class="doc-head">
-    <p class="kicker">%(part)s · Versionshistorie</p>
+    <p class="kicker">%(kicker)s · Versionshistorie</p>
     <h1>%(name)s</h1>
     <p class="chapter-sub">%(count)d Versionen seit %(since)s</p>
   </header>
@@ -778,7 +759,7 @@ def changelog_page(config, project, links, depth):
 </article>
 """ % {
         "home": links["home"], "chapter": links["chapter"], "name": esc(project["name"]),
-        "part": esc(project["part"]), "count": len(project["history"]),
+        "kicker": esc(project_kicker(project)), "count": len(project["history"]),
         "since": ("%s %d" % (MONTHS[project["history"][-1]["date"].month - 1],
                              project["history"][-1]["date"].year)
                   if project["history"] else "–"),
@@ -791,7 +772,7 @@ def changelog_page(config, project, links, depth):
                                    % (project["name"], len(project["history"])))
 
 
-def chronik_page(config, projects, parts, depth):
+def chronik_page(config, projects, depth):
     prefix = "../" * depth
     ordered = sorted([project for project in projects if project["first_date"]],
                      key=lambda item: item["name"].lower())
@@ -813,9 +794,10 @@ def chronik_page(config, projects, parts, depth):
             current_key = key
         out.append('<li><span class="chronik-date">%s</span>'
                    '<a href="%s%s/index.html">%s</a>'
-                   '<span class="chronik-part">%s</span></li>'
+                   '%s</li>'
                    % (project["first_date"].strftime("%d.%m.%Y"), prefix,
-                      project["code"], esc(project["name"]), esc(project["part"])))
+                      project["code"], esc(project["name"]),
+                      badges(project["language_badges"], "language")))
     out.append('</ol>')
 
     if missing:
@@ -858,10 +840,12 @@ def feed_page(config, projects):
 <link>%s</link>
 <guid isPermaLink="true">%s</guid>
 <pubDate>%s</pubDate>
-<category>%s</category>
+%s
 <description><![CDATA[<p>%s</p><p><a href="%s">Zur Versionshistorie</a></p>]]></description>
 </item>""" % (esc(project["name"]), esc(row["version"]), esc(link), esc(link),
-              format_datetime(published), esc(project["part"]),
+              format_datetime(published),
+              "\n".join("<category>%s</category>" % esc(label)
+                        for label in project["language_badges"]),
               renderer.inline(row["change"]), esc(page)))
 
     # Keep the feed file stable between builds that add no version note.
@@ -895,7 +879,7 @@ def not_found_page(config):
   <p class="subtitle">Diese Seite gibt es nicht.</p>
 </section>
 <section class="foreword">
-  <p>Der gesuchte Eintrag liegt vielleicht unter <a href="%s/">Inhalt</a>
+  <p>Der gesuchte Eintrag liegt vielleicht im <a href="%s/">Inhaltsverzeichnis</a>
   oder in der <a href="%s/chronik/">Chronik</a>.</p>
 </section>""" % (base, base)
     return layout(config, "Nicht gefunden", body, 0, page_path="404.html",
@@ -908,7 +892,7 @@ def sitemap_page(config, projects):
     for project in projects:
         code = project["code"]
         urls.append("%s/%s/" % (base, code))
-        urls.append("%s/%s/funktionen/" % (base, code))
+        urls.append("%s/%s/handbuch/" % (base, code))
         urls.append("%s/%s/changelog/" % (base, code))
     return ('<?xml version="1.0" encoding="utf-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -944,8 +928,7 @@ def copy_assets(config, projects):
 
 def main():
     config = load_config()
-    projects = discover(config)
-    parts, total = arrange(config, projects)
+    projects = order_projects(number_projects(discover(config)))
 
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -962,12 +945,12 @@ def main():
     copy_assets(config, projects)
 
     (OUT / "index.html").write_text(
-        layout(config, None, render_contents(config, parts, projects), 0, active="contents"),
+        layout(config, None, render_contents(config, projects), 0, active="contents"),
         encoding="utf-8")
 
     (OUT / "chronik").mkdir(exist_ok=True)
     (OUT / "chronik" / "index.html").write_text(
-        chronik_page(config, projects, parts, 1), encoding="utf-8")
+        chronik_page(config, projects, 1), encoding="utf-8")
 
     (OUT / "feed.xml").write_text(feed_page(config, projects), encoding="utf-8")
     (OUT / "404.html").write_text(not_found_page(config), encoding="utf-8")
@@ -976,18 +959,18 @@ def main():
 
     for project in projects:
         folder = OUT / project["code"]
-        (folder / "funktionen").mkdir(parents=True, exist_ok=True)
+        (folder / "handbuch").mkdir(parents=True, exist_ok=True)
         (folder / "changelog").mkdir(parents=True, exist_ok=True)
         links = page_links(config, project, 1)
         (folder / "index.html").write_text(
-            chapter_page(config, project, parts, links, 1), encoding="utf-8")
-        (folder / "funktionen" / "index.html").write_text(
+            chapter_page(config, project, projects, links, 1), encoding="utf-8")
+        (folder / "handbuch" / "index.html").write_text(
             docs_page(config, project, page_links(config, project, 2), 2), encoding="utf-8")
         (folder / "changelog" / "index.html").write_text(
             changelog_page(config, project, page_links(config, project, 2), 2), encoding="utf-8")
 
-    print("Kapitel: %d in %d Teilen" % (total, len(parts)))
-    print("Seiten: %d" % (2 + total * 3))
+    print("Kapitel: %d" % len(projects))
+    print("Seiten: %d" % (2 + len(projects) * 3))
     print("Medien: %s (config.json)" % ("an" if include_media else "aus"))
     if warnings:
         print("Hinweise: %d" % len(warnings))

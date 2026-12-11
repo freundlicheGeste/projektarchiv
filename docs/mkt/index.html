@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#gta">GTA V</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Menu Kit</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 80 · GTA V</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 78</span><span class="badges"><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
       <h1>Menu Kit</h1>
-      <p class="chapter-sub">GTA V · Version 0.0.6 · seit Dezember 2026</p>
+      <p class="chapter-sub">Version 0.0.6 · Entstanden im Dezember 2026</p>
     </div>
     <span class="tile tile-large"><span>mkt</span></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Gemeinsamer Hub</strong> – alle angemeldeten Mods erscheinen in einem zentralen Menü und lassen sich von dort öffnen; der Hub wird per F10 ein- und ausgeschaltet.</li><li><strong>Eigene Menüs</strong> – <code>KitMenu</code> bietet Schaltflächen, An/Aus-Schalter, Listen, Regler, Trennlinien und Untermenüs.</li><li><strong>Feature-Module</strong> – jedes Feature kann als eigene Klasse mit Aufbau, Update und Ein-/Ausschalten angelegt werden; das Menü bleibt davon getrennt.</li><li><strong>NativeUI-Fassade</strong> – <code>MenuKit.NativeUI</code> bildet die von NativeUI gewohnten Typen und Ereignisse auf LemonUI ab, sodass vorhandene Menüaufrufe weiter funktionieren.</li><li><strong>Zentrale Einstellungen</strong> – <code>MenuKit.ini</code> legt Hub-Taste, Titel, Untertitel, Beschreibung, sichtbare Zeilenzahl sowie Banner-, Headerschrift- und Trennlinienfarbe fest; fehlende Schlüssel werden ergänzt.</li><li><strong>Einheitliches Theme</strong> – der Banner zeigt einen feinen Verlauf von dunklem zu hellem Orange (diagonal von oben links nach unten rechts), die Headerschrift ist rot mit einem um zwei Pixel versetzten Schatten, Untermenü-Pfeile sind farbig und Trennlinien werden als dezente, halbtransparente Linie gezeichnet.</li><li><strong>Scrollbare Listen</strong> – Untermenüs mit mehr Einträgen als sichtbaren Zeilen scrollen automatisch; die Demo enthält dafür ein Menü mit 30 Einträgen.</li><li><strong>Ein gemeinsamer Menü-Pool</strong> – MenuKit tickt alle Menüs genau einmal pro Frame, auch wenn mehrere Mods gleichzeitig Menüs anmelden.</li><li><strong>Demo-Mod</strong> – <code>MenuKit.Demo.dll</code> zeigt alle Bedienelemente, ein Untermenü und ein scrollbares Menü mit 30 Einträgen und öffnet sein Menü per F9.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.6</span><span class="date">05.12.2026</span><span class="change">Banner-Verlauf diagonal von oben links nach unten rechts; der Verlauf wird als generierte PNG-Textur gezeichnet und ist damit glatt statt aus Bildschirmzeilen zusammengesetzt.</span></li><li><span class="version">0.0.5</span><span class="date">05.12.2026</span><span class="change">Bannerverlauf mit einem Farbstreifen pro Bildschirmzeile statt grober Bänder; Trennlinie standardmäßig transparent (SeparatorAlpha); Trennlinien werden pro Menü neu erzeugt und beim Öffnen neu berechnet; Hub-Einträge mit festen Hell-/Dunkelfarben.</span></li><li><span class="version">0.0.4</span><span class="date">05.12.2026</span><span class="change">Absturz beim Erzeugen des Banners behoben: KitBanner greift im Basis-Konstruktor noch nicht auf die Textfelder zu.</span></li></ol><p class="more"><a href="../mkt/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../mkt/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../mkt/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../mkt/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../hcc/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Hillclimb Challenge</span></a><a class="pager-next" href="../tnl/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Tunnel Lights</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../mbr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Menu Bar Reference</span></a><a class="pager-next" href="../mtj/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Meter Journal</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

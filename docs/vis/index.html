@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vehicle Info Console SD · Das Archiv</title>
+<meta name="description" content="VehicleInfoConsoleSD steuert den GTA-V-Bordcomputer VehicleInfoConsole von der Stream Deck aus.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vis/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Vehicle Info Console SD</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <div class="chapter-head-text">
+      <p class="kicker"><span class="kicker-project">Kapitel 85</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">TypeScript</span></span></p>
+      <h1>Vehicle Info Console SD</h1>
+      <p class="chapter-sub">Version 0.1.0 · Entstanden im Dezember 2026</p>
+    </div>
+    <span class="tile tile-large"><span>vis</span></span>
+  </header>
+  <div class="lead"><p>VehicleInfoConsoleSD steuert den GTA-V-Bordcomputer VehicleInfoConsole von der Stream Deck aus. Es zeigt Tankfüllstand, Fahrzeugzustand und Schmutzlevel direkt auf den Tasten und bedient die wichtigsten Funktionen der Mod, ohne dass Tastatur oder Controller in die Hand genommen werden muss. Die Oberfläche lässt sich öffnen, schließen und direkt in einem bestimmten Menü starten; Fahrzeugdienste, INI-Reload und alle Bool-Einstellungen der Fahrzeugfunktionen sind ebenfalls erreichbar. Die Verbindung läuft ausschließlich lokal zwischen Stream Deck und GTA V auf demselben Windows-Rechner.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Status-Tasten</strong> – Tank, Fahrzeugzustand und Schmutz mit Prozentwert, Balken und Warnfarben; wahlweise als Einzelwert, kombiniert oder automatisch rotierend. Ein kurzer Druck wechselt den Messwert, ein langer öffnet die Fahrzeuginformationen. Elektroautos werden als „Elektrisch“ angezeigt.</li><li><strong>GUI-Steuerung</strong> – Öffnet oder schließt die VIC-Oberfläche und zeigt den aktuellen Zustand auf der Taste.</li><li><strong>Menü-Deeplinks</strong> – Öffnet die Oberfläche mit der Standardanimation und springt direkt in eines von zwölf Menüs, etwa Fahrzeuginformationen, Ambientebeleuchtung oder Fahrzeugdienste.</li><li><strong>Dienstsuche</strong> – Setzt die Route zur nächsten Tankstelle, zum Reparatur-Service, zur Waschanlage oder zur Werkstatt; im Modus „Alle“ werden alle Standorte als Blips angezeigt. Die Entfernung aktualisiert sich während der Fahrt. Langes Drücken setzt den Dienst zurück.</li><li><strong>Dienst zurücksetzen</strong> – Löscht Route, Blips und den letzten Treffer.</li><li><strong>Fahrzeugfunktionen</strong> – Schaltet alle 19 Bool-Einstellungen der Fahrzeugfunktionen um oder setzt sie fest, darunter Parksensoren, Weggeh-Alarm, Komfortbeleuchtung, Lichtsensor, Tempomat und Start-Stop. Die Taste zeigt AN/AUS und ob der Wert fahrzeugbezogen oder global gilt.</li><li><strong>INI und Themes neu laden</strong> – Liest die Konfiguration beziehungsweise die Farbschemata neu ein.</li><li><strong>Fahrt zurücksetzen</strong> – Setzt Fahrtstrecke, Fahrtzeit und Standzeit des aktiven Fahrzeugs zurück.</li><li><strong>Ver- und Entriegeln</strong> – Steuert die Zentralverriegelung des aktiven verwalteten Fahrzeugs.</li><li><strong>Motor</strong> – Schaltet den Motor ein oder aus.</li><li><strong>Diagnose</strong> – Prüft Verbindung, Latenz, Mod-Version und API-Version und zeigt Fehlerbilder wie falschen Port, ungültiges Token oder ein pausiertes Spiel.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.0</span><span class="date">10.12.2026</span><span class="change">Umbenennung von „VIC Deck (vdk)“ auf „VehicleInfoConsoleSD (vis)“: neuer Projekt-, Arbeits- und Plugin-Ordner, neue Plugin-Kennung <code>de.freundlichegeste.vehicleinfoconsolesd</code>, Ausgabedatei <code>VehicleInfoConsoleSD.streamDeckPlugin</code>; vorhandene Tastenbelegungen müssen neu angelegt werden.</span></li><li><span class="version">0.0.4</span><span class="date">09.12.2026</span><span class="change">Seitensymbol der Aktionen größer gezeichnet (Symbol füllt die Kachel), zweite Symbolgröße nativ statt hochskaliert; Abstand zwischen den Feldern im Verbindungsbereich korrigiert.</span></li><li><span class="version">0.0.3</span><span class="date">09.12.2026</span><span class="change">Property-Inspector-Kit unter <code>src/kit</code> angelegt: Auswahlliste, Felder, Zahlenfeld und Hinweis als gemeinsame Bausteine, Kit-Farben als CSS-Variablen; Oberfläche unverändert.</span></li></ol><p class="more"><a href="../vis/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../vis/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vis/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../vic/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Vehicle Info Console</span></a><a class="pager-next" href="../vit/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Vehicle Info Console TP</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>

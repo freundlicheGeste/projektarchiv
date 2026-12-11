@@ -10,7 +10,7 @@
 <link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
 <script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
-<link rel="stylesheet" href="../assets/css/site.css?v=8d5378b7">
+<link rel="stylesheet" href="../assets/css/site.css?v=0ac8a4f1">
 </head>
 <body>
 <a class="skip-link" href="#main">Zum Inhalt</a>
@@ -28,13 +28,13 @@
 </header>
 <main id="main">
 
-<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><a href="../index.html#mac">macOS</a></nav>
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Cut Compare</span></nav>
 <article class="chapter">
   <header class="chapter-head">
     <div class="chapter-head-text">
-      <p class="kicker">Kapitel 35 · macOS</p>
+      <p class="kicker"><span class="kicker-project">Kapitel 68</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
       <h1>Cut Compare</h1>
-      <p class="chapter-sub">macOS · Version 0.0.4 · seit November 2026</p>
+      <p class="chapter-sub">Version 0.0.4 · Entstanden im November 2026</p>
     </div>
     <span class="tile tile-large tile-icon"><img src="../assets/icons/ccp.png?v=6b90ffc6" alt=""></span>
   </header>
@@ -45,11 +45,11 @@
 <ul><li><strong>Dateien und Prüfung</strong> – zwei MKV-Dateien werden über die Kopfzeile gewählt; die App liest Laufzeit, Bildrate, Bildgröße, Tonspuren, Untertitel und Kapitel per ffprobe.</li><li>Die Bildrate wird als exakter Bruch geführt (z. B. 24000/1001), damit Bildnummern und Tonabtastung exakt zusammenpassen.</li><li>Vor der Analyse entstehen zwei Vorschau-Dateien (1280×720, H.264, AAC 5.1) im Zwischenspeicher; sie beschleunigen das Blättern und Abspielen, ohne die Originaldateien zu verändern.</li><li><strong>Bildgenauer Vergleich</strong> – zwei Videofenster nebeneinander, synchron über die erkannte Zuordnung; jede Seite zeigt Timecode, Bildnummer und Quelle (Deutsch aus der Kinofassung, Englisch aus der Extended-Fassung).</li><li>Transport mit Play/Pause, einem Bild vor und zurück, einer und zehn Sekunden sowie Sprung zur vorherigen und nächsten Abweichung.</li><li>An Stellen ohne Gegenstück zeigt die Kinofassung das letzte gemeinsame Bild und kennzeichnet den Bereich als „nur Extended“.</li><li><strong>Schnittanalyse</strong> – die App vergleicht Fingerabdrücke beider Fassungen und erkennt Bereiche mit gleichem Bildoffset; an jeder Grenze wird in Originalbildrate nachgeprüft, welches Bild das letzte gemeinsame und welches das erste unterschiedliche ist.</li><li>Ergebnis sind exakte Schnittbilder, keine gerundeten Sekunden; Bereiche werden als „gemeinsam“, „nur Extended“, „nur Kinofassung“ oder „ersetzt“ geführt.</li><li>Eine Feinzuordnung vergleicht innerhalb der Unterschiedsbereiche zusätzlich ähnliche Bilder; neu geschnittene, aber inhaltlich gleiche Szenen behalten dadurch den deutschen Ton, nur die wirklich neuen Bilder bleiben englisch.</li><li>Unsichere Stellen (Überblendungen, Schwarzblenden, Abspann) werden markiert und lassen sich mit einem Bild Schritt manuell nachziehen.</li><li><strong>Marker und Timeline</strong> – Timeline der Extended-Fassung mit farbigen Bereichen, Kapitelmarken und Playhead; Zoom und Schieben sind möglich.</li><li>Englisch-Bereiche bestehen aus Start- und Endmarker, rasten auf Bildern ein und lassen sich in der Timeline oder in der Tabelle ändern; erkannte Bereiche ohne Gegenstück werden als Startmarker vorgeschlagen.</li><li>Bestehende Zeitbereiche aus einer Textdatei (Format <code>HH:MM:SS,mmm - HH:MM:SS,mmm</code>) lassen sich importieren.</li><li>Marker werden als Kapitel „Englisch n – Anfang“ und „Englisch n – Ende“ geschrieben; vorhandene Kapitel bleiben erhalten.</li><li><strong>Ton und Export</strong> – Deutsch kommt aus der Kinofassung an der zugeordneten Bildposition, Englisch aus der Extended-Fassung in den markierten Bereichen.</li><li>Pegel je Marker in dB, Vorschlag über eine Lautheitsmessung (EBU R128); ein globaler Versatz je Tonspur gleicht unterschiedliche Startpunkte aus.</li><li>Innerhalb eines Englisch-Bereichs lassen sich deutsche Bereiche zuordnen: Playhead an den Anfang der deutschen Passage setzen, die Kinofassung mit dem Versatz am rechten Bild ausrichten und den Bereich übernehmen; ein deutscher Bereich hat Vorrang vor dem Englisch-Marker, die nur englische Szene bleibt ohne Zuordnung.</li><li>Kurze Fades an den Quellwechseln verhindern Knackser, ohne die Dauer zu verändern; bei 48 kHz und 24000/1001 fps entspricht ein Bild exakt 2002 Abtastwerten, die Schnitte liegen damit auf die Abtastung genau.</li><li>Export als AC3 5.1 mit 640 kbit/s, wahlweise als Tonspur oder als komplette MKV mit Video, englischer Originaltonspur, Untertiteln und Kapiteln.</li><li>Eine Vorschau rendert den geplanten Schnitt für einen Bereich oder den ganzen Film als M4A und spielt ihn direkt ab.</li><li><strong>Projekt</strong> – eine Projektdatei speichert Dateien, erkannte Bereiche, Marker, Pegel und Versätze; sie wird automatisch gesichert und beim nächsten Start angeboten.</li><li><strong>Einstellungen</strong> – Erscheinungsbild, Akzentfarbe, Zwischenspeicher, Werkzeuge, Fenstergröße und Über-Dialog.</li></ul></div>
   <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.4</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.0.3</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.0.2</span><span class="date">04.11.2026</span><span class="change">Feinzuordnung ähnlicher Bilder in neu geschnittenen Szenen, manuelle deutsche Bereiche je Englisch-Marker, Vorschau-Dauer korrigiert</span></li></ol><p class="more"><a href="../ccp/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
-    <a class="book-link" href="../ccp/funktionen/index.html"><span>Funktionen und Steuerung</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../ccp/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../ccp/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
   </nav>
 </article>
-<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../bit/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Bitrate Budget</span></a><a class="pager-next" href="../asl/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Audio Slim</span></a></nav>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../csp/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Cursor Spot</span></a><a class="pager-next" href="../dbm/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Data Beam</span></a></nav>
 
 </main>
 <dialog class="lightbox" aria-label="Bildansicht">
@@ -58,8 +58,8 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 09.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
-<script src="../assets/js/site.js?v=8d5378b7" defer></script>
+<script src="../assets/js/site.js?v=0ac8a4f1" defer></script>
 </body>
 </html>

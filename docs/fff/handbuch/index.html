@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Filter – Handbuch · Das Archiv</title>
+<meta name="description" content="Film Filter: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fff/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=0ac8a4f1">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fff/index.html">Film Filter</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Film Filter</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 10</p>
+      <h1>Film Filter</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Datei</th><th>Architektur</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Datei"><code>FilmFilter</code></td><td data-label="Architektur">arm64</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Datei"><code>FilmFilter.exe</code></td><td data-label="Architektur">x64</td></tr></tbody></table></div>
+<p>Beide werden framework-dependent gebaut (.NET 8 Runtime muss installiert sein).</p>
+<h2 id="bedienung">Bedienung</h2>
+<p><strong>Kommandozeile</strong></p>
+<p>Statt des Menüs lässt sich die App auch direkt ansprechen:</p>
+<pre><code>FilmFilter filter   # Filterung ausführen (entspricht Option 1)
+FilmFilter config   # Konfiguration anzeigen (entspricht Option 2)
+FilmFilter ini      # INI-Datei öffnen (entspricht Option 3)</code></pre>
+<p>Unbekannte Argumente werden als kurze Verwendungshilfe ausgegeben. Bei <code>filter</code> wird die Quelle vor dem Scan geprüft; die Ausgabe eignet sich für Pipes und Skripte.</p>
+<ol><li>App starten → INI wird automatisch generiert</li><li>INI öffnen (Option 3) und <code>SourceFolder</code> anpassen</li><li>Optional: Weitere Suffixe in <code>ExcludeSuffixes</code> ergänzen</li><li>Option 1 ausführen</li><li>Ergebnis in <code>outputs/yyyy-MM-dd_HH-mm-ss_movies.txt</code> prüfen (beim Start aus dem <code>outputs/</code>-Ordner; andernfalls neben der ausführbaren Datei)</li></ol>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Beim ersten Start wird automatisch eine <code>FilmFilter.ini</code> im App-Verzeichnis erstellt. Fehlende Schlüssel werden bei jedem Start automatisch nachgetragen – vorhandene Zeilen und eigene Notizen in der INI bleiben erhalten.</p>
+<p>Ist die NAS-Freigabe unter macOS nicht eingehängt, hängt die App sie vor dem Scan automatisch ein (<code>smb://&lt;NasHost&gt;/&lt;Freigabe&gt;</code>, Freigabename aus dem Quellpfad, Wartezeit 15 × 500 ms); die Zugangsdaten liefert der macOS-Keychain. Unter Windows wird der UNC-Pfad direkt verwendet.</p>
+<p>So verhält sich die Prüfung im Detail:</p>
+<div class="table-wrap"><table><thead><tr><th>Zustand</th><th>Verhalten</th></tr></thead><tbody><tr><td data-label="Zustand"><code>SourceFolder</code> erreichbar</td><td data-label="Verhalten">kein Mount-Versuch, Scan startet sofort</td></tr><tr><td data-label="Zustand">Freigabe eingehängt, Ordner fehlt</td><td data-label="Verhalten"><strong>kein</strong> Mount-Versuch – Meldung mit den vorhandenen Einträgen der Freigabe-Wurzel, damit <code>SourceFolder</code> in der INI korrigiert werden kann</td></tr><tr><td data-label="Zustand">Freigabe nicht eingehängt, <code>AutoMount=true</code></td><td data-label="Verhalten">Mount mit kodierter URL (<code>#</code> wird als <code>%23</code> übertragen, damit der Finder <strong>direkt</strong> in die Freigabe verbindet und kein Auswahlfenster erscheint), danach Nachprüfung</td></tr><tr><td data-label="Zustand">Freigabe nicht eingehängt, <code>AutoMount=false</code></td><td data-label="Verhalten">kein Mount-Versuch – klarer Hinweis auf den fehlenden Pfad</td></tr></tbody></table></div>
+<p>Während des Wartens erscheint der Fortschritt (<code>Warte auf Einhängen… 4/15</code>).</p>
+<p>Die Prüfung des Quellpfades erfolgt erst, wenn <strong>Option 1</strong> (bzw. das Argument <code>filter</code>) gestartet wird. Das Menü bleibt damit auch dann nutzbar, wenn die Quelle nicht erreichbar ist – so lässt sich die INI über Option 3 jederzeit korrigieren.</p>
+<h3 id="abschnitt-general">Abschnitt [General]</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Standard (macOS)</th><th>Standard (Windows)</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Parameter"><code>SourceFolder</code></td><td data-label="Standard (macOS)"><code>/Volumes/#MEDIEN/Filme</code></td><td data-label="Standard (Windows)"><code>\\192.168.178.110\#medien\Filme</code></td><td data-label="Beschreibung">NAS-Quellverzeichnis</td></tr><tr><td data-label="Parameter"><code>NasHost</code></td><td data-label="Standard (macOS)"><code>192.168.178.110</code></td><td data-label="Standard (Windows)"><code>192.168.178.110</code></td><td data-label="Beschreibung">NAS-Host für den automatischen Mount unter macOS</td></tr><tr><td data-label="Parameter"><code>AutoMount</code></td><td data-label="Standard (macOS)"><code>true</code></td><td data-label="Standard (Windows)"><code>true</code></td><td data-label="Beschreibung">NAS-Freigabe vor dem Scan automatisch einhängen (macOS)</td></tr></tbody></table></div>
+<h3 id="abschnitt-filter">Abschnitt [Filter]</h3>
+<div class="table-wrap"><table><thead><tr><th>Parameter</th><th>Standard</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Parameter"><code>ExcludeSuffixes</code></td><td data-label="Standard"><code>BluRay].mkv</code></td><td data-label="Beschreibung">Suffixe die ignoriert werden (kommagetrennt); ein leerer Wert deaktiviert den Ausschluss</td></tr><tr><td data-label="Parameter"><code>WriteExcludedToReport</code></td><td data-label="Standard"><code>true</code></td><td data-label="Beschreibung">Ausgeschlossene Filme in der Ergebnis-Datei speichern</td></tr></tbody></table></div>
+<p><strong>Suffix-Beispiele</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Suffix</th><th>Wird ausgefiltert</th><th>Beispiel</th></tr></thead><tbody><tr><td data-label="Suffix"><code>BluRay].mkv</code></td><td data-label="Wird ausgefiltert">BluRay-Release-Gruppen</td><td data-label="Beispiel"><code>Film BluRay].mkv</code></td></tr><tr><td data-label="Suffix"><code>REMUX].mkv</code></td><td data-label="Wird ausgefiltert">REMUX-Uploads</td><td data-label="Beispiel"><code>Film REMUX].mkv</code></td></tr><tr><td data-label="Suffix"><code>DUBB].mkv</code></td><td data-label="Wird ausgefiltert">Dubbed-Versionen</td><td data-label="Beispiel"><code>Film DUBB].mkv</code></td></tr></tbody></table></div>
+<p>Mehrere Suffixe werden kommagetrennt angegeben:</p>
+<pre><code>ExcludeSuffixes=BluRay].mkv,REMUX].mkv,DUBB].mkv</code></pre>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<p>Die Ergebnis-Datei enthält:</p>
+<ol><li><strong>Header</strong>: Datum, Quelle, ggf. Warnung bei leerem Ergebnis</li><li><strong>Statistik</strong>: Gesamt, Ausgefiltert, Ergebnis, Fehler, Übersprungene Verzeichnisse/Dateien, Dauer</li><li><strong>Ausgeschlossene Suffixe</strong>: Liste der konfigurierten Suffixe</li><li><strong>Ausgeschlossene Filme</strong> (optional): Alle Dateien die gefiltert wurden</li><li><strong>Ergebnis</strong>: Verbleibende Filme, die nicht ausgefiltert wurden (sortiert)</li></ol>
+<p>Beispiel-Header:</p>
+<pre><code>Film Filter Ergebnis
+===============================================
+Datum: 2026-09-19 19:08:32
+Quelle: /Volumes/#MEDIEN/Filme
+
+Statistik
+-----------------------------------------------
+Gesamt: 1353
+Ausgefiltert: 87
+Ergebnis: 1266
+Fehler: 0
+Übersprungen (nicht lesbar): 0 Verzeichnisse, 0 Dateien
+Dauer: 00:02:15</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Berechtigungsfehler</strong> – Verzeichnisse und Dateien die nicht gelesen werden können, werden übersprungen und in <code>Übersprungen (nicht lesbar)</code> mitgezählt</li><li><strong>IOException</strong> – Beschädigte oder nicht erreichbare Pfade werden gezählt und übersprungen (bricht den Gesamtlauf nicht ab)</li><li><strong>Leeres Ergebnis</strong> – Wird kein einziger Film gefunden, kennzeichnet der Bericht das mit einer WARNUNG-Zeile und die Konsole meldet „ACHTUNG: keine Filme gefunden" statt „Filterung abgeschlossen"</li><li><strong>Fehlende Quelle</strong> – Ist der Pfad vor dem Scan nicht erreichbar (bzw. nicht eingehängt), gibt es keinen Bericht, sondern eine klare Meldung mit Hinweis auf Option 3</li><li><strong>Fortschrittsanzeige</strong> – Der Fortschritt (geprüfte Verzeichnisse, Dateien und Filme sowie Laufzeit) wird zeitbasiert aktualisiert – am Terminal alle 200 ms, bei umgeleiteter Ausgabe alle 2000 ms als volle Zeile (damit Protokolle sauber bleiben)</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelldatei <code>resources/fff_icon.png</code> stellt das Icon der App (u. a. für die Projektübersicht im ApkManager). <code>build-app.sh</code> erzeugt daraus automatisch <code>work/con-fff/fff_icon.ico</code> (6 Größen, 16–256 px) – nur wenn die PNG neuer als die ICO ist. Die Windows-Binary verwendet diese ICO über <code>ApplicationIcon</code> im Projekt.</p>
+    <p class="back"><a href="../../fff/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=0ac8a4f1" defer></script>
+</body>
+</html>
