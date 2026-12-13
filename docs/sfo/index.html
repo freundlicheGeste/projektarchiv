@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart File Organizer · Das Archiv</title>
+<meta name="description" content="SmartFileOrganizer ist ein Dateiorganisator für große, gewachsene Bestände auf einem NAS.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/sfo/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Smart File Organizer</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 94</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/sfo.png?v=a1e9f4e6" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Smart File Organizer</h1>
+        <p class="chapter-sub">Version 0.2.0 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>SmartFileOrganizer ist ein Dateiorganisator für große, gewachsene Bestände auf einem NAS. Er liest entweder ein vorhandenes Text-Inventar oder scannt einen Ordner direkt, legt den Bestand in einer lokalen SQLite-Datenbank ab und wertet ihn gegen ein offenes Regelwerk aus. Das Regelwerk beschreibt, welche Dateien und Ordner als Ballast gelten und wie der übrige Bestand in Kategorien wie Software, Quellcode, Dokumente oder Sicherungen fällt. Bereinigungen laufen ausschließlich über eine Quarantäne auf demselben Volume: Jeder Schritt wird vor dem Verschieben protokolliert und lässt sich als ganzer Stapel wieder zurückholen, gelöscht wird nichts. Eine dreistufige Duplikatsuche findet exakt gleiche Dateien, ohne den NAS-Bestand unnötig zu lesen, und schlägt pro Gruppe ein Original vor. Regeln liegen als lesbare JSON-Datei neben der Datenbank und lassen sich im Fenster oder in einem Editor erweitern, ohne den Code anzufassen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Inventar importieren</strong> – liest das Text-Inventar eines NAS-Ordners (Zeilen mit <code>[DATEI]</code>, <code>[ORDNER]</code> und <code>[SYMLINK]</code>) in Sekunden in den lokalen Katalog.</li><li><strong>Ordner scannen</strong> – durchsucht einen gewählten Ordner direkt, mit Fortschritt, Abbruch und Fehlerprotokoll; bereits gelesene Einträge bleiben bei Abbruch erhalten.</li><li><strong>Mehrere Datenquellen</strong> – Inventar und Scan bleiben getrennt, lassen sich in der Übersicht umschalten und einzeln wieder entfernen; jede Quelle hat eigene Zahlen.</li><li><strong>Übersicht</strong> – Datei- und Ordnerzahl, Gesamtgröße, bereinigbare Menge, größte Dateitypen und größte Ordner auf einen Blick.</li><li><strong>Index und Suche</strong> – Suche nach Name oder Pfad, Endungsfilter, Sortierung nach Größe, Name, Datum oder Pfad, nur Dateien oder auch Ordner.</li><li><strong>Regelwerk als JSON</strong> – Bereinigungsregeln und Kategorieregeln mit Mustern, Zielen (<code>files</code>, <code>dirs</code>, <code>both</code>), Risiko (<code>safe</code>, <code>caution</code>, <code>review</code>) und Notiz.</li><li><strong>Regeln direkt bearbeiten</strong> – Schalter pro Regel wirken sofort; das JSON lässt sich im Fenster bearbeiten, wird bei jeder Eingabe geprüft und mit „Speichern und prüfen“ übernommen. Die vorherige Fassung bleibt als <code>rules.json.bak</code> erhalten.</li><li><strong>Bereinigungsvorschau</strong> – Treffer werden nach Regel gruppiert, mit Anzahl, rekursiver Ordnergröße und Risikostufe; geschützte Pfade werden übersprungen.</li><li><strong>Quarantäne</strong> – ausgewählte Gruppen wandern per Umbenennen in <code>.sfo-quarantine</code> auf demselben Volume; auf großen Ordnern ist das ein einzelner, schneller Move.</li><li><strong>Aktionsjournal</strong> – jeder Stapel wird vor dem ersten Move angelegt, jede Datei bekommt einen Eintrag mit Quelle, Ziel und Zustand; ein Stapel lässt sich im Journal vollständig zurückholen.</li><li><strong>Sicherheitsprüfungen</strong> – vor jedem Move werden Existenz, Dateigröße und Änderungszeit gegen den Index geprüft; belegte Ziele werden nicht überschrieben, Symlinks und geschützte Pfade bleiben unangetastet.</li><li><strong>Rückholung</strong> – der Rollback läuft in umgekehrter Reihenfolge, stellt den Index mit allen Nachfahren wieder her und räumt leere Quarantäne-Ordner auf.</li><li><strong>Duplikatsuche</strong> – gruppiert zuerst nach Größe, berechnet dann einen Teilhash aus Anfang und Ende und bestätigt Kandidaten mit SHA-256 über den ganzen Inhalt. Dateien mit einzigartiger Größe werden nie geöffnet.</li><li><strong>Hash-Cache</strong> – Teil- und Vollhashes liegen in der Datenbank und werden nur neu berechnet, wenn Größe oder Änderungszeit abweichen; der Cache übersteht auch einen erneuten Scan derselben Datenquelle.</li><li><strong>Mindestgröße</strong> – standardmäßig werden nur Dateien ab 64 KB geprüft, um auf dem NAS nicht zehntausende winzige Dateien zu öffnen; umschaltbar auf 1 MB oder alle Größen.</li><li><strong>Originalvorschlag</strong> – pro Gruppe bleibt die älteste sichtbare Datei mit dem kürzesten Pfad unangetastet; die übrigen Kopien sind vorausgewählt.</li><li><strong>Duplikate in Quarantäne</strong> – die Auswahl läuft durch denselben Safety-Layer wie die Regelbereinigung, mit Journal und Rückholung.</li><li><strong>Kategorien</strong> – die übrigen Dateien werden nach Endung und Name in Kategorien einsortiert und mit Anzahl und Größe ausgewiesen.</li><li><strong>Berichte</strong> – ausgewählte Gruppen als CSV (deutsches Trennzeichen <code>;</code>, UTF-8 mit BOM für Excel) oder als Markdown-Bericht exportieren.</li><li><strong>Einstellungen</strong> – Erscheinungsbild (System, Hell, Dunkel), acht Akzentfarben plus eigene Hex-Farbe, Datenbank- und Regelpfad, versteckte Dateien, Index leeren.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.0</span><span class="date">13.12.2026</span><span class="change">Duplikaterkennung über Größe, Teilhash und SHA-256 mit dauerhaftem Hash-Cache und Quarantäne der überzähligen Kopien</span></li><li><span class="version">0.1.0</span><span class="date">13.12.2026</span><span class="change">Quarantäne mit Aktionsjournal und Rückholung pro Stapel, Sicherheitsprüfungen vor jedem Verschieben</span></li><li><span class="version">0.0.1</span><span class="date">13.12.2026</span><span class="change">Erstversion: Inventar-Import, NAS-Scan, Regelwerk (JSON) und Bereinigungsvorschau</span></li></ol><p class="more"><a href="../sfo/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../sfo/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../sfo/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../zzz/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Sleep Timer</span></a><a class="pager-next" href="../stp/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Stream Pilot</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 13.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -7,491 +7,495 @@
 <language>de</language>
 <generator>Das Archiv</generator>
 <ttl>1440</ttl>
-<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 12:23:56 +0000</lastBuildDate>
 <atom:link href="https://freundlichegeste.github.io/projektarchiv/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Projektarchiv 0.0.15</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.15</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.15</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<title>Projektarchiv 0.0.16</title>
+<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.16</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.16</guid>
+<pubDate>Sun, 13 Dec 2026 12:23:56 +0000</pubDate>
 <category>HTML/CSS/JS</category>
-<description><![CDATA[<p>App-Icon im Kapitelkopf kleiner, sodass es nicht höher als Name und Untertitel reicht; der Inhaltsfilter steht auf derselben Höhe wie der Sortierumschalter (mobil weiterhin darunter).</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Feed-Einträge tragen die Uhrzeit, zu der die Versionshistorie zuletzt geschrieben wurde, statt eines festen Zeitstempels um Mitternacht; damit ordnen Reader die neueste Notiz zeitlich richtig ein und neue Einträge erscheinen oben.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Projektarchiv 0.0.14</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.14</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.14</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Sortierumschalter wieder linksbündig unter dem Inhaltsverzeichnis; auf der Kapitelseite beginnt die Kapitelzeile durchgehend über dem Icon, das Icon steht mit seiner Oberkante bündig zum App-Namen und reicht neben Name und Untertitel.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.13</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.13</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.13</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Abstände zwischen Zähler, Vorwort und Inhaltsverzeichnis um etwa eine Zeile verringert; der Zähler heißt „92 Kapitel“ und trägt links und rechts einen Trenner; das Inhaltsverzeichnis ist auf Lesebreite begrenzt; der Sortierumschalter steht mittig über der Liste, auf schmalen Geräten direkt unter der Überschrift.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.12</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.12</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.12</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Zurück zur Buchsprache: Kapitelkopf, Blätterlinks und Rückwege sprechen wieder von Kapiteln („Kapitel 01“); der Inhalt heißt Inhaltsverzeichnis, nennt die Kapitelnummer dezent vor der Version und lässt sich per Umschalter alphabetisch oder chronologisch sortieren; das Vorwort erklärt die Nummerierung, die Beschreibung nutzt Kapitel und Projekt getrennt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.11</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.11</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.11</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Im Inhalt steht die Version rechtsbündig über dem letzten Plattform-Badge; Handbuch und Versionshistorie verlinken zurück mit „Zurück zum Projekt“; die Build-Ausgabe nennt „Projekte“ statt „Kapitel“.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.10</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.10</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.10</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Kapitelseite zeigt im Kopf statt des Kürzels die chronologische Nummer als „Projekt 01“ (ältestes Projekt zuerst) mit den Plattform- und Sprach-Badges direkt daneben; darunter nur noch Version und „Entstanden im …“ ohne Alpha-/Beta-Status; Blätterlinks heißen „Voriges Projekt“ und „Nächstes Projekt“; im Inhalt steht die Version über den Plattform-Badges.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Rule of Three 0.2.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.1</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>Kotlin</category>
-<description><![CDATA[<p>Android: „Einheit/Wert" in derselben Größe wie „Gegeben"/„Gesucht", „Berechnung:" doppelt so groß</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rot/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Rule of Three 0.2.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.0</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.0</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>Kotlin</category>
-<description><![CDATA[<p>Android: Überschrift „Einheit/Wert" über den beiden Spaltenfeldern, grauer mittiger Hinweis „Berechnung:" vor „Gegeben", mehr Abstand zwischen Einheitenfeldern und Wertzeile</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rot/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Savegame Backup Manager SD 2.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/sbs/changelog/#v2.0.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/sbs/changelog/#v2.0.1</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Projekt von SavegameBackup Deck (sbd) in SavegameBackupManagerSD (sbs) umbenannt, Plugin-Kennung auf de.freundlichegeste.savegamebackupsd gestellt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/sbs/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Projektarchiv 0.0.9</title>
-<link>https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.9</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/arc/changelog/#v0.0.9</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>HTML/CSS/JS</category>
-<description><![CDATA[<p>Inhalt als eine alphabetische Liste: keine Teile und keine Kapitelnummern mehr, stattdessen je Zeile die Version und Plattform-Badges; die Chronik zeigt Sprach-Badges (Swift, Kotlin, C#, Rust, TypeScript, HTML/CSS/JS); die Dokumentationsseite heißt Handbuch und lässt den Abschnitt Funktionen weg, der bereits im Kapitel steht.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/arc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot 0.4.5</title>
-<link>https://freundlichegeste.github.io/projektarchiv/stp/changelog/#v0.4.5</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/stp/changelog/#v0.4.5</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Pause zählt als aktive Aufnahme (OBS meldet im Pausenzustand outputActive=false); Aufnahmetaste bleibt gelb auf PAUSIERT, Stoppen funktioniert auch aus der Pause.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/stp/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot 0.4.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/stp/changelog/#v0.4.4</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/stp/changelog/#v0.4.4</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Szenentaste funktioniert auch mit nur einer eingetragenen Szene und meldet kein "bereits aktiv" mehr.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/stp/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.4.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.4.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.4.1</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Pause wird als aktive Aufnahme behandelt (OBS meldet im Pausenzustand outputActive=false), damit Aufnahmetaste, Text und Timer korrekt bleiben.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.4.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.4.0</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.4.0</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Seite im Stil des Stream-Deck-Plugins: Aufnahme rot, Pause gelb, Puffer gruen, OBS gruen/rot, Timer gelb und bei Ablauf rot/gelb blinkend; neue Zustaende Aufnahmezustand, Aufnahmetext und Timer-Blinken.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.3.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.2</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.2</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Plugin-Events für Aufnahme, Pause, Puffer, Verbindung und Fehler ergänzt (valueStateId), damit die Zustände im Event-Menü auswählbar sind.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.3.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.1</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Schaltzustände heißen jetzt isConnected, isRecording, isPaused und isReplay und liefern true/false für Button-Events.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.3.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.0</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.3.0</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Farbige Tasten: fünf Farbzustände (Aufnahme, Pause, Puffer, Timer, OBS-Status) und passende Farbwechsel auf der Seite.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.2.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.2.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.2.1</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Seite zeigt die Werte auch auf dem Gerät: Buttons mit Zuständen tragen jetzt das Auto-Update-Event von Touch Portal.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Stream Pilot TP 0.2.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.2.0</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spt/changelog/#v0.2.0</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Fertige Touch-Portal-Seite mit zwölf Buttons und Live-Zuständen; Szenenaktion funktioniert auch mit nur einer eingetragenen Szene.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spt/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console 0.41.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vic/changelog/#v0.41.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/vic/changelog/#v0.41.1</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>C#</category>
-<description><![CDATA[<p>Verweise auf das Stream-Deck-Plugin auf den neuen Namen VehicleInfoConsoleSD und die neue Installationsdatei <code>VehicleInfoConsoleSD.streamDeckPlugin</code> umgestellt.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vic/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console SD 0.1.0</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vis/changelog/#v0.1.0</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/vis/changelog/#v0.1.0</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Umbenennung von „VIC Deck (vdk)“ auf „VehicleInfoConsoleSD (vis)“: neuer Projekt-, Arbeits- und Plugin-Ordner, neue Plugin-Kennung <code>de.freundlichegeste.vehicleinfoconsolesd</code>, Ausgabedatei <code>VehicleInfoConsoleSD.streamDeckPlugin</code>; vorhandene Tastenbelegungen müssen neu angelegt werden.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vis/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console TP 0.0.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vit/changelog/#v0.0.2</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/vit/changelog/#v0.0.2</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Plugin-Kennung auf <code>de.freundlichegeste.vehicleinfoconsoletp</code> korrigiert; die bisherige Kennung trug ein überzähliges „s“ aus dem Stream-Deck-Kürzel.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vit/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Vehicle Info Console TP 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/vit/changelog/#v0.0.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/vit/changelog/#v0.0.1</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>TypeScript</category>
-<description><![CDATA[<p>Erstversion: elf Aktionen für Status, GUI, zwölf Menü-Deeplinks, Dienstsuche, alle 19 Fahrzeugfunktionen, Ver- und Entriegeln, Motor, INI- und Theme-Reload, Fahrt zurücksetzen und Diagnose; 32 Zustände inklusive aller Fahrzeugfunktionen sowie fertige Touch-Portal-Seite mit 48 Tasten.</p><p><a href="https://freundlichegeste.github.io/projektarchiv/vit/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>ADB Devices 1.7.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/adb/changelog/#v1.7.3</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/adb/changelog/#v1.7.3</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/adb/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>App Manager 2.4.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/apm/changelog/#v2.4.2</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/apm/changelog/#v2.4.2</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/apm/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>App Mirror 0.8.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/amr/changelog/#v0.8.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/amr/changelog/#v0.8.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/amr/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Audio Slim 0.1.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/asl/changelog/#v0.1.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/asl/changelog/#v0.1.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/asl/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Bar Stats 0.4.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/bst/changelog/#v0.4.2</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/bst/changelog/#v0.4.2</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/bst/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Bitrate Budget 0.0.5</title>
-<link>https://freundlichegeste.github.io/projektarchiv/bit/changelog/#v0.0.5</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/bit/changelog/#v0.0.5</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/bit/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Blu Ray Builder 0.8.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/brb/changelog/#v0.8.4</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/brb/changelog/#v0.8.4</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/brb/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Caps Key 1.6.2</title>
-<link>https://freundlichegeste.github.io/projektarchiv/cpk/changelog/#v1.6.2</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/cpk/changelog/#v1.6.2</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/cpk/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Chiffre 0.0.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v0.0.4</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v0.0.4</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<category>Kotlin</category>
-<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pwd/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Cursor Spot 1.4.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/csp/changelog/#v1.4.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/csp/changelog/#v1.4.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/csp/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Cut Compare 0.0.4</title>
-<link>https://freundlichegeste.github.io/projektarchiv/ccp/changelog/#v0.0.4</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ccp/changelog/#v0.0.4</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ccp/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Disc Forge 0.3.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/dfg/changelog/#v0.3.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dfg/changelog/#v0.3.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dfg/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Disc Slim 0.1.8</title>
-<link>https://freundlichegeste.github.io/projektarchiv/dsl/changelog/#v0.1.8</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dsl/changelog/#v0.1.8</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dsl/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Discord to Obsidian 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/dto/changelog/#v0.0.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dto/changelog/#v0.0.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>C#</category>
-<description><![CDATA[<p>Erstversion: Discord-HTML-Exporte zu Obsidian-Markdown mit YAML-Kopf, Tagesgliederung, Formatierungen, Links, Erwähnungen und Anhängen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dto/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Film Budget 0.0.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/fbg/changelog/#v0.0.3</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fbg/changelog/#v0.0.3</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fbg/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Film Forge 0.23.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/ffg/changelog/#v0.23.3</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ffg/changelog/#v0.23.3</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ffg/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Film Index 0.3.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/fid/changelog/#v0.3.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fid/changelog/#v0.3.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fid/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Folder Backup Manager 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/fbm/changelog/#v0.0.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fbm/changelog/#v0.0.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<title>Folder Sync 0.4.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.4.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.4.0</guid>
+<pubDate>Sun, 13 Dec 2026 12:21:49 +0000</pubDate>
 <category>Rust</category>
-<description><![CDATA[<p>Erstversion: manuelle Sicherung, Intervall, Änderungsprüfung, Protokoll</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fbm/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Kopieren auf Netzlaufwerken repariert: Das Sichern nutzt <code>fsync</code> statt <code>F_FULLFSYNC</code> und übergeht nicht unterstützte Sperren, statt jede Datei zu verwerfen; Fehler werden nach Ursache gruppiert mit Anzahl und Beispielpfaden angezeigt, übertragene Bytes zählen nur bei übernommenen Dateien; Papierkorb ersetzt durch einen Quarantäne-Ordner je Ordnerpaar mit Zeitstempel-Stapel und <code>manifest.json</code>; Ordnerpaare als JSON exportierbar und importierbar (Dialog und Befehlszeile)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Heat Cost 0.5.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/htc/changelog/#v0.5.7</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/htc/changelog/#v0.5.7</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/htc/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>JDownloader Setup 0.2.9</title>
-<link>https://freundlichegeste.github.io/projektarchiv/jds/changelog/#v0.2.9</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/jds/changelog/#v0.2.9</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jds/changelog/">Zur Versionshistorie</a></p>]]></description>
-</item>
-<item>
-<title>Jellyfin Library Updater 0.3.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/jlu/changelog/#v0.3.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/jlu/changelog/#v0.3.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<category>Kotlin</category>
+<title>Smart File Organizer 0.2.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.2.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.2.0</guid>
+<pubDate>Sun, 13 Dec 2026 11:37:45 +0000</pubDate>
 <category>C#</category>
-<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jlu/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Duplikaterkennung über Größe, Teilhash und SHA-256 mit dauerhaftem Hash-Cache und Quarantäne der überzähligen Kopien</p><p><a href="https://freundlichegeste.github.io/projektarchiv/sfo/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Jellyfin Uploader 0.0.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/jup/changelog/#v0.0.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/jup/changelog/#v0.0.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<title>Smart File Organizer 0.1.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.1.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.1.0</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>C#</category>
+<description><![CDATA[<p>Quarantäne mit Aktionsjournal und Rückholung pro Stapel, Sicherheitsprüfungen vor jedem Verschieben</p><p><a href="https://freundlichegeste.github.io/projektarchiv/sfo/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Smart File Organizer 0.0.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.0.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/sfo/changelog/#v0.0.1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<category>C#</category>
+<description><![CDATA[<p>Erstversion: Inventar-Import, NAS-Scan, Regelwerk (JSON) und Bereinigungsvorschau</p><p><a href="https://freundlichegeste.github.io/projektarchiv/sfo/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.16</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.16</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.16</guid>
+<pubDate>Sat, 12 Dec 2026 19:57:48 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Programmatische Fenstergröße (Vorgabe, Enter, „Setzen“) wird erst im nächsten Durchlauf gesetzt, damit die Oberfläche nach dem Verkleinern nicht mehr abgeschnitten wird</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Rust UI Reference 0.3.21</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rui/changelog/#v0.3.21</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rui/changelog/#v0.3.21</guid>
+<pubDate>Sat, 12 Dec 2026 19:57:48 +0000</pubDate>
 <category>Rust</category>
-<description><![CDATA[<p>Erstversion: Profile, Umbenennen, Kopieren, NAS-Ausweichpfad, Jellyfin-Refresh</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jup/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Kopfzeilensymbol an die Mac-App angeglichen: drei Rechtecke (zwei links gestapelt, ein hohes rechts) im Format 33 × 22 pt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rui/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Keep Awake 1.7.5</title>
-<link>https://freundlichegeste.github.io/projektarchiv/kaw/changelog/#v1.7.5</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/kaw/changelog/#v1.7.5</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kaw/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.8</guid>
+<pubDate>Sat, 12 Dec 2026 13:37:11 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Editor-Schaltflächen stehen rechtsbündig mit festen Breiten wie in der Referenz</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Key Forge 0.3.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/kfg/changelog/#v0.3.7</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/kfg/changelog/#v0.3.7</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kfg/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Ini Studio 0.8.16</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.16</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.16</guid>
+<pubDate>Sat, 12 Dec 2026 13:35:43 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Abschnittsliste endet mit Abstand über dem <code>Neuer Abschnitt</code>-Button; Scrollbalken berührt den Button nicht mehr, Fußleisten-Abstand bleibt fest</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Keyboard Lock 1.5.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/kbl/changelog/#v1.5.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/kbl/changelog/#v1.5.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kbl/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.7</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.7</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Kopfzeilen-Schaltflächen rechts zusammengeführt und Formularzeilen mit fester Beschriftungsspalte ausgerichtet</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Lan Waker 0.3.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/lwk/changelog/#v0.3.3</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/lwk/changelog/#v0.3.3</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<category>Kotlin</category>
-<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lwk/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.6</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.6</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Hinweis- und Fehlerdialoge (Alerts) schließen ausschließlich per Schaltfläche – weder Return noch Esc</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Level Match 0.9.5</title>
-<link>https://freundlichegeste.github.io/projektarchiv/lvm/changelog/#v0.9.5</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/lvm/changelog/#v0.9.5</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lvm/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.5</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Schriften auf Ubuntu Regular/Medium/Bold, Nunito Bold 700 und Noto Sans Mono umgestellt; „Eigene Farbe“ als Kapsel statt Kreis</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Luggage Sorter 0.0.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/lgs/changelog/#v0.0.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/lgs/changelog/#v0.0.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lgs/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.4</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen Nunito Bold 700; Hinweis- und Fehlerdialoge nur per Schaltfläche schließbar</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Mac UI Reference 0.8.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.3</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Dialoge schließen mit Esc, auch Hinweis und Fehler</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Media Standardizer 0.6.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mst/changelog/#v0.6.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mst/changelog/#v0.6.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mst/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.2</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>UI-Kit auf Stand der Referenz 0.3.2: deaktivierte Schaltflächen ohne Klickwirkung, Kopfzeilen-Kürzung und Symbol, Karten mit 16 pt Innenabstand, Fortschrittsbalken mit Verlauf, Reglerwert in Monospace, Dropdown mit Wert und Beschriftung samt Pfeiltasten und Return, Seiten-IDs, animierte Kästchen, markierbare Dialogmeldungen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Menu Bar Reference 0.4.1</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mbr/changelog/#v0.4.1</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mbr/changelog/#v0.4.1</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mbr/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Backup 0.0.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fba/changelog/#v0.0.1</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<category>TypeScript</category>
+<description><![CDATA[<p>Erstversion: mehrere Aufträge, Vorlagen, Zeitplan, Filter, Aufbewahrung, Wiederherstellung, Protokoll, Kommandozeile und Stream-Deck-Plugin</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fba/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Meter Journal 0.2.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mtj/changelog/#v0.2.7</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mtj/changelog/#v0.2.7</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mtj/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Sync 0.3.10</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.10</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.10</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Hinweis- und Fehlerdialoge (Alerts) schließen ausschließlich per Schaltfläche – weder Return noch Esc</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Mkv Chapter Writer 0.4.10</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mcw/changelog/#v0.4.10</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mcw/changelog/#v0.4.10</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mcw/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Sync 0.3.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.9</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Schriften auf Ubuntu Regular/Medium/Bold, Nunito Bold 700 und Noto Sans Mono umgestellt; „Eigene Farbe“ als Kapsel statt Kreis</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Mkv Structure Check 0.3.9</title>
-<link>https://freundlichegeste.github.io/projektarchiv/msc/changelog/#v0.3.9</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/msc/changelog/#v0.3.9</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/msc/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Sync 0.3.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.8</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen Nunito Bold 700; Hinweis- und Fehlerdialoge nur per Schaltfläche schließbar</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Mkv Subtitle Writer 0.15.3</title>
-<link>https://freundlichegeste.github.io/projektarchiv/msw/changelog/#v0.15.3</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/msw/changelog/#v0.15.3</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/msw/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Sync 0.3.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.7</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.7</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Dialoge schließen mit Esc, auch Hinweis und Fehler</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Mkv Tag Writer 0.2.7</title>
-<link>https://freundlichegeste.github.io/projektarchiv/mtw/changelog/#v0.2.7</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mtw/changelog/#v0.2.7</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mtw/changelog/">Zur Versionshistorie</a></p>]]></description>
+<title>Folder Sync 0.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.6</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.6</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>SF Rounded zurückgenommen; Kopfzeilen-Titel und Einstellungsüberschrift wieder in Inter semibold</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 <item>
-<title>Nfo Tag Cleaner 0.4.6</title>
-<link>https://freundlichegeste.github.io/projektarchiv/ntc/changelog/#v0.4.6</link>
-<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ntc/changelog/#v0.4.6</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<title>Folder Sync 0.3.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.5</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen unter macOS SF Rounded (Inter als Fallback unter Windows)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Folder Sync 0.3.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.4</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>UI-Kit auf Stand der Referenz 0.3.0: Kopfzeilen-Symbol, Akzent-Verlauf, Dropdown mit Wert und Beschriftung samt Einblendung und drehendem Chevron, animierte Kästchen, Schalter-Schatten, markierbare Dialogmeldungen; Protokollkarte mit eigener ID</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Folder Sync 0.3.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.3</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>UI-Kit auf Stand der Referenz 0.2.1: deaktivierte Schaltflächen ohne Klickwirkung, Kopfzeile kürzt bei schmalem Fenster, Karten mit 16 pt Innenabstand, Fortschrittsbalken mit Akzent-Verlauf, Reglerwert in Monospace mit optionalem Hinweis, Dropdown mit Pfeiltasten und Return, Einklappkarte mit Animation; Scrollstand bleibt je Reiter getrennt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Folder Sync 0.3.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.2</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>macOS-Test: Namen in unterschiedlicher Zeichenkodierung (NFC/NFD) werden auf Dateisystemen ohne Unterscheidung zusammengeführt und nicht mehr bei jedem Lauf erneut kopiert; eine Sperre eines beendeten Prozesses gilt sofort als verwaist; ein Abbruch erscheint als solcher statt als Fehler; ein zweiter Start holt das laufende Fenster nach vorn statt unsichtbar zu hängen; App- und Einstellungsseite merken ihre Scrollposition getrennt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Folder Sync 0.3.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fsy/changelog/#v0.3.1</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Vorabprüfung aus der Oberfläche in den Hintergrund verlegt, Groß-/Kleinschreibung im Vergleich nur noch plattformgerecht vereinheitlicht, Konfiguration absturzsicher gespeichert, Befehlszeile prüft Pfade und Speicherplatz wie die App, Rechte und Zeitstempel beim Kopieren erhalten, Protokolle je Ordnerpaar aufbewahrt, Sperre und Einzelstart gehärtet, Testlauf ohne Nebenwirkung, Tests ergänzt, toter Code entfernt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fsy/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.15</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.15</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.15</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Abstand des <code>Neuer Abschnitt</code>-Buttons zur Fußleiste korrigiert: Listenhöhe berücksichtigt beide Abstände um die Liste, damit der Button auch bei minimalem Fenster den Rahmenrand behält</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.14</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.14</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.14</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p><code>Neuer Abschnitt</code> behält den Abstand zur Fußleiste auch bei minimaler Fenstergröße (Liste darf weiter schrumpfen); <code>INI-Datei öffnen</code> schließt rechtsbündig mit dem Segment-Toggle ab</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.13</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.13</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.13</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Hinweis- und Fehlerdialoge (Alerts) schließen ausschließlich per Schaltfläche – weder Return noch Esc</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.12</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.12</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Schriften auf Ubuntu Regular/Medium/Bold, Nunito Bold 700 und Noto Sans Mono umgestellt; „Eigene Farbe“ als Kapsel statt Kreis</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.11</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.11</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.11</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen Nunito Bold 700; Hinweis- und Fehlerdialoge nur per Schaltfläche schließbar</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.10</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.10</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.10</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Dialoge schließen mit Esc, auch Hinweis und Fehler</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.9</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>SF Rounded zurückgenommen; Kopfzeilen-Titel und Einstellungsüberschrift wieder in Inter semibold</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.8</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen unter macOS SF Rounded (Inter als Fallback unter Windows)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.7</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.7</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>UI-Kit auf Stand der Referenz 0.3.0: Kopfzeilen-Symbol, Akzent-Verlauf, Dropdown mit Wert und Beschriftung samt Einblendung und drehendem Chevron, animierte Kästchen, Schalter-Schatten, markierbare Dialogmeldungen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.6</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.6</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p><code>Neuer Abschnitt</code> sitzt fest am unteren Rand der Seitenleiste mit demselben Abstand zur Fußleiste wie das <code>DATEI</code>-Label zur Kopfzeile; <code>Speichern unter</code> schließt rechts bündig mit dem Suchfeld ab</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.5</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Schaltfläche <code>Neuer Abschnitt</code> sitzt mittig zwischen Abschnittsliste und Fußleiste mit Abstand zur Liste</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.4</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Abschnittskopf bleibt in einer Zeile: Schaltflächenbreite wird gemessen statt über eine feste Fensterbreite entschieden, der Abschnittsname kürzt stattdessen früher</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.3</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Hinweis in der Über-Karte nennt nur noch das Benutzerprofil, ohne Pfade; die genauen Orte stehen weiterhin in der Beschreibung</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.2</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Hinweistext zu den Einstellungen nennt den tatsächlichen Ort (<code>%APPDATA%\IniStudio</code> unter Windows, <code>~/Library/Application Support/IniStudio</code> unter macOS) statt „Anwendungsordner“</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.1</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Tooltip am Papierkorb der zuletzt verwendeten Dateien rechtsbündig zum Symbol statt mittig, damit er nicht am Fensterrand abgeschnitten wird</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.8.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.8.0</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Papierkorb-Schaltfläche an jedem Eintrag unter <code>Zuletzt verwendet</code> mit Bestätigungsdialog; entfernt nur den Listeneintrag, nicht die Datei</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.7.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.7.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.7.0</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Hauptzeilen-Schaltfläche heißt <code>INI-Datei öffnen</code>; Seitenleisten-Schaltfläche heißt <code>INI-Datei erstellen</code>, legt eine neue INI-Datei an und sitzt 5 pt tiefer</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.6.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.6.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.6.2</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>UI-Kit auf Stand der Referenz 0.2.1: deaktivierte Schaltflächen ohne Klickwirkung, Kopfzeile kürzt bei schmalem Fenster, Karten mit 16 pt Innenabstand, Fortschrittsbalken mit Akzent-Verlauf, Reglerwert in Monospace mit optionalem Hinweis, Dropdown mit Pfeiltasten und Return, Einklappkarte mit Animation; Scrollstand bleibt je Reiter getrennt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Ini Studio 0.6.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.6.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ins/changelog/#v0.6.1</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p><code>Neue Datei</code> legt ein leeres Dokument an; Erkennung extern geänderter Dateien mit <code>Neu laden</code>/<code>Überschreiben</code>; Speichern ohne Generell-Rückfrage; Rückgängig setzt den Geändert-Status korrekt; doppelte Schlüssel werden abgelehnt; Windows-1252-Speichern meldet nicht darstellbare Zeichen; Fenstervorgabe wird gespeichert; toter Code, Warnungen und doppelte Einstellung entfernt; Tests für Speichern, Sicherung und Kodierung</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ins/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.15</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.15</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.15</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <category>Swift</category>
-<description><![CDATA[<p>Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ntc/changelog/">Zur Versionshistorie</a></p>]]></description>
+<description><![CDATA[<p>Enter in Breite/Höhe und die Auswahl einer Vorgabe setzen die Fenstergröße ohne Zentrieren; nur „Setzen“ zentriert das Fenster zusätzlich</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.14</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.14</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.14</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Build-Nummer im Über-Dialog entfernt, dort steht nur noch die Version</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.13</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.13</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.13</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Textfelder als eigene NSTextView umgesetzt – der Text bleibt beim Fokussieren exakt an derselben Stelle (kein Versatz mehr) und sitzt mittig wie in der Rust-App; Werkzeugkachel berechnet die Feldbreite aus der Kartenbreite, „Ordner wählen“ und „Erneut prüfen“ ragen bei schmalen Fenstern nicht mehr über den Kartenrand hinaus</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.12</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.12</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.12</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Karten bleiben bei minimaler Fensterbreite (550 pt) vollständig sichtbar: Einstellungen und App-Ansicht begrenzen die Scrollbreite auf die Fensterbreite, Untertitel brechen um statt rechts abgeschnitten zu werden</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.11</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.11</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.11</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Textfeld-Fokus richtet den Editor nach dem ersten Responder-Wechsel erneut aus, damit der Text auch beim Aktivieren des Fensters an derselben Stelle bleibt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.10</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.10</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.10</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Primär- und Sekundär-Schaltflächen dunkeln im hellen Bild beim Überfahren ab und hellen im dunklen Bild auf; Druckfarbe bei beiden Schaltflächenarten wie in der Rust-App; Handzeiger für Segment, Schalter, Kästchen, Auswahlfelder, Schaltflächen, Akzentkreise und Farbwähler; Text in Textfeldern bleibt beim Fokussieren an derselben Stelle; Werkzeug-Untertitel ohne Beispielpfade</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.9</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>„Setzen“ auf 96 pt verbreitert, damit die Beschriftung in voller Schriftgröße wie „Demo starten“ erscheint</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.8</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>„Setzen“ auf 88 pt verbreitert, Beschriftung in voller Schriftgröße; Beschriftungen Breite, Höhe und Vorgabe um 4 pt eingerückt; Vorgaben-Auswahl ohne Auswahl und ohne Häkchen, wenn die Fenstergröße nicht Desktop, Minimal oder Standard entspricht</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.7</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.7</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Fokusrahmen in Akzentfarbe für Textfelder; Hover-Tönung für Sekundär-, Weich- und Gefahr-Schaltflächen; Werkzeugkachel mit runden Akzent-Häkchen, Symbolspalte 14 pt und gleich breiten Schaltflächen (116 pt, „Erneut prüfen“ in der Ordner-Spalte); „Setzen“ 68 pt breit; Scrollleisten immer ausgeblendet; Karten-, Segment- und Feldrahmen im Dunkelmodus auf einen mittleren Grauwert (#5B5C5F)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.6</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.6</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>„Weiche“ Schaltflächen kräftiger eingefärbt (Akzent-Soft 30 % hell, 42 % dunkel); „Erneut prüfen“ in der Werkzeugkachel steht in der Spalte der Ordner-Schaltflächen; Über-Karte und Über-Sheet mit einheitlichem Text</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.5</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Hinweis- und Fehlerdialoge (Alerts) schließen ausschließlich per Schaltfläche; der Primärbutton der Alerts trägt kein Return-Kürzel</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.4</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Textschriften auf Ubuntu Regular/Medium/Bold und Noto Sans Mono umgestellt (Nunito Bold bleibt für Titel und Einstellungsüberschrift); fest eingebettet in allen Ansichten</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.3</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Kopfzeilen-Titel und Einstellungsüberschrift nutzen Nunito Bold 700 (gebündelt); „Erneut prüfen“ in der Werkzeugkachel ist so breit wie die Ordner-Schaltflächen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Mac UI Reference 0.8.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mur/changelog/#v0.8.2</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Dialogtext auf Radius 8 korrigiert – die Dialogkarte nutzt bereits <code>AppTheme.dialogCornerRadius</code> 8</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mur/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Rust UI Reference 0.3.20</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rui/changelog/#v0.3.20</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rui/changelog/#v0.3.20</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rust</category>
+<description><![CDATA[<p>Enter in Breite/Höhe und die Auswahl einer Vorgabe setzen die Fenstergröße ohne Zentrieren; nur „Setzen“ zentriert das Fenster zusätzlich</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rui/changelog/">Zur Versionshistorie</a></p>]]></description>
 </item>
 </channel>
 </rss>

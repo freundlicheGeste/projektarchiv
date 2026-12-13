@@ -36,7 +36,7 @@
       <span class="tile tile-large tile-icon"><img src="../assets/icons/mur.png?v=62bae525" alt=""></span>
       <div class="chapter-head-text">
         <h1>Mac UI Reference</h1>
-        <p class="chapter-sub">Version 0.8.1 · Entstanden im Oktober 2026</p>
+        <p class="chapter-sub">Version 0.8.16 · Entstanden im Oktober 2026</p>
       </div>
     </div>
   </header>
@@ -44,8 +44,8 @@
   
   
   <div class="features"><h2 id="funktionen">Funktionen</h2>
-<ul><li><strong>Bausteine</strong> – Karten mit Schaltflächen, Formularen, Flächen, Farben, Zuständen und Protokoll in echter Ausführung.</li><li><strong>Dialoge</strong> – Hinweis, Fehler, Bestätigung und Über öffnen die verbindlichen Sheet-Dialoge im Kartenstil mit Akzentrahmen.</li><li><strong>Demo-Lauf</strong> – Fortschritt, Sperrlogik und Abbruch lassen sich direkt auslösen.</li><li><strong>Akzentfarben</strong> – acht feste Vorgaben plus eigener Farbwähler, im hellen und dunklen Modus identisch.</li><li><strong>Fenster</strong> – Kachel zum Setzen der Fenstergröße mit Breite, Höhe, Vorgaben-Auswahl und „Setzen“.</li><li><strong>Fortschritt &amp; Regler</strong> – Fortschrittsbalken <code>AppProgressBar</code> (8 pt, Ring wie die Akzentfarben) mit Teststeuerung („Laufen lassen“, Prozentfeld); der Regler <code>AppSlider</code> erscheint mit Beschriftung und kompakt.</li><li><strong>Werkzeuge</strong> – Kachel für externe Programme mit Statusanzeige, Ordnerauswahl und automatischer Suche.</li><li><strong>Über</strong> – eigener Dialog mit Version, Kurzbeschreibung und Copyright, zusätzlich als Karte in den Einstellungen.</li></ul></div>
-  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.8.1</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.8.0</span><span class="date">08.12.2026</span><span class="change"><code>AppTextField</code> als eigenes <code>NSTextField</code>: Cursor und Textauswahl folgen einer geänderten Akzentfarbe sofort, Return löst weiterhin <code>onSubmit</code> aus</span></li><li><span class="version">0.7.6</span><span class="date">10.11.2026</span><span class="change"><code>AppDropdownRow</code> im Kit: nur die Zeile mit offenem Menü wird angehoben (vorher hatten alle Zeilen denselben <code>zIndex</code>, die spätere Zeile lag über der Liste)</span></li></ol><p class="more"><a href="../mur/changelog/index.html">Alle Versionen ansehen</a></p></section>
+<ul><li><strong>Bausteine</strong> – Karten mit Schaltflächen, Formularen, Flächen, Farben, Zuständen und Protokoll in echter Ausführung.</li><li><strong>Dialoge</strong> – Hinweis, Fehler, Bestätigung und Über öffnen die verbindlichen Sheet-Dialoge im Kartenstil mit Akzentrahmen. Hinweis und Fehler schließen ausschließlich per Schaltfläche – weder Return noch Esc.</li><li><strong>Demo-Lauf</strong> – Fortschritt, Sperrlogik und Abbruch lassen sich direkt auslösen.</li><li><strong>Akzentfarben</strong> – acht feste Vorgaben plus eigener Farbwähler, im hellen und dunklen Modus identisch.</li><li><strong>Fenster</strong> – Kachel zum Setzen der Fenstergröße mit Breite, Höhe, Vorgaben-Auswahl und „Setzen“.</li><li><strong>Fortschritt &amp; Regler</strong> – Fortschrittsbalken <code>AppProgressBar</code> (9 pt, Ring wie die Akzentfarben) mit Teststeuerung („Laufen lassen“, Prozentfeld); der Regler <code>AppSlider</code> erscheint mit Beschriftung und kompakt.</li><li><strong>Werkzeuge</strong> – Kachel für externe Programme mit Statusanzeige, Ordnerauswahl und automatischer Suche.</li><li><strong>Über</strong> – eigener Dialog mit Version, Kurzbeschreibung und Copyright, zusätzlich als Karte in den Einstellungen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.8.16</span><span class="date">12.12.2026</span><span class="change">Programmatische Fenstergröße (Vorgabe, Enter, „Setzen“) wird erst im nächsten Durchlauf gesetzt, damit die Oberfläche nach dem Verkleinern nicht mehr abgeschnitten wird</span></li><li><span class="version">0.8.15</span><span class="date">12.12.2026</span><span class="change">Enter in Breite/Höhe und die Auswahl einer Vorgabe setzen die Fenstergröße ohne Zentrieren; nur „Setzen“ zentriert das Fenster zusätzlich</span></li><li><span class="version">0.8.14</span><span class="date">12.12.2026</span><span class="change">Build-Nummer im Über-Dialog entfernt, dort steht nur noch die Version</span></li></ol><p class="more"><a href="../mur/changelog/index.html">Alle Versionen ansehen</a></p></section>
   <nav class="chapter-links">
     <a class="book-link" href="../mur/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
     <a class="book-link" href="../mur/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
@@ -60,7 +60,7 @@
   <p class="lightbox-caption"></p>
 </dialog>
 <footer class="site-foot">
-  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 11.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 13.12.2026</span> · <a href="../feed.xml">RSS-Feed</a></p>
 </footer>
 <script src="../assets/js/site.js?v=dba2d681" defer></script>
 </body>

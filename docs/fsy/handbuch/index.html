@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Sync – Handbuch · Das Archiv</title>
+<meta name="description" content="Folder Sync: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fsy/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fsy/index.html">Folder Sync</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Folder Sync</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 91</p>
+      <h1>Folder Sync</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Besonderheit</th></tr></thead><tbody><tr><td data-label="Plattform">Windows</td><td data-label="Besonderheit">Quellen als UNC-Pfade (<code>\\Server\Freigabe</code>), Ziel z. B. <code>E:\CODING</code></td></tr><tr><td data-label="Plattform">macOS</td><td data-label="Besonderheit">Quellen als eingebundene Freigaben unter <code>/Volumes</code>, Ziel im Benutzerordner</td></tr></tbody></table></div>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Bedienung</th></tr></thead><tbody><tr><td data-label="Aktion">Ordnerpaar anlegen</td><td data-label="Bedienung">Kopfzeile → <code>Ordnerpaar anlegen</code></td></tr><tr><td data-label="Aktion">Ordnerpaar ändern</td><td data-label="Bedienung">Karte des Paares → <code>Bearbeiten</code></td></tr><tr><td data-label="Aktion">Ordnerpaar duplizieren</td><td data-label="Bedienung"><code>Bearbeiten</code> → <code>Duplizieren</code></td></tr><tr><td data-label="Aktion">Ordnerpaar exportieren</td><td data-label="Bedienung"><code>Bearbeiten</code> → <code>Exportieren</code></td></tr><tr><td data-label="Aktion">Ordnerpaare importieren</td><td data-label="Bedienung">Kopfzeile → <code>Importieren</code></td></tr><tr><td data-label="Aktion">Ordnerpaar löschen</td><td data-label="Bedienung"><code>Bearbeiten</code> → <code>Löschen</code></td></tr><tr><td data-label="Aktion">Sofort abgleichen</td><td data-label="Bedienung">Karte des Paares → <code>Synchronisieren</code></td></tr><tr><td data-label="Aktion">Nur prüfen</td><td data-label="Bedienung">Karte des Paares → <code>Nur prüfen</code></td></tr><tr><td data-label="Aktion">Spiegelmodus</td><td data-label="Bedienung"><code>Bearbeiten</code> → Schalter, Bestätigung vor dem Verschieben</td></tr><tr><td data-label="Aktion">Quarantäne ansehen</td><td data-label="Bedienung">Plan-Karte → <code>Quarantäne öffnen</code></td></tr><tr><td data-label="Aktion">Abbrechen</td><td data-label="Bedienung">Während eines Laufs → Fußleiste → <code>Abbrechen</code></td></tr><tr><td data-label="Aktion">Protokollordner</td><td data-label="Bedienung">Einstellungen → <code>Speicherort</code> → <code>Protokollordner</code></td></tr></tbody></table></div>
+<p>Während eines Laufs zeigt die Fußleiste Fortschritt und Abbrechen; die Karten behalten ihre Größe. Nach dem Lauf steht das Ergebnis neben dem Namen des Paares.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Wirkung">System, Hell oder Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Wirkung">Acht Presets oder eigene Farbe</td></tr><tr><td data-label="Einstellung">Gleichzeitige Dateien</td><td data-label="Wirkung">1 bis 8 parallele Übertragungen</td></tr><tr><td data-label="Einstellung">Protokolle aufbewahren</td><td data-label="Wirkung">5 bis 200 Läufe je Ordnerpaar (eigener Ordner je Paar)</td></tr><tr><td data-label="Einstellung">Fenster</td><td data-label="Wirkung">Breite und Höhe in Punkten mit Vorgaben</td></tr><tr><td data-label="Einstellung">Speicherort</td><td data-label="Wirkung">Zeigt den festen Konfigurationsordner, öffnet Konfiguration und Protokolle</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Windows 10 oder neuer bzw. macOS 12 oder neuer.</li><li>Für Netzlaufwerke: erreichbare Freigabe, unter Windows als UNC-Pfad, unter macOS als eingebundenes Volume.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. FolderSync liest und schreibt ausschließlich in den eingetragenen Ordnern und im eigenen Konfigurationsordner. Im Ziel entstehen vorübergehend <code>.fsy-part</code>-Dateien, eine kurze Schreibprobe und im Spiegelmodus der Quarantäne-Ordner (<code>.FolderSync-quarantine</code> oder der eingetragene Ordner) mit <code>manifest.json</code>; im Konfigurationsordner liegen Paare, Einstellungen, Status, Sperren, die Instanzdatei und die Protokolle.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Rust mit eframe/egui, eine Codebasis für macOS und Windows.</li><li>Zwei Programme aus demselben Quellcode: <code>FolderSync</code> mit Fenster und <code>FolderSyncCLI</code> für Skripte und Stream Deck.</li><li>Konfiguration, Status und Protokolle liegen unter <code>~/Library/Application Support/FolderSync</code> bzw. <code>%APPDATA%\FolderSync</code>; die Ordnerpaare stehen in <code>pairs.json</code>, die Einstellungen in <code>settings.json</code>.</li><li>Beim Speichern wird die vorherige Fassung als <code>pairs.json.bak</code> gesichert, die neue Datei über eine Temp-Datei geschrieben und erst nach dem Sichern umbenannt. Fehlt <code>pairs.json</code> nach einem Absturz, wird die vorherige Fassung wiederhergestellt.</li><li>Beim Schreiben wird mit <code>fsync</code> gesichert. Netzwerkfreigaben, die die zusätzliche macOS-Sperre <code>F_FULLFSYNC</code> mit „Operation not supported“ ablehnen, gelten dadurch als erfolgreich geschrieben; die Datei wird übernommen statt verworfen.</li><li>Zeitstempel und Dateirechte werden erhalten; symbolische Verknüpfungen werden nicht verfolgt.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>FolderSync (fsy)/
+├── info/
+│   ├── Beschreibung.md
+│   └── Versionshistorie.md
+├── resources/
+│   └── fsy_icon.png
+├── work/
+│   └── rst-fsy/
+│       ├── src/
+│       ├── assets/
+│       └── build-app.sh
+└── outputs/
+    ├── FolderSync.app
+    ├── FolderSync.exe
+    └── FolderSyncCLI.exe</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Der Spiegelmodus verschiebt überzählige Dateien in den Quarantäne-Ordner, standardmäßig <code>.FolderSync-quarantine</code> im Ziel. Je Lauf entsteht ein Stapel <code>&lt;Zeitstempel&gt;</code> mit den Dateien und einer <code>manifest.json</code>; zum Zurückholen genügt es, Dateien aus dem Stapel an ihren alten Platz zu kopieren. Der Ordner wird bei späteren Läufen nie als Quelle betrachtet und kann jederzeit manuell geleert werden. Ab einem Gigabyte Belegung erscheint ein Hinweis im Protokoll und in der Sitzungsliste.</li><li>Antwortet eine Netzwerkfreigabe nicht mehr, wartet der laufende Abgleich auf das Betriebssystem; „Abbrechen“ wirkt erst, wenn der Systemaufruf zurückkehrt.</li><li>Im Vergleich steckt kein Delta-Verfahren: Eine große Datei, die nur geringfügig geändert wurde, wird vollständig übertragen. Bei neuen Dateien und bei der üblichen Ordnersicherung ist das ohne Bedeutung.</li><li><code>FolderSyncCLI --status &lt;Name&gt; --json</code> liefert „läuft" und den letzten Lauf; damit kann eine Stream-Deck-Taste den Zustand anzeigen.</li><li>Die Statusdateien liegen unter <code>state/&lt;Kennung&gt;.json</code>, Sperren unter <code>locks/&lt;Kennung&gt;.lock</code>, Protokolle unter <code>logs/&lt;Kennung&gt;/</code>. Kennung ist der kleingeschriebene Name des Ordnerpaars.</li></ul>
+<h2 id="app-icon">App-Icon</h2>
+<p>Einzige Quelle ist <code>resources/fsy_icon.png</code> (512 × 512). Der Build erzeugt daraus <code>assets/fsy.ico</code> für Windows und <code>AppIcon.icns</code> für macOS.</p>
+    <p class="back"><a href="../../fsy/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 13.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

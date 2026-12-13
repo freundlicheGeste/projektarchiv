@@ -237,7 +237,12 @@ def discover(config):
         title, intro, sections = split_sections(text)
         if title:
             title = re.sub(r"\s*\(%s\)\s*$" % re.escape(code), "", title).strip()
-        history = parse_history(info / "Versionshistorie.md")
+        history_path = info / "Versionshistorie.md"
+        history = parse_history(history_path)
+        history_modified = None
+        if history_path.is_file():
+            history_modified = datetime.fromtimestamp(history_path.stat().st_mtime,
+                                                      timezone.utc).replace(microsecond=0)
         platforms = detect_platforms(entry)
         platform_badges = badge_labels(platforms, config.get("platforms", {}),
                                        PLATFORM_ORDER, meta.get("platforms"))
@@ -280,6 +285,7 @@ def discover(config):
             "intro": intro,
             "sections": sections,
             "history": history,
+            "history_modified": history_modified,
             "version": version,
             "first_date": first_date,
             "chapter_text": chapter_text,
@@ -826,17 +832,23 @@ def feed_page(config, projects):
 
     entries = []
     for project in projects:
-        for row in project["history"]:
-            entries.append((row["date"], project["name"].lower(), project, row))
+        modified = project.get("history_modified")
+        for index, row in enumerate(project["history"]):
+            published = datetime(row["date"].year, row["date"].month, row["date"].day,
+                                 tzinfo=timezone.utc)
+            # The newest note carries the moment its history file was written, so
+            # readers can order it by time instead of a bare date.
+            if index == 0 and modified and modified.astimezone().date() >= row["date"]:
+                published = modified
+            entries.append((published, project["name"].lower(), project, row))
     entries.sort(key=lambda entry: entry[1])
     entries.sort(key=lambda entry: entry[0], reverse=True)
 
     items = []
-    for when, _, project, row in entries[:60]:
+    for published, _, project, row in entries[:60]:
         link = "%s/%s/changelog/#%s" % (base, project["code"],
                                         version_anchor(row["version"]))
         page = "%s/%s/changelog/" % (base, project["code"])
-        published = datetime(when.year, when.month, when.day, tzinfo=timezone.utc)
         items.append("""<item>
 <title>%s %s</title>
 <link>%s</link>
@@ -851,9 +863,7 @@ def feed_page(config, projects):
               renderer.inline(row["change"]), esc(page)))
 
     # Keep the feed file stable between builds that add no version note.
-    newest = (datetime(entries[0][0].year, entries[0][0].month, entries[0][0].day,
-                       tzinfo=timezone.utc) if entries
-              else datetime.now(timezone.utc))
+    newest = entries[0][0] if entries else datetime.now(timezone.utc)
 
     return """<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">

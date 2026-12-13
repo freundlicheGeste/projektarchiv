@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Backup – Handbuch · Das Archiv</title>
+<meta name="description" content="Folder Backup: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fba/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fba/index.html">Folder Backup</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Folder Backup</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#plattformen">Plattformen</a></li><li><a href="#bedienung">Bedienung</a></li><li><a href="#kommandozeile">Kommandozeile</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#app-icon">App-Icon</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 93</p>
+      <h1>Folder Backup</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="plattformen">Plattformen</h2>
+<div class="table-wrap"><table><thead><tr><th>Plattform</th><th>Voraussetzung</th></tr></thead><tbody><tr><td data-label="Plattform">macOS</td><td data-label="Voraussetzung">macOS 12 oder neuer</td></tr><tr><td data-label="Plattform">Windows</td><td data-label="Voraussetzung">Windows 10 oder 11 (x64)</td></tr></tbody></table></div>
+<h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Bedienung</th></tr></thead><tbody><tr><td data-label="Aktion">Neuen Auftrag anlegen</td><td data-label="Bedienung"><code>Neue Sicherung</code> → Felder ausfüllen → <code>Speichern</code></td></tr><tr><td data-label="Aktion">Auftrag bearbeiten</td><td data-label="Bedienung">Karte des Auftrags → <code>Bearbeiten</code></td></tr><tr><td data-label="Aktion">Sofort sichern</td><td data-label="Bedienung">Karte des Auftrags → <code>Jetzt sichern</code></td></tr><tr><td data-label="Aktion">Alle aktiven Aufträge sichern</td><td data-label="Bedienung">Kopfzeile → <code>Alle sichern</code></td></tr><tr><td data-label="Aktion">Vom Stream Deck sichern</td><td data-label="Bedienung">Taste <code>Auftrag sichern</code> oder <code>Alle sichern</code></td></tr><tr><td data-label="Aktion">Auftrag pausieren</td><td data-label="Bedienung">Schalter <code>Aktiv</code> in der Karte</td></tr><tr><td data-label="Aktion">Sicherung wiederherstellen</td><td data-label="Bedienung">Karte → <code>Wiederherstellen</code> → bestätigen</td></tr><tr><td data-label="Aktion">Zeitpläne anhalten</td><td data-label="Bedienung">Einstellungen → <code>Alle Zeitpläne pausieren</code></td></tr><tr><td data-label="Aktion">Protokoll ansehen</td><td data-label="Bedienung">Karte <code>Protokoll</code> am Ende der Liste</td></tr></tbody></table></div>
+<h2 id="kommandozeile">Kommandozeile</h2>
+<div class="table-wrap"><table><thead><tr><th>Aufruf</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Aufruf"><code>FolderBackup --list-jobs --json</code></td><td data-label="Wirkung">Aufträge als JSON auflisten</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --run &lt;Name&gt;</code></td><td data-label="Wirkung">Auftrag sofort sichern</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --run-all</code></td><td data-label="Wirkung">Alle aktiven Aufträge sichern</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --run-due</code></td><td data-label="Wirkung">Nur fällige Aufträge sichern</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --status --json</code></td><td data-label="Wirkung">Zustand und letzte Ergebnisse ausgeben</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --restore &lt;Name&gt;</code></td><td data-label="Wirkung">Neueste Sicherung wiederherstellen</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --list-backups &lt;Name&gt; --json</code></td><td data-label="Wirkung">Vorhandene ZIP-Dateien auflisten</td></tr><tr><td data-label="Aufruf"><code>FolderBackup --pause</code> / <code>--resume</code></td><td data-label="Wirkung">Zeitpläne anhalten oder starten</td></tr></tbody></table></div>
+<p>Exit-Codes: <code>0</code> Erfolg, <code>1</code> Aufruf, <code>2</code> Quelle, <code>3</code> Sicherung, <code>4</code> Auftrag läuft bereits.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Wirkung</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Wirkung">System, Hell oder Dunkel</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Wirkung">Acht feste Farben oder eigene Farbe</td></tr><tr><td data-label="Einstellung">Alle Zeitpläne pausieren</td><td data-label="Wirkung">Hält alle automatischen Sicherungen an</td></tr><tr><td data-label="Einstellung">Protokolldatei öffnen</td><td data-label="Wirkung">Öffnet die Protokolldatei im Standardprogramm</td></tr><tr><td data-label="Einstellung">Konfigurationsordner öffnen</td><td data-label="Wirkung">Öffnet den Ordner mit Einstellungen und Sperren</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 oder neuer beziehungsweise Windows 10 oder 11 (x64)</li><li>Schreibrechte im Zielordner</li><li>Für Netzwerkziele eine erreichbare Freigabe</li><li>Stream Deck Software 7.1 oder neuer für das Plugin</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. FolderBackup liest nur die eingetragenen Quellordner und schreibt in die eingetragenen Zielordner.</p>
+<h2 id="technik">Technik</h2>
+<p>FolderBackup ist eine Rust-Anwendung mit egui/eframe und teilt eine Codebasis für macOS und Windows. Die Sicherung schreibt direkt in die ZIP-Datei, ohne temporäre Kopie. Einstellungen, Sperren und Protokoll liegen im Anwendungsdatenordner; jede Sicherung erhält eine eigene Sperrdatei, damit Oberfläche und Kommandozeile nicht gleichzeitig denselben Auftrag schreiben. Das Stream-Deck-Plugin liegt in <code>work/deck-fba</code> als TypeScript und ruft ausschließlich die Kommandozeile der App auf.</p>
+<h2 id="app-icon">App-Icon</h2>
+<p>Die Icon-Quelldatei ist <code>resources/fba_icon.png</code> (512 × 512). Der Build erzeugt daraus <code>AppIcon.icns</code> und <code>assets/fba.ico</code>.</p>
+    <p class="back"><a href="../../fba/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 13.12.2026</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>
