@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Code Lab Care · Das Archiv</title>
+<meta name="description" content="CodeLabCare ist das Pflegewerkzeug für die Projektablage: Es entfernt Build-Reste aus den Projekten, leert den gemeinsamen Build-Cache und packt die …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/clc/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Code Lab Care</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 94</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/clc.png?v=3a9e503a" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Code Lab Care</h1>
+        <p class="chapter-sub">Version 0.1.2 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>CodeLabCare ist das Pflegewerkzeug für die Projektablage: Es entfernt Build-Reste aus den Projekten, leert den gemeinsamen Build-Cache und packt die Projektordner als ZIP-Sicherung. Vor jeder Löschaktion zeigt die App die Kandidaten und fragt nach. Jeder Schritt wird protokolliert, und geschützte Ordner wie <code>outputs/</code>, <code>info/</code> und <code>resources/</code> bleiben bei allen Aktionen unangetastet. Sicherungen landen auf einem eingebundenen Sicherungslaufwerk oder ersatzweise in einem lokalen Sicherungsordner.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ordnerpflege</strong> – entfernt <code>node_modules</code>, <code>build</code>, <code>dist</code>, <code>.gradle</code>, <code>.kotlin</code>, <code>.wrangler</code>, <code>.vs</code>, <code>.idea</code>, <code>xcuserdata</code>, <code>__pycache__</code>, .NET-<code>bin</code>/<code>obj</code> neben einer Projektdatei sowie <code>target</code> mit Rust-Merkmalen. Dazu löscht sie <code>.DS_Store</code>, <code>*.pyc</code>, <code>*.pyo</code> und <code>*.pdb</code>. <code>outputs/</code>, <code>info/</code>, <code>resources/</code>, <code>_projektBackups/</code> und <code>_ignoreMe/</code> bleiben unangetastet.</li><li><strong>Prüfen ohne Löschen</strong> – zeigt die Kandidaten gruppiert als Tabelle (Build-Reste, Dateien, Build-Cache, Große Projekte) mit Typ, Größe und Pfad.</li><li><strong>Freimachbare Größe</strong> – die Kopfkarte und die Fußleiste nennen die Summe, die im Projektordner frei gemacht werden kann (Build-Reste und Dateien, ohne Build-Cache); nach dem Aufräumen steht dort die tatsächlich freigegebene Größe. Der Build-Cache wird separat aufgeführt. Angezeigt werden KB, MB oder GB.</li><li><strong>Build-Cache</strong> – leert <code>~/Library/Caches/CodeLab</code>, den gemeinsamen Rust-Build-Ordner aller Rust-Projekte.</li><li><strong>Sicherung als ZIP</strong> – packt ausschließlich die Projektordner. Lose Dateien im CodeLab-Hauptordner wie ZIPs oder Notizen bleiben außen vor. Wahlweise mit oder ohne <code>outputs/</code>.</li><li><strong>Projektliste</strong> – erstellt <code>Projektliste.txt</code> im CodeLab-Ordner mit Zeitstempel, allen Projektordnern, ihrer Größe und der Gesamtsumme. Die Datei lässt sich einzeln erzeugen und wahlweise mit ins ZIP legen.</li><li><strong>Sortierbare Dateinamen</strong> – Sicherungen heißen <code>CodeLab_yyyy-MM-dd_HH-mm-ss.zip</code>, die Fassung ohne Programme zusätzlich <code>_no-outputs</code>.</li><li><strong>Zielordner</strong> – Sicherungen landen auf dem eingebundenen Sicherungslaufwerk. Ist es nicht verfügbar, entstehen sie in einem lokalen Sicherungsordner.</li><li><strong>Protokoll</strong> – öffnet sich als eigenes Fenster in Terminal-Optik und zeigt alle Ausgaben mit Uhrzeit; es lässt sich leeren.</li><li><strong>Größenanzeige</strong> – die Kopfzeile nennt die Größe des Projektordners und des Build-Caches.</li><li><strong>Erscheinungsbild</strong> – ein Klick auf das App-Symbol oben links wechselt zwischen hellem und dunklem Erscheinungsbild; die Wahl bleibt gespeichert.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.2</span><span class="date">30.12.2026</span><span class="change">Projekt in CodeLabCare (clc) umbenannt: neues Kürzel, neuer Bundle-Name und neue Kennung de.freundlichegeste.clc</span></li><li><span class="version">0.1.1</span><span class="date">30.12.2026</span><span class="change">Freimachbare Größe bezieht sich nur auf den Projektordner (ohne Cache), kräftigeres Orange und angepasste Farben, Klick auf das App-Symbol im Kopf wechselt zwischen Hell und Dunkel, neues App-Icon</span></li><li><span class="version">0.1.0</span><span class="date">30.12.2026</span><span class="change">Neues Erscheinungsbild in der opencode-Farbwelt, Ergebnistabelle mit freimachbarer und freigegebener Größe, Protokoll als eigenes Fenster, erweiterte Löschmuster mit Schutz von _projektBackups, Projektliste.txt mit Zeitstempel und wahlweiser Aufnahme ins ZIP, ZIP packt nur noch Projektordner</span></li></ol><p class="more"><a href="../clc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../clc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../clc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../csn/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Cluck Snack</span></a><a class="pager-next" href="../cdk/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Color Deck</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

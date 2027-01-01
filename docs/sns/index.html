@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Snap Shelf · Das Archiv</title>
+<meta name="description" content="SnapShelf ist eine Android-Foto-Galerie-App mit dunklem Erscheinungsbild, die Fotos vom Gerät in einem Raster aus drei Spalten anzeigt.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/sns/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Snap Shelf</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 08</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/sns.png?v=72cc0c62" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Snap Shelf</h1>
+        <p class="chapter-sub">Version 1.8.0 · Entstanden im August 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>SnapShelf ist eine Android-Foto-Galerie-App mit dunklem Erscheinungsbild, die Fotos vom Gerät in einem Raster aus drei Spalten anzeigt. Die angezeigten Ordner lassen sich auswählen, Fotos per langem Drücken mehrfach markieren und als Favoriten speichern. Ein Tipp auf ein Foto öffnet die Detailansicht mit Teilen, Favorit, Info und Papierkorb. Dort stehen zusätzlich Werkzeuge zum Drehen, Zuschneiden und Komprimieren bereit, die jeweils neue Kopien anlegen. Favoriten und Papierkorb-Ordner werden in den Einstellungen verwaltet.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Foto-Raster</strong> – alle Fotos aus den gewählten Ordnern erscheinen als quadratische Vorschaubilder in drei Spalten, sortiert nach Aufnahmedatum (neueste zuerst, ohne Aufnahmedatum nach dem Hinzufügedatum).</li><li><strong>Mehrfachauswahl</strong> – mehrere Fotos auswählen und gemeinsam teilen, als Favorit speichern oder in den Papierkorb verschieben. Die Kopfzeile zeigt die Anzahl.</li><li><strong>Detailansicht</strong> – ein Tipp öffnet das Foto im Vollbild mit Wischen zwischen den Fotos, oben links steht die Position („X von Y“).</li><li><strong>Teilen</strong> – teilt das oder die ausgewählten Fotos über das Teilen-Menü des Systems.</li><li><strong>Favorit</strong> – markiert Fotos über die Herz-Schaltfläche, Favoriten werden lokal gespeichert.</li><li><strong>Info</strong> – zeigt Name, Datum, Größe, Abmessungen, MIME-Typ und Pfad.</li><li><strong>Papierkorb</strong> – verschiebt Fotos in den in den Einstellungen gewählten Papierkorb-Ordner und löscht danach das Original. Die nötigen Löschrechte fragt die App erst beim Löschen ab.</li><li><strong>Werkzeuge</strong> – Drehen um 90°, Zuschneiden mit eigener Auswahlfläche und Drittel-Raster sowie Komprimieren in drei Qualitätsstufen (30 %, 60 %, 80 %) als JPEG. Alle Werkzeuge speichern eine neue Kopie, das Original bleibt unverändert.</li><li><strong>Favoriten-Import und -Export</strong> – Favoriten lassen sich als JSON-Datei exportieren und wieder importieren, wahlweise hinzufügen oder ersetzen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.8.0</span><span class="date">31.12.2026</span><span class="change">Umbenennung FotosApp (fts) in SnapShelf (sns): Paketname de.freundlichegeste.sns, App-Name SnapShelf, Kürzel sns, neues Icon und APK-Name</span></li><li><span class="version">1.7.0</span><span class="date">31.12.2026</span><span class="change">Absturz beim Zuschneiden auf das ganze Bild behoben; Teilzugriff auf ausgewählte Fotos (Android 14+) und Schreibrecht auf Android 10 korrigiert; Löschen sowie Favoriten-Export/-Import laufen im Hintergrund; Galerie-Raster wird bei unverändertem Inhalt nicht neu gebunden, doppeltes Verschieben in den Papierkorb gesperrt; Werkzeuge laden bis 3072 px; Texte in strings.xml, Zuschneide-Overlay modernisiert</span></li><li><span class="version">1.6.1</span><span class="date">30.12.2026</span><span class="change">Android: Ziel-API 36 (Android 16); Inhalte passen sich an Status- und Navigationsleiste an</span></li></ol><p class="more"><a href="../sns/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../sns/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../sns/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../sfo/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Smart File Organizer</span></a><a class="pager-next" href="../spg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Spurenglas</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

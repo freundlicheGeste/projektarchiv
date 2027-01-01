@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Audit · Das Archiv</title>
+<meta name="description" content="FolderAudit erfasst einen Ordner vollständig mit allen Ordnern, Dateien, App-Paketen und Symlinks, jeweils mit Größe, Änderungsdatum und auf Wunsch …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fda/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Folder Audit</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 92</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/fda.png?v=528954ae" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Folder Audit</h1>
+        <p class="chapter-sub">Version 0.2.3 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FolderAudit erfasst einen Ordner vollständig mit allen Ordnern, Dateien, App-Paketen und Symlinks, jeweils mit Größe, Änderungsdatum und auf Wunsch SHA-256-Prüfsumme. Jeder Ordner wird genau einmal geöffnet, Name, Typ, Größe und Änderungsdatum kommen in einem Zug, sodass auch große Bäume zügig durchlaufen und die App auf Netzfreigaben mit weniger gleichzeitigen Zugriffen arbeitet. Während des Laufs zeigt das Fenster Phase, Fortschritt, Tempo und Restzeit, und der Lauf lässt sich jederzeit abbrechen. Jeder abgeschlossene Lauf wird lokal als Verlaufsstand gespeichert, beim nächsten Mal meldet die App neue, geänderte und entfernte Dateien. Zusätzlich zeigt die Baumstatistik die größten Ordner und die stärksten Dateiendungen, und das Ergebnis wird als Text-, CSV- oder JSON-Datei in einen frei wählbaren Zielordner geschrieben und lässt sich nach dem Lauf direkt öffnen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Einmaliger Durchlauf</strong> – jeder Ordner wird genau einmal geöffnet. Die Einträge kommen samt Typ, Größe und Änderungsdatum gesammelt aus dem Verzeichnisblock (unter macOS über <code>getattrlistbulk</code>, sonst über den Standardweg). Einzelne Abfragen je Datei entfallen, was besonders auf Netzfreigaben den Unterschied macht.</li><li><strong>Fortschrittsanzeige</strong> – Fortschrittsbalken mit Prozentwert, aktueller Phase (Erfassen, Prüfsummen, Vergleich, Schreiben), Anzahl Dateien, Ordnern und übersprungener Ordner, Einträgen pro Sekunde, gelesener Datenmenge und Restzeit, darunter der aktuelle Ordner.</li><li><strong>Netzlaufwerk-Modus</strong> – erkennt die App eine SMB-, AFP-, NFS- oder WebDAV-Einbindung, drosselt sie die gleichzeitigen Zugriffe auf die eingestellte Zahl und kennzeichnet den Lauf als „Netzlaufwerk“. Verweise, die eine Freigabe als echte Ordner zeigt, erkennt sie an den konfigurierbaren Verweis-Mustern. Hat ein Unterordner dieselbe Änderungszeit wie der gleichnamige Ordner einer höheren Ebene, wird der Inhalt nur einmal gezählt. Eine Tiefenbegrenzung verhindert, dass Verweisschleifen endlos laufen.</li><li><strong>Abbruch</strong> – „Abbrechen“ beendet den Lauf mit Rückfrage. Es wird keine halbe Inventurdatei geschrieben.</li><li><strong>Erfassung</strong> – Ordner, Dateien mit Größe in Bytes und lesbarer Größe, Endung, Änderungsdatum und relativer Pfad. App-Pakete (<code>.app</code>) werden als ein Eintrag erfasst und mit Name, Version und Build aus der <code>Info.plist</code> versehen. Symlinks werden mit ihrem Ziel aufgeführt.</li><li><strong>Verlaufsvergleich</strong> – jeder abgeschlossene Lauf wird als kompakter Stand gespeichert. Beim nächsten Lauf desselben Ordners zeigt die Karte „Veränderungen“ neu, geändert und entfernt mit Anzahl, Netto-Größe und den jeweils größten Beispielen. Pro Ordner bleiben die letzten 20 Stände erhalten, ältere werden beim Speichern entfernt.</li><li><strong>Baumstatistik</strong> – Größe je Unterordner (über alle Ebenen aufsummiert) mit Dateizahl sowie die stärksten Dateiendungen nach Anzahl und Größe.</li><li><strong>Filter</strong> – nur bestimmte Endungen (z. B. <code>mp4, mkv</code>), übersprungene Ordnernamen (z. B. <code>.git, node_modules</code>), übersprungene Pfade relativ zum Startordner (z. B. <code>Library/Containers, Library/Caches</code>), Mindestgröße in MB sowie versteckte Dateien ein- oder ausschließen.</li><li><strong>Prüfsummen</strong> – SHA-256 optional und ebenfalls parallel berechnet. Danach meldet die App doppelte Dateien mit Anzahl und zusätzlich belegtem Speicher.</li><li><strong>Ausgabeformate</strong> – Text (<code>.txt</code>, lesbares Protokoll mit Zusammenfassung, Verlauf und Statistik), CSV (<code>;</code> als Trenner, für Tabellenkalkulation) und JSON (maschinenlesbar), einzeln oder alle drei in einem Lauf.</li><li><strong>Ergebnisübersicht</strong> – Dateien, Ordner, Gesamtgröße, Dauer, Tempo, Fehler, App-Pakete, Symlinks, die zehn größten Dateien und alle geschriebenen Dateien mit „Öffnen“ und „Im Finder zeigen“.</li><li><strong>Fehlerkarte</strong> – nicht lesbare Dateien und Ordner werden gesammelt, gezählt und mit Pfad und Ursache aufgelistet.</li><li><strong>Zuletzt verwendet</strong> – die letzten acht Ordner stehen als Auswahlliste bereit.</li><li><strong>Fensterloser Betrieb</strong> – derselbe Durchlauf lässt sich über die Kommandozeile starten, etwa für Automatisierung und Zeitpläne.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.3</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.2.2</span><span class="date">13.12.2026</span><span class="change">Aufgelöste Verweise auf Netzfreigaben werden über konfigurierbare Verweis-Muster (Standard: App-Container) erkannt und nur einmal gezählt; Tiefenbegrenzung gegen Verweisschleifen, übersprungene Ordner im Bericht</span></li><li><span class="version">0.2.1</span><span class="date">13.12.2026</span><span class="change">Fortschrittsbalken ohne sichtbare Scheibe am Ende: eine Fläche mit durchgehendem Verlauf statt überlappender Endkreise</span></li></ol><p class="more"><a href="../fda/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fda/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fda/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fid/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Index</span></a><a class="pager-next" href="../fba/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Folder Backup</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

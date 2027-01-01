@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MKV Standardizer – Handbuch · Das Archiv</title>
+<meta name="description" content="MKV Standardizer: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/msd/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../msd/index.html">MKV Standardizer</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">MKV Standardizer</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 40</p>
+      <h1>MKV Standardizer</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ol><li>App starten.</li><li>In das Feld „Video track title“ einen Filmtitel eingeben, z. B. <code>Film 1993</code> oder <code>Film (1993)</code>.</li><li>Beim Wechsel ins Feld „File name“ wird je nach gewähltem Format automatisch ein Vorschlag erzeugt, z. B. <code>Film (1993) [UT, BluRay]</code>.</li><li>Sprache und Optionen auswählen.</li><li>Datei oder Dateien per Schaltfläche oder Drag-and-drop laden.</li><li>Die Vorschau prüfen und die Verarbeitung bestätigen.</li></ol>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Die Datei <code>MKVStandardizer.ini</code> liegt unter Windows neben der EXE und unter macOS unter <code>~/Library/Application Support/MKVStandardizer/</code>. Fehlende Schlüssel werden beim Laden automatisch nachgetragen.</p>
+<h3 id="abschnitt-general">Abschnitt [General]</h3>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Mögliche Werte</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>Language</code></td><td data-label="Mögliche Werte"><code>eng</code>, <code>ger</code>, <code>ita</code></td><td data-label="Standard"><code>eng</code></td><td data-label="Bedeutung">Sprache der Video-Tracks</td></tr><tr><td data-label="Schlüssel"><code>MovieNamingFormatIndex</code></td><td data-label="Mögliche Werte"><code>0</code> = <code>Titel [Jahr][UT] BluRay</code>, <code>1</code> = <code>Titel (Jahr) [UT, BluRay]</code></td><td data-label="Standard"><code>1</code></td><td data-label="Bedeutung">Film-Namensformat</td></tr><tr><td data-label="Schlüssel"><code>VideoTitleFormatIndex</code></td><td data-label="Mögliche Werte"><code>0</code> = Format 1 mit TMDb-ID, <code>1</code> = Format 2 mit kbps</td><td data-label="Standard"><code>0</code></td><td data-label="Bedeutung">Videotitelformat der Videospur</td></tr><tr><td data-label="Schlüssel"><code>DeleteOriginalFile</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>True</code></td><td data-label="Bedeutung">Originaldatei nach der Verarbeitung in den Papierkorb verschieben</td></tr><tr><td data-label="Schlüssel"><code>DeleteCopyFile</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>True</code></td><td data-label="Bedeutung">Backup-Kopie (<code>*.copy.mkv</code>) nach der Verarbeitung in den Papierkorb verschieben</td></tr><tr><td data-label="Schlüssel"><code>PlaySoundOnFinish</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>False</code></td><td data-label="Bedeutung">Am Ende einen Systemton abspielen</td></tr><tr><td data-label="Schlüssel"><code>EmptyTextBoxOnClick</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>True</code></td><td data-label="Bedeutung">Das Feld „Video track title“ beim Klick leeren</td></tr><tr><td data-label="Schlüssel"><code>ShowTooltips</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>True</code></td><td data-label="Bedeutung">Tooltips ein- und ausschalten</td></tr><tr><td data-label="Schlüssel"><code>WindowLeft</code></td><td data-label="Mögliche Werte">Ganzzahl</td><td data-label="Standard"><code>0</code></td><td data-label="Bedeutung">Gespeicherte Fensterposition (links)</td></tr><tr><td data-label="Schlüssel"><code>WindowTop</code></td><td data-label="Mögliche Werte">Ganzzahl</td><td data-label="Standard"><code>0</code></td><td data-label="Bedeutung">Gespeicherte Fensterposition (oben)</td></tr><tr><td data-label="Schlüssel"><code>HasWindowLocation</code></td><td data-label="Mögliche Werte"><code>True</code>, <code>False</code></td><td data-label="Standard"><code>False</code></td><td data-label="Bedeutung">Gespeicherte Fensterposition ist gültig</td></tr></tbody></table></div>
+<h3 id="abschnitt-colors">Abschnitt [Colors]</h3>
+<p>Alle Farbwerte sind Hex-Farben mit <code>#</code> (z. B. <code>#4E93CE</code>). <code>BorderRadius</code> ist eine Ganzzahl in Pixeln.</p>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Mögliche Werte</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>PanelBackground</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#222222</code></td><td data-label="Bedeutung">Hauptfläche (dunkles Panel)</td></tr><tr><td data-label="Schlüssel"><code>ControlBackground</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#2E2E2E</code></td><td data-label="Bedeutung">Hintergrund von Schaltflächen, Auswahlfeldern und Statusleiste</td></tr><tr><td data-label="Schlüssel"><code>TextBoxBackground</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#2D2D30</code></td><td data-label="Bedeutung">Hintergrund der Eingabefelder</td></tr><tr><td data-label="Schlüssel"><code>ControlBorder</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#3F3F46</code></td><td data-label="Bedeutung">Rahmenfarbe der Bedienelemente</td></tr><tr><td data-label="Schlüssel"><code>TextPrimary</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#E0E0E0</code></td><td data-label="Bedeutung">Beschriftungstext</td></tr><tr><td data-label="Schlüssel"><code>TextSecondary</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#C0C0C0</code></td><td data-label="Bedeutung">Sekundärer Text</td></tr><tr><td data-label="Schlüssel"><code>Accent</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#4E93CE</code></td><td data-label="Bedeutung">Auswahl, Schreibmarke, Häkchen und Hervorhebungen</td></tr><tr><td data-label="Schlüssel"><code>AccentHover</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#3A5F85</code></td><td data-label="Bedeutung">Akzent bei Mausberührung</td></tr><tr><td data-label="Schlüssel"><code>AccentForeground</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#FFFFFF</code></td><td data-label="Bedeutung">Schrift auf Akzentflächen</td></tr><tr><td data-label="Schlüssel"><code>FileButtonBorder</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#00FF00</code></td><td data-label="Bedeutung">Rahmenfarbe der SET-FILE-Schaltfläche</td></tr><tr><td data-label="Schlüssel"><code>CloseButtonBorder</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#FF0000</code></td><td data-label="Bedeutung">Rahmenfarbe der CLOSE- und ABORT-Schaltflächen</td></tr><tr><td data-label="Schlüssel"><code>StatusIdle</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#C0C0C0</code></td><td data-label="Bedeutung">Statusleiste: bereit</td></tr><tr><td data-label="Schlüssel"><code>StatusOk</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#00FF00</code></td><td data-label="Bedeutung">Statusleiste: fertig</td></tr><tr><td data-label="Schlüssel"><code>StatusError</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#FF0000</code></td><td data-label="Bedeutung">Statusleiste: Fehler</td></tr><tr><td data-label="Schlüssel"><code>DropdownHighlight</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#4E93CE</code></td><td data-label="Bedeutung">Hintergrund des gewählten Eintrags im Auswahlfeld</td></tr><tr><td data-label="Schlüssel"><code>DropdownHighlightHover</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#3A5F85</code></td><td data-label="Bedeutung">Hervorhebung bei Maus über dem gewählten Eintrag</td></tr><tr><td data-label="Schlüssel"><code>TextBoxBorderHover</code></td><td data-label="Mögliche Werte">Hex-Farbe</td><td data-label="Standard"><code>#4E93CE</code></td><td data-label="Bedeutung">Rahmenfarbe der Eingabefelder bei Mausberührung</td></tr><tr><td data-label="Schlüssel"><code>BorderRadius</code></td><td data-label="Mögliche Werte">Ganzzahl ab <code>0</code></td><td data-label="Standard"><code>5</code></td><td data-label="Bedeutung">Eckenradius in Pixeln (<code>0</code> = eckig)</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64).</li><li>Windows 10/11 x64.</li><li>.NET 8 Runtime.</li><li>Windows: externe Werkzeuge <code>mkvmerge.exe</code>, <code>mkvpropedit.exe</code> und <code>MediaInfo.exe</code> im Ordner <code>Software</code> neben der EXE.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Automatisierung (Finder)</td><td data-label="Kennung">–</td><td data-label="Wird benötigt für">Original- und Sicherungsdateien nach der Verarbeitung über den Finder in den Papierkorb verschieben</td><td data-label="Ohne Freigabe">Die Dateien werden nicht in den Papierkorb verschoben, sondern sofort gelöscht</td></tr></tbody></table></div>
+<h3 id="windows">Windows</h3>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Werkzeuge</strong> – die App prüft beim Start, ob die benötigten Werkzeuge vorhanden sind. Unter macOS erwartet sie <code>mkvmerge</code> und <code>mkvpropedit</code> aus MKVToolNix sowie <code>mediainfo</code>, unter Windows im Ordner <code>Software</code> neben der EXE. Fehlt etwas, zeigt die App einen Installationshinweis oder sperrt die Bedienung.</li><li><strong>Medienanalyse</strong> – <code>MediaInfo</code> wird per XML-Ausgabe ausgewertet.</li><li><strong>Log</strong> – <code>MKVStandardizer.log</code> liegt unter Windows neben der EXE und unter macOS unter <code>~/Library/Application Support/MKVStandardizer/</code>.</li><li><strong>Batch-Dateien</strong> – bei mehreren Dateien liest die App zusätzlich <code>titles.txt</code> für die Video-Titel und <code>names.txt</code> für die neuen Dateinamen; leere oder fehlende Zeilen fallen auf das Standardverhalten zurück, eine abweichende Zeilenanzahl erzeugt eine Warnung.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Wenn das Feld „File name“ leer bleibt, wird der Original-Dateiname verwendet.</li><li>Bei Namenskonflikten erzeugt die Verarbeitung automatisch ein Zeitstempel-Suffix.</li><li>Während der Verarbeitung erscheint ein Abbrechen-Knopf, ohne dass Eingabefelder geleert werden.</li><li>Details zu Fehlern und Verarbeitungsschritten landen in der Logdatei.</li></ul>
+    <p class="back"><a href="../../msd/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

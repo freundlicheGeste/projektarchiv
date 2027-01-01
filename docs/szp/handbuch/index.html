@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slimzip – Handbuch · Das Archiv</title>
+<meta name="description" content="Slimzip: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/szp/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../szp/index.html">Slimzip</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Slimzip</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 111</p>
+      <h1>Slimzip</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ol><li><code>https://&lt;worker&gt;.&lt;subdomain&gt;.workers.dev</code> oder die eigene Domain öffnen. Unter <code>/admin</code> liegt der Admin-Bereich. Der Umschalter Classic/Modern mittig im Header wechselt das Erscheinungsbild der Startseite.</li><li>Auf der Startseite die Ziel-URL eintragen und „Kürzen“ drücken. Beim ersten Mal fragt Slimzip nach dem persönlichen Zugangscode. Danach merkt sich der Browser den Code. Über „Zugangscode ändern“ neben der Kürzel-Option lässt er sich ersetzen.</li><li>Wer einen Einladungslink <code>https://…/#code=…</code> öffnet, bekommt den Code automatisch gespeichert. Der Code wird dabei nicht an den Server übertragen, sondern erst beim Erstellen als Kopfzeile gesendet.</li><li>Im Admin-Bereich mit dem Admin-Token anmelden. Der Reiter „Links“ enthält das Formular für Admin-Links und die Liste aller Links mit Kopieren, Öffnen, Ziel ändern und Löschen.</li><li>Der Reiter „Zugänge“ legt mit Name und „Links pro Tag“ einen neuen Freundeszugang an. Der erzeugte Code und der Einladungslink erscheinen einmalig mit Kopieren-Schaltflächen. In der Liste darunter lassen sich Zugänge bearbeiten, deaktivieren oder löschen.</li><li>In der Android-App wird beim ersten Start der Zugangscode oder der komplette Einladungslink eingefügt und gespeichert. Danach genügt auf dem Hauptbildschirm ein Tipp auf „Kürzen“. Alternativ wird eine URL aus einer anderen App über „Teilen → Slimzip“ direkt gekürzt.</li></ol>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Kostenloses Cloudflare-Konto.</li><li>Node.js mit npm.</li><li>D1-Datenbank <code>slimzip-db</code>.</li><li>Optional eine eigene Domain, deren DNS-Zone in Cloudflare liegt.</li><li>Für die Android-App: Android 8.0 (API 26) oder neuer.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Der Worker benötigt keine besonderen Berechtigungen. Der Dienst läuft bei Cloudflare. Im Browser werden der Zugangscode und die Liste der zuletzt erstellten Links im lokalen Speicher abgelegt, der Admin-Token nur im Sitzungsspeicher des Tabs.</p>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Internet</td><td data-label="Kennung"><code>android.permission.INTERNET</code></td><td data-label="Wird benötigt für">Verbindung zum Kurzlinkdienst</td><td data-label="Ohne Freigabe">Links können nicht gekürzt und der Zugangscode nicht geprüft werden</td></tr></tbody></table></div>
+<h2 id="technik">Technik</h2>
+<ul><li>Ein Worker (<code>src/worker.js</code>) liefert die statischen Dateien aus <code>public/</code> aus, übernimmt Weiterleitung und API und speichert Links sowie Zugänge in D1.</li><li>Admin-Endpunkte verlangen <code>Authorization: Bearer &lt;ADMIN_TOKEN&gt;</code>. Der Token-Vergleich läuft zeitkonstant über SHA-256, die Zugangscode-Prüfung ebenfalls über SHA-256.</li><li>Weiterleitungen antworten mit Status 302, <code>Location</code>-Kopfzeile und <code>Cache-Control: no-store</code>. <code>HEAD</code> leitet ebenfalls um, zählt aber keinen Klick.</li><li>Jede HTML-Antwort trägt eine strenge Content-Security-Policy ohne Inline-Skripte und Inline-Styles, dazu <code>X-Content-Type-Options</code>, <code>Referrer-Policy</code> und <code>X-Frame-Options</code>. Startseite und Admin-Bereich laden keine externen Ressourcen.</li><li>Die Android-App nutzt Kotlin und Jetpack Compose. Der Zugangscode wird verschlüsselt gespeichert, die lokale Liste der zuletzt gekürzten Links einfach. Die App spricht ausschließlich per HTTPS mit dem Worker, die Basis-URL ist fest eingetragen. Geteilte URLs empfängt sie über einen Teilen-Eintrag.</li><li><strong>Endpunkte</strong>:</li><li><code>GET /</code> – Startseite</li><li><code>GET /admin</code> – Admin-Seite</li><li><code>GET /&lt;kürzel&gt;</code> – Weiterleitung oder 404-Seite</li><li><code>GET /v1/health</code> – Erreichbarkeitsprüfung</li><li><code>GET /v1/access</code> – Zugangscode prüfen, Kopfzeile <code>X-Access-Code: &lt;code&gt;</code>, Antwort mit Name, Tageslimit, heute genutzt und Restkontingent</li><li><code>POST /v1/links</code> – Kurzlink als Freund anlegen, Kopfzeile <code>X-Access-Code: &lt;code&gt;</code>, Body <code>{ "targetUrl": "https://…", "code": "optional" }</code></li><li><code>GET /v1/admin/links</code> – alle Kurzlinks mit Klickzahl und Zuordnung (Admin)</li><li><code>POST /v1/admin/links</code> – Kurzlink als Admin anlegen, Body <code>{ "targetUrl": "https://…", "code": "optional" }</code></li><li><code>PATCH /v1/admin/links/&lt;kürzel&gt;</code> – Ziel ändern, Body <code>{ "targetUrl": "https://…" }</code></li><li><code>DELETE /v1/admin/links/&lt;kürzel&gt;</code> – Kurzlink löschen</li><li><code>GET /v1/admin/access-codes</code> – alle Zugänge ohne Code und Hash</li><li><code>POST /v1/admin/access-codes</code> – Zugang anlegen, Body <code>{ "label": "Name", "dailyLimit": 25 }</code>, Antwort enthält den Code einmalig</li><li><code>PATCH /v1/admin/access-codes/&lt;id&gt;</code> – Name, Tageslimit oder <code>active</code> ändern</li><li><code>DELETE /v1/admin/access-codes/&lt;id&gt;</code> – Zugang löschen, Zuordnung bestehender Links wird entfernt</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Kostenloses Kontingent</strong> – Cloudflare Workers Free erlaubt 100.000 Aufrufe pro Tag, D1 100.000 Schreibvorgänge pro Tag. Da jeder Klick einen Schreibvorgang auslöst, liegt die praktische Obergrenze bei etwa 100.000 Klicks pro Tag.</li><li><strong>Öffentliche Links</strong> – Wer ein Kürzel kennt, wird weitergeleitet. Keine vertraulichen Daten in Ziel-URLs oder Query-Parameter legen, da sie in der Admin-Seite und im Browserverlauf sichtbar sind.</li><li><strong>Zugangscodes</strong> – Geht ein Code verloren, wird ein neuer Zugang angelegt und der alte deaktiviert oder gelöscht. Das Tageslimit zählt ab Mitternacht UTC.</li><li><strong>Admin-Token</strong> – lang und zufällig wählen, z. B. mit <code>openssl rand -hex 32</code>, und niemals ins Repository schreiben.</li><li><strong>Kein Tracking</strong> – Außer Klickzahl und letztem Klickzeitpunkt werden keine Nutzungsdaten gespeichert. Die Admin-Seite trägt <code>noindex</code>, Weiterleitungen senden <code>X-Robots-Tag: noindex</code>.</li><li><strong>Eigene Domain</strong> – Die Domain als Custom Domain im Cloudflare-Dashboard hinzufügen oder <code>routes</code> in <code>wrangler.toml</code> aktivieren. Die in der D1-Datenbank gespeicherten Kürzel sind domainunabhängig. Neue Links verwenden automatisch die Domain, unter der die Startseite aufgerufen wird.</li></ul>
+    <p class="back"><a href="../../szp/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

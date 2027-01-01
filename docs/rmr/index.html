@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repo Manager · Das Archiv</title>
+<meta name="description" content="RepoManager ist eine macOS-App zur Verwaltung der GitHub-Repositories eines Kontos.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/rmr/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Repo Manager</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 79</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/rmr.png?v=dc3f8f2b" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Repo Manager</h1>
+        <p class="chapter-sub">Version 0.3.0 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>RepoManager ist eine macOS-App zur Verwaltung der GitHub-Repositories eines Kontos. Sie listet alle Repositories mit Sichtbarkeit und Archivstatus und erlaubt es, ein Repository zu archivieren oder wieder freizugeben sowie zwischen privat und öffentlich umzustellen. Zusätzlich kann ein Repository gelöscht und aus dem Inhalt eines beliebigen lokalen Ordners als frischer Stand mit einem einzigen Commit neu angelegt werden, sodass keine älteren Git-Commits online bleiben. Den Quellordner findet die App passend zum Repository-Namen im Projektordner selbst. Enthält der Ordner <code>docs/index.html</code>, aktiviert sie GitHub Pages automatisch. Bei einer nicht aktuellen Website kann sie diese auf Wunsch vor dem Hochladen neu bauen. Der Zugang läuft über ein persönliches Zugangstoken, das ausschließlich im macOS-Schlüsselbund liegt, und jeder Löschvorgang verlangt die Eingabe des Repository-Namens.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Konto</strong> – Anmeldung über ein persönliches Zugangstoken (classic) mit den Rechten <code>repo</code> und <code>delete_repo</code>. Das Token wird im Schlüsselbund gespeichert und nie im Klartext angezeigt. Ohne gespeichertes Token führt eine Willkommensansicht direkt zur Eingabe des Tokens. Über „Entfernen“ wird es gelöscht.</li><li><strong>Repository-Liste</strong> – Seitenleiste mit allen Repositories des Kontos, Name, Sichtbarkeit und Archivstatus. Das Suchfeld und die Schnellfilter „Alle“, „Öffentlich“, „Privat“ und „Archiviert“ grenzen die Liste ein.</li><li><strong>Kontextmenü</strong> – Rechtsklick auf ein Repository in der Liste: Archivieren bzw. Archiv aufheben, Sichtbarkeit wechseln, Namen kopieren oder auf GitHub öffnen.</li><li><strong>Detailansicht</strong> – zeigt Name, vollständigen Namen, Beschreibung und Status des ausgewählten Repositories mit den passenden Aktionen.</li><li><strong>Archivieren</strong> – ein Repository archivieren oder das Archiv wieder aufheben.</li><li><strong>Sichtbarkeit</strong> – ein Repository auf privat oder öffentlich umstellen. Bei archivierten Repositories ist die Aktion gesperrt und mit einem Hinweis versehen.</li><li><strong>Auf GitHub öffnen</strong> – öffnet das Repository im Standardbrowser.</li><li><strong>Löschen</strong> – ein Repository endgültig löschen, abgesichert durch die Eingabe des Repository-Namens.</li><li><strong>Löschen und neu anlegen</strong> – ein Repository löschen und sofort aus dem Inhalt eines lokalen Ordners als frischer Stand neu anlegen. Der Ordner wird in einem temporären Arbeitsordner als Git-Repository erfasst, mit einem einzelnen Commit „Initial commit“ versehen und nach <code>main</code> gepusht. Alte Commits werden nicht übernommen und der lokale Ordner bleibt unverändert.</li><li><strong>GitHub Pages</strong> – enthält der Quellordner <code>docs/index.html</code>, wird GitHub Pages nach dem Push automatisch auf <code>main /docs</code> gestellt. Liegt <code>index.html</code> direkt im Ordner, wird <code>main /</code> verwendet.</li><li><strong>Website-Bau vor dem Hochladen</strong> – enthält der Quellordner ein Build-Script <code>work/web-*/build-web.sh</code>, prüft die App vor dem Neuaufbau, ob die Quellen neuer sind als <code>docs/index.html</code> oder ob Projekte in <code>docs/</code> fehlen. Ist der Stand nicht aktuell, ist „Website vor dem Hochladen neu bauen“ im Dialog bereits angehakt. Der Schalter lässt sich auch bei aktuellem Stand setzen. Schlägt der Build fehl, bleibt das Repository unverändert.</li><li><strong>Protokoll</strong> – jede Aktion der laufenden Sitzung mit Zeitstempel, über die Symbolleiste oder ⌘L ein- und ausklappbar und jederzeit leerbar.</li><li><strong>Symbolleiste</strong> – native Werkzeugleiste mit „Aktualisieren“ (⌘R), „Protokoll“ (⌘L) und „Einstellungen“ (⌘,).</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.0</span><span class="date">01.01.2027</span><span class="change">Prüft vor dem Neuaufbau, ob die Website in docs/ aktuell ist, und baut sie auf Wunsch im Dialog vor dem Hochladen neu; schlägt der Build fehl, bleibt das Repository unverändert</span></li><li><span class="version">0.2.0</span><span class="date">01.01.2027</span><span class="change">Neuaufbau lädt einen frischen Stand mit einem einzigen Commit ohne alte Git-Historie hoch, aktiviert GitHub Pages bei docs/index.html automatisch und findet den Quellordner im Projektordner selbst</span></li><li><span class="version">0.1.0</span><span class="date">30.12.2026</span><span class="change">Neue Oberfläche: Seitenleiste mit Suche, Filtern, Pfeiltastensteuerung und Kontextmenü, Detailansicht mit Aktionen, ein- und ausklappbares Protokoll, Token-Eingabe direkt im Fenster, eigenes Einstellungsfenster, native Symbolleiste und neues App-Icon</span></li></ol><p class="more"><a href="../rmr/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../rmr/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../rmr/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../rmp/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Rempelpiste</span></a><a class="pager-next" href="../rot/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Rule of Three</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Lister · Das Archiv</title>
+<meta name="description" content="FolderLister erstellt aus Ordnern, Dateien oder per Drag &amp; Drop abgelegten Quellen Textlisten und Bäume.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fls/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Folder Lister</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 108</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/fls.png?v=29a1da22" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Folder Lister</h1>
+        <p class="chapter-sub">Version 0.0.2 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FolderLister erstellt aus Ordnern, Dateien oder per Drag &amp; Drop abgelegten Quellen Textlisten und Bäume. Zur Wahl stehen Namen, relative Pfade, Ordnerlisten, ein ASCII-Baum und ein Markdown-Baum mit relativen Links. Endungs- und Musterfilter, eine bearbeitbare Ausschlussliste und vorgefertigte Vorlagen grenzen den Inhalt ein. Eine Vorschau zeigt das Ergebnis vor dem Schreiben. Zusätzlich lässt sich die App über die Kommandozeile starten.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Quellen</strong> – ein Ordner oder mehrere Dateien und Ordner lassen sich über Schaltflächen wählen oder auf das Fenster ziehen. Mehrere Quellen stehen gemeinsam in einer Liste, zuletzt verwendete Ordner als Auswahl bereit. Dateipfade als Startargument, etwa über „Senden an“, werden direkt als Quellen übernommen.</li><li><strong>Formate</strong> – <code>Namen</code> (wahlweise ohne Endung, ohne Duplikate), <code>Pfade</code> (relativ zur Quelle, bei mehreren Quellen mit Quellordnername davor), <code>Nur Ordner</code>, <code>Baum (Text)</code> mit <code>├──</code>/<code>└──</code> und <code>Baum (Markdown)</code> als verschachtelte Liste, wahlweise mit relativen Links wie <code>[Datei.md](&lt;ordner/Datei.md&gt;)</code>.</li><li><strong>Umfang</strong> – Dateien und Ordner, nur Dateien oder nur Ordner, Unterordner ein- oder ausschließen, Tiefe unbegrenzt oder auf 1, 2, 3 oder 5 Ebenen begrenzt.</li><li><strong>Sortierung</strong> – natürliche Reihenfolge („Folge 2“ vor „Folge 10“), Änderungsdatum oder Größe, jeweils optional mit Ordnern zuerst. Bäume sortieren Ordner zuerst, danach alphabetisch.</li><li><strong>Filter</strong> – Endungsliste (z. B. <code>mp4, mkv</code>), Namens- oder Mustermuster (z. B. <code>Cover*, *.nfo</code>), eigene Ausschlussmuster (eins pro Zeile, Platzhalter <code>*</code> und <code>?</code>) und abschaltbare Standard-Ausschlüsse. Zu diesen gehören <code>.DS_Store</code>, <code>Thumbs.db</code>, <code>desktop.ini</code>, <code>._*</code>, <code>.Spotlight-V100</code>, <code>.Trashes</code>, <code>.fseventsd</code>, <code>.git</code>, <code>.vs</code>, <code>obj</code>, <code>bin</code>, <code>node_modules</code>, <code>.idea</code>, <code>__pycache__</code>, <code>.gradle</code>, <code>dist</code>, <code>target</code>, <code>$RECYCLE.BIN</code>, <code>System Volume Information</code> und <code>*.app</code>. Versteckte Dateien werden nur auf Wunsch einbezogen, symbolische Verknüpfungen nicht verfolgt.</li><li><strong>Vorlagen</strong> – <code>Alles als Namen</code>, <code>Alle Pfade</code>, <code>Nur Ordner</code>, <code>Filme &amp; Serien</code> (<code>mp4, mkv, avi, mov, m4v, webm, ts, mpg, mpeg, wmv</code> ohne Endung), <code>Markdown-Baum</code> (nur <code>.md</code> mit Links) und <code>Projektbaum</code> (Textbaum mit Standard-Ausschlüssen). Jede Änderung an einer Einstellung wechselt auf <code>Eigene Einstellungen</code>.</li><li><strong>Details</strong> – optional Größe und Änderungsdatum in Spalten hinter den Einträgen sowie eine Kopf- und Summenzeile mit Quellen, Zeitpunkt, Anzahl Dateien und Ordner, übersprungenen Einträgen und Gesamtgröße.</li><li><strong>Vorschau und Ablage</strong> – die Vorschau zeigt bis zu 1.200 Zeilen. „Kopieren“ legt den vollständigen Text in die Zwischenablage, „Öffnen“ und „Im Ordner zeigen“ erreichen die zuletzt geschriebene Datei. Die Ausgabe landet ohne eigenen Namen im Quellordner als <code>&lt;Quelle&gt;_&lt;yyyy-MM-dd_HH-mm-ss&gt;.txt</code> bzw. <code>.md</code>. Eigener Dateiname, fester Zielordner, UTF-8 mit oder ohne BOM und LF oder CRLF sind einstellbar.</li><li><strong>Hintergrundlauf</strong> – Sammeln und Schreiben laufen im Hintergrund mit Fortschrittsanzeige und Abbruch, ein Abbruch schreibt keine Datei. Nicht lesbare Ordner werden übersprungen, gezählt und mit Pfad und Ursache protokolliert.</li><li><strong>Kommandozeile</strong> – <code>FolderLister --folder &lt;Ordner&gt; --out &lt;Datei&gt; --mode tree --ext md</code> erzeugt dieselbe Ausgabe ohne Fenster. <code>--help</code> listet alle Optionen, darunter <code>--preset</code>, <code>--include</code>, <code>--exclude</code>, <code>--hidden</code>, <code>--depth</code>, <code>--details</code>, <code>--summary</code>, <code>--bom</code>, <code>--crlf</code> und <code>--open</code>.</li><li><strong>Protokoll</strong> – einklappbare Karte in der Seitenleiste mit Zeitstempel <code>HH:mm:ss</code>, höchstens 400 Zeilen und „Leeren“.</li><li><strong>Senden an (Windows)</strong> – legt in den Einstellungen eine Verknüpfung im „Senden an“-Ordner an, sodass markierte Dateien und Ordner per Rechtsklick als Quellen übergeben werden.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.2</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.0.1</span><span class="date">27.12.2026</span><span class="change">Erstversion: Quellen, Formate, Bäume, Filter, Vorlagen, Vorschau, Einstellungen und Kommandozeile</span></li></ol><p class="more"><a href="../fls/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fls/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fls/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fdl/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Folder Lens</span></a><a class="pager-next" href="../fsy/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Folder Sync</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

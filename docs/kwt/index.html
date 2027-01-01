@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keep Awake Test · Das Archiv</title>
+<meta name="description" content="KeepAwakeTest ist eine Menüleisten-App für den Mac, die den automatischen Ruhezustand verhindert und zusätzlich eine Lizenzprüfung mitbringt.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/kwt/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Keep Awake Test</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 99</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/kwt.png?v=a6f7e00a" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Keep Awake Test</h1>
+        <p class="chapter-sub">Version 0.1.5 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>KeepAwakeTest ist eine Menüleisten-App für den Mac, die den automatischen Ruhezustand verhindert und zusätzlich eine Lizenzprüfung mitbringt. Sie startet nur mit einer gültigen, digital signierten Lizenzdatei, die an ein Gerät gebunden oder für die Online-Aktivierung vorgesehen ist. Auf Wunsch bleibt auch das Display wach, und ein grüner Rahmen erinnert an den aktiven Zustand. Ein Akku-Schutz beendet das Wachhalten bei niedrigem Ladestand, ein Zeitlimit legt den Mac automatisch schlafen. Ohne gültige Lizenz zeigt die App nur das Lizenzfenster und hält den Mac nicht wach.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Lizenzpflicht beim Start</strong> – ohne gültige Lizenzdatei erscheint das Lizenzfenster mit der Geräte-ID und „Lizenzdatei laden …“. Statusleiste und Wachhalten starten erst nach erfolgreicher Prüfung.</li><li><strong>Gerätebindung</strong> – die Lizenzdatei trägt eine ECDSA-P-256-Signatur und wird vollständig offline geprüft. Eine gerätegebundene Lizenz gilt nur auf dem Mac mit passender Geräte-ID, veränderte Inhalte werden abgelehnt.</li><li><strong>Online-Aktivierung</strong> – geräteunabhängige Lizenzen aktiviert die App beim Laden am Lizenzserver für diesen Mac und speichert das signierte Aktivierungstoken. Danach prüft sie die Lizenz offline. Fehler wie eine erreichte Gerätegrenze, ein Widerruf oder ein nicht erreichbarer Server erscheinen im Lizenzfenster.</li><li><strong>Online-Prüfung beim Start</strong> – bei online aktivierten Lizenzen fragt die App den Lizenzstatus am Server ab. Ist die Lizenz widerrufen oder der Mac nicht mehr registriert, endet der Zugriff und das Lizenzfenster erscheint. Ohne Serververbindung läuft die App bis zu 14 Tage seit der letzten erfolgreichen Prüfung weiter. Ein gültiger, signierter Prüfnachweis lässt sich nicht durch Ändern lokaler Dateien verlängern. Fehlt ein gültiger Nachweis oder ist die Frist abgelaufen, prüft die App zuerst online und startet nur bei gültiger Antwort.</li><li><strong>Lizenzkarte</strong> – in den Einstellungen stehen Käufername und E-Mail aus der signierten Lizenz sowie Lizenz-ID, Gerätenutzung (z. B. 2/3), unterstützte Major-Versionen und Ablaufdatum. Die Gerätezahl holt die App beim Aktivieren und beim Öffnen der Einstellungen vom Server und speichert sie zwischen.</li><li><strong>Gerät deaktivieren</strong> – bei online aktivierten Lizenzen gibt „Dieses Gerät deaktivieren“ den Geräteplatz am Server frei, löscht Lizenz und Token lokal und beendet die App. Danach lässt sich die Lizenz auf einem anderen Gerät aktivieren. Bei gerätegebundenen Lizenzen weist die Karte auf eine neue Lizenz hin.</li><li><strong>Versionen und Ablauf</strong> – die Lizenz gilt für die angegebene Major-Version und bei gesetztem Ablaufdatum bis zu diesem Tag (UTC).</li><li><strong>Lizenzspeicher</strong> – eine gültige Lizenz und ein Aktivierungstoken liegen im Anwendungsordner der App und können bei Bedarf erneut geladen werden.</li><li><strong>Mac wachhalten</strong> – der Knopf „Wachhalten starten“ im Popover verhindert das automatische Einschlafen des Macs. Die Wachhaltung läuft, bis sie wieder gestoppt wird.</li><li><strong>Display wachhalten</strong> – hält zusätzlich das Display wach.</li><li><strong>Aktiv-Rahmen</strong> – ein grüner Rahmen mit dem Hinweis „Mac bleibt wach“ erscheint auf allen Displays. Der Rahmen lässt sich auf das ganze Display ausweiten, der Hinweis ausblenden und unten anzeigen.</li><li><strong>Akku-Schutz</strong> – fällt der Akkustand ohne Netzteil auf 10 % oder weniger, beendet die App die Wachhaltung und meldet dies mit einer Benachrichtigung und einem Warnton. Wird das Netzteil wieder angeschlossen, bleibt die Wachhaltung aus.</li><li><strong>Auto-Schlaf</strong> – legt den Mac nach einem Intervall (10, 15, 20, 30 oder 45 Minuten sowie 1, 1,5, 2, 3, 4, 6 oder 8 Stunden) oder zu einer festen Uhrzeit (<code>HH:mm</code>) schlafen. Im Popover läuft eine Restzeit-Anzeige. Beim Auslösen wird zuerst die Wachhaltung beendet, danach schläft der Mac. Eine ungültige Uhrzeit wird rot unter dem Feld gemeldet. Liegt die Uhrzeit in der Vergangenheit, wählt die App den nächsten Tag.</li><li><strong>Vorwarnung</strong> – eine Minute vorher erscheint ein Warnfenster mit App-Symbol und Sekunden-Countdown. „Abbrechen“ stoppt den Timer, „Wegklicken“ blendet nur das Fenster aus. Ohne Klick blendet es sich 20 Sekunden vorher aus. Alternativ erscheint eine Systemmitteilung mit „Abbrechen“.</li><li><strong>Berechtigungen</strong> – die App prüft beim Start und beim Planen eines Timers den Status von Mitteilungen und Automatisierung. Fehlende Freigaben fragt sie an oder öffnet die passende Systemeinstellungs-Seite. Ohne Automatisierung schlägt der Auto-Schlaf fehl und wird gemeldet.</li><li><strong>Sofort schlafen</strong> – „Jetzt schlafengehen“ legt den Mac sofort schlafen und beendet vorher die Wachhaltung.</li><li><strong>Menüleiste</strong> – bei aktivem Timer zeigt das Symbol ein Uhr-Badge, der Hinweistext die Zielzeit. Die Restzeit lässt sich als Countdown neben dem Symbol anzeigen (<code>H:MM</code> bzw. <code>M:SS</code>).</li><li><strong>Ton-Feedback</strong> – ein kurzer Klang bestätigt das Ein- und Ausschalten.</li><li><strong>Bei Anmeldung starten</strong> – startet die App automatisch mit dem Mac (ab macOS 13).</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.5</span><span class="date">27.12.2026</span><span class="change">Aktivierungsserver auf die Cloudflare-Subdomain freundlichegeste umgestellt (licserver.freundlichegeste.workers.dev)</span></li><li><span class="version">0.1.4</span><span class="date">27.12.2026</span><span class="change">Aktivierungsserver auf die neue Cloudflare-Adresse licserver.fg.workers.dev umgestellt</span></li><li><span class="version">0.1.3</span><span class="date">26.12.2026</span><span class="change">Lokalen Prüfnachweis vor dem Start validieren; ohne gültigen Nachweis erst Online-Prüfung mit Prüffenster, danach Start nur bei gültiger Serverantwort</span></li></ol><p class="more"><a href="../kwt/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../kwt/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../kwt/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../kaw/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Keep Awake</span></a><a class="pager-next" href="../kfg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Key Forge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

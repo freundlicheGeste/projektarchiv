@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audio Slim · Das Archiv</title>
+<meta name="description" content="AudioSlim verkleinert die Tonspuren vorhandener Videodateien, ohne das Bild neu zu kodieren.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/asl/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Audio Slim</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 67</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/asl.png?v=29a004b0" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Audio Slim</h1>
+        <p class="chapter-sub">Version 0.1.1 · Entstanden im November 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>AudioSlim verkleinert die Tonspuren vorhandener Videodateien, ohne das Bild neu zu kodieren. Es liest die Spuren mit ffprobe ein, zeigt Format, Kanäle, Bitrate und Größe je Spur und lässt für jede Spur ein Ziel wählen: kopieren, auf AC-3 mit 640, 448, 320, 224 oder 192 kbit/s umkodieren oder entfernen. Der neue Container entsteht mit ffmpeg in wenigen Sekunden bis Minuten, weil Video und Untertitel unverändert durchgereicht werden. Typischer Fall: eine 2.0-Spur mit 1536 kbit/s DTS-Kern, die über zwei Stunden 1,1 GB belegt und mit AC-3 224 auf 0,2 GB kommt.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Dateiformate und Analyse</strong> – liest MKV, MP4, M4V und MOV ein und zeigt je Tonspur Format, Kanäle, Bitrate und Größe.</li><li><strong>Spurziele</strong> – je Tonspur wählbar: kopieren, AC-3 640/448/320/224/192 oder entfernen.</li><li><strong>Vorschlag</strong> – setzt verlustfreie und DTS-Spuren auf AC-3 (5.1/7.1 → 448, 2.0 → 224, mono → 192). Vorhandenes AC-3 bleibt kopiert.</li><li><strong>Umwandeln</strong> – schreibt je Datei eine neue Fassung. Die Fußzeile zeigt die Summe vorher → nachher und die Ersparnis.</li><li><strong>Bild und Untertitel</strong> – werden immer kopiert (<code>-c:v copy</code>, <code>-c:s copy</code>) und nie neu kodiert.</li><li><strong>Kapitel und globale Tags</strong> – werden übernommen (<code>-map_chapters 0</code>, <code>-map_metadata 0</code>).</li><li><strong>Sprache und Standardkennung</strong> – werden aus der Quelle übernommen. Genau eine Tonspur bleibt Standard.</li><li><strong>Spurtitel</strong> – neu kodierte Spuren erhalten je nach Einstellung den Codec-Namen, Codec und Zielrate oder bleiben unverändert. Alte Codec-Namen und Raten werden erkannt, zum Beispiel „English Dolby Digital 5.1 (UHD Blu-ray)“ → „English AC-3 5.1 (UHD Blu-ray)“.</li><li><strong>Größenschätzung</strong> – die neue Dateigröße ergibt sich aus alter Dateigröße minus alten Tonbytes plus neuen Tonbytes. Fehlt bei DTS-HD oder PCM die Bitrate, rechnet die App mit einem Erfahrungswert (DTS-HD 5.1 ≈ 3000, PCM ≈ 768 je Kanal) und kennzeichnet ihn mit „≈“. Nach dem Lauf zeigt die Liste die tatsächlich geschriebene Größe.</li><li><strong>Ausgabe</strong> – ohne Ausgabeordner liegt die neue Datei neben der Quelle. Der Namenszusatz steht vor der Endung. Optional wandert die Quelldatei nach erfolgreichem Schreiben in den Papierkorb.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.1</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.1.0</span><span class="date">13.11.2026</span><span class="change">Spurtitel wählbar (neue Karte „Spurtitel“ mit Auswahlfeld): Codec ersetzen, Codec ersetzen und Rate anhängen oder Originaltitel unverändert; der Pfeil mit Änderungsprotokoll entfällt, „Dolby Digital“, „E-AC-3“, „AAC“ und alte Raten im Titel werden erkannt; dazu Menüs in den Spurzeilen sichtbar (Tabellenfläche ohne Clipping)</span></li><li><span class="version">0.0.3</span><span class="date">13.11.2026</span><span class="change">Tonspuren: Auswahlmenü je Spur liegt jetzt über den folgenden Zeilen und Karten (Zeile als <code>AppDropdownRow</code>, Karten über <code>AppCard</code>); Feldhöhe auf die verbindlichen 34 pt gesetzt</span></li></ol><p class="more"><a href="../asl/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../asl/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../asl/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../amr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">App Mirror</span></a><a class="pager-next" href="../bdg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Badge Gone</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

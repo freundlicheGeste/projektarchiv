@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Das Archiv</title>
+<link>https://freundlichegeste.github.io/projektarchiv/</link>
+<description>Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.</description>
+<language>de</language>
+<generator>Das Archiv</generator>
+<ttl>1440</ttl>
+<lastBuildDate>Fri, 01 Jan 2027 01:08:43 +0000</lastBuildDate>
+<atom:link href="https://freundlichegeste.github.io/projektarchiv/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Funkpost 0.11.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</guid>
+<pubDate>Fri, 01 Jan 2027 01:08:43 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Desktop: PIN-Schutz für Raum und LAN – PIN im Kopfbereich setzen, Sender werden vor dem Senden zur Eingabe aufgefordert, falscher PIN lehnt ab</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Repo Manager 0.3.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#v0.3.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#v0.3.0</guid>
+<pubDate>Fri, 01 Jan 2027 01:06:40 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Prüft vor dem Neuaufbau, ob die Website in docs/ aktuell ist, und baut sie auf Wunsch im Dialog vor dem Hochladen neu; schlägt der Build fehl, bleibt das Repository unverändert</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.11.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Android: PIN-Schutz für Raum und LAN – PIN im Raum setzen, PIN-Abfrage vor dem Senden, falscher PIN lehnt ab</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.11.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: PIN-Schutz für den Empfang – vier- bis achtstelliger PIN, Sender werden vor dem Senden zur Eingabe aufgefordert, falsche PIN lehnt ab</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.11.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.11.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Version an die Web-Fassung angeglichen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.10.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Android: Auto-Speichern in einen festen Zielordner für Raum- und LAN-Empfang</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.10.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Desktop: Auto-Speichern in einen festen Zielordner für Raum- und LAN-Empfang</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.10.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: Kollisionsmodus Nachfragen – bei doppeltem Dateinamen entscheidet der Empfänger zwischen Umbenennen und Originalname</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.10.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.10.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Version an die Web-Fassung angeglichen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.9.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Desktop: Mehrere empfangene Dateien als ZIP speichern</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.9.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: Annahme-Modus „Alle annehmen“ als Opt-in für Geräte ohne Vertrauensliste</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.9.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.9.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Version an die Web-Fassung angeglichen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.8.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.8.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.8.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: Mehrere empfangene Dateien als ZIP speichern, Zwischenablage-Knopf im Nachrichtenfeld, Auto-Download für vertraute Abläufe zuschaltbar</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.8.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.8.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.8.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Version an die Web-Fassung angeglichen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.7.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.7.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.7.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: Automatische Erkennung im selben Netz über den Worker, Ende-zu-Ende-Schlüssel pro Gerätepaar per ECDH, Karte „Im selben Netz“ mit direktem Öffnen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.7.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.7.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.7.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Route /ws?nearby=1 gruppiert Clients nach öffentlicher IP, verschlüsselte Signale und Relay-Daten zwischen Geräten im selben Netz</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.6.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Android: Empfangene Ordner über „Alle speichern“ mit Pfadstruktur in einen gewählten Ordner sichern, Pfadanzeige in der Dateiliste, Pfadangabe auch im LAN-Modus</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.6.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web: Kollisionsmodus Zähler oder Zeitstempel für empfangene Dateinamen umschaltbar</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.6.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.6.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Desktop: Kollisionsmodus Zähler oder Zeitstempel im Kopfbereich umschaltbar, auch im LAN-Modus</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.5.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.5.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.5.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Web, Desktop, Android: Automatisches Verbinden mit einem gepaarten Gerät, sobald es online ist, nachdem der Raum zuvor verlassen wurde</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Funkpost 0.5.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.5.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/fnp/changelog/#v0.5.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<category>Rust</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Worker: Version an die Web-Fassung angeglichen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/fnp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Repo Manager 0.2.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#v0.2.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rmr/changelog/#v0.2.0</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<description><![CDATA[<p>Neuaufbau lädt einen frischen Stand mit einem einzigen Commit ohne alte Git-Historie hoch, aktiviert GitHub Pages bei docs/index.html automatisch und findet den Quellordner im Projektordner selbst</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Gnome Defense 0.0.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/gnm/changelog/#v0.0.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/gnm/changelog/#v0.0.9</guid>
+<pubDate>Thu, 31 Dec 2026 23:00:28 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Null in der Pixelschrift klarer dargestellt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/gnm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Cluck Snack 0.2.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.2.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.2.0</guid>
+<pubDate>Thu, 31 Dec 2026 22:26:48 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Hof-Events nach Abendbrot (Goldregen, Futterrausch, Sturmwarnung), Eierkorb mit fünf besonderen Eiern und Regal im Stall, optionale Steuerung über Bildschirmhälften</p><p><a href="https://freundlichegeste.github.io/projektarchiv/csn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Polka World 0.1.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pow/changelog/#v0.1.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pow/changelog/#v0.1.0</guid>
+<pubDate>Thu, 31 Dec 2026 22:19:22 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Fünf neue Welten: Staubpolka, Riffpolka, Schneepolka mit Weihnachts-Abzeichen, Glutpolka und Wolkenpolka</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pow/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Lan Waker 0.0.10</title>
+<link>https://freundlichegeste.github.io/projektarchiv/lwk/changelog/#v0.0.10</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/lwk/changelog/#v0.0.10</guid>
+<pubDate>Thu, 31 Dec 2026 21:14:11 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Weckvorgang und Status liegen app-weit in der Anwendung (Single-Flight, Fortschritt und Abschluss auch nach Activity-Neustart verfolgbar, kein erneutes Auslösen während eines laufenden Weckens)</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lwk/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Data Beam 1.3.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.9</guid>
+<pubDate>Thu, 31 Dec 2026 21:13:53 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<category>C#</category>
+<description><![CDATA[<p>Android: Abschlussanzeige wird bei neuer Anfrage/Session/Timeout zurückgesetzt; /cancel akzeptiert Desktop-Sender ohne Token weiterhin per gültiger Zufalls-Session-ID (mitgeschicktes Token muss passen); Überschreiben ersetzt alte Dateien erst nach erfolgreicher Kopie über eine Temp-Datei; Idle-Watchdog startet erst mit den ersten Daten und lässt großzügige Startphase; /cancel-request ist an die nur dem Sender bekannte Request-ID gebunden</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dbm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Chiffre 1.2.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:13:29 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Generator- und QR-Speichern in den Tresor laufen mit Busy-Anzeige auf Dispatchers.IO und melden das Ergebnis erst danach; ausstehende Zwischenablage-Leerung wird auch nach direktem Start von Tresor-, QR- oder Profil-Ansicht geprüft</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pwd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Notizzettel 1.3.6</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ntz/changelog/#v1.3.6</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ntz/changelog/#v1.3.6</guid>
+<pubDate>Thu, 31 Dec 2026 21:13:23 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Ansichtswechsel zwischen Notizen, Einstellungen und Schmierzettel werden an die App gemeldet, damit der Scratchpad-Kurzbefehl nach dem Verlassen wieder greift und im bereits geöffneten Schmierzettel ohne Neuladen auskommt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ntz/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Lohnrechner 1.0.18</title>
+<link>https://freundlichegeste.github.io/projektarchiv/lnr/changelog/#v1.0.18</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/lnr/changelog/#v1.0.18</guid>
+<pubDate>Thu, 31 Dec 2026 21:13:09 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Ansichtswechsel zwischen Rechner und Liste wird an die App gemeldet, damit der Listen-Kurzbefehl nach dem Zurückwechseln wieder greift und bei bereits aktiver Liste weiterhin ohne Neuladen auskommt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/lnr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Meter Journal 0.0.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mtj/changelog/#v0.0.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mtj/changelog/#v0.0.5</guid>
+<pubDate>Thu, 31 Dec 2026 21:13:07 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Beim Zurückwechseln auf einen Gaszähler bildet der zuletzt gültige Preis die Basis für kWh-Preis und Umrechnungsfaktor, gespeicherte Werte und Eingabefelder bleiben dabei deckungsgleich</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mtj/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Workout Timer 0.7.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/wkt/changelog/#v0.7.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/wkt/changelog/#v0.7.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:03:33 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Intervallplan ohne Pause läuft korrekt als reine Übungsrunden ohne eingeschobene 5-Sekunden-Pausen, Gesamtzeit und Ansagen stimmen; Alarm-Benachrichtigung wird beim erneuten Öffnen oder nach App-Update nicht noch einmal zugestellt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/wkt/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Slimzip 0.0.5</title>
+<link>https://freundlichegeste.github.io/projektarchiv/szp/changelog/#v0.0.5</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/szp/changelog/#v0.0.5</guid>
+<pubDate>Thu, 31 Dec 2026 21:03:04 +0000</pubDate>
+<category>Kotlin</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Android: Geteilte Links gehen beim Kaltstart mit gespeichertem Zugangscode nicht mehr verloren, mehrere geteilte Links werden in einer Warteschlange nacheinander gekürzt und überstehen Drehungen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/szp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Trail Tracker 1.3.9</title>
+<link>https://freundlichegeste.github.io/projektarchiv/trl/changelog/#v1.3.9</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/trl/changelog/#v1.3.9</guid>
+<pubDate>Thu, 31 Dec 2026 21:02:57 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Sync bricht bei Serverfehlern ab statt Remote zu überschreiben, Offline-Downloads mit eigenem Token und Aufräumen, Karte zentriert per name-Abfrage, Favorit aktualisiert Änderungszeit, Karten-Lifecycle ohne Doppelaufrufe, stabile Namen für unbenannte GPX-Dateien, GPX-Export mit Segmentgrenzen, Tile-Server endet beim Abschalten des Offline-Modus</p><p><a href="https://freundlichegeste.github.io/projektarchiv/trl/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>App Buddies 0.1.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/abd/changelog/#v0.1.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/abd/changelog/#v0.1.3</guid>
+<pubDate>Thu, 31 Dec 2026 21:02:51 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Kacheln sind während der Zufallsauswahl nicht mehr klickbar, damit kein doppelter App-Start durch Tipp und Roll-Ergebnis entsteht</p><p><a href="https://freundlichegeste.github.io/projektarchiv/abd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>QR Craft 0.1.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/qrc/changelog/#v0.1.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/qrc/changelog/#v0.1.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:02:46 +0000</pubDate>
+<category>Kotlin</category>
+<category>HTML/CSS/JS</category>
+<description><![CDATA[<p>Android: Logo-Bitmaps werden nicht mehr während laufender Vorschau-/Export-Renderings recycelt, alte Bitmaps werden beim Ersetzen, Entfernen und Zurücksetzen freigegeben, gespeichertes Logo wird im Hintergrund geladen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/qrc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Tapo Monitor 1.2.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/tpm/changelog/#v1.2.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/tpm/changelog/#v1.2.8</guid>
+<pubDate>Thu, 31 Dec 2026 21:02:14 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Laufende Aktualisierung wird beim Abmelden abgebrochen und alte Ergebnisse verworfen, Abbruch wird korrekt weitergereicht, Steckdosen-Widget nutzt Alias-Namen, JSON-Import/-Export abseits des Haupt-Threads</p><p><a href="https://freundlichegeste.github.io/projektarchiv/tpm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Reconnect 1.9.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rcn/changelog/#v1.9.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rcn/changelog/#v1.9.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:02:08 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rcn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Rule of Three 0.2.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rot/changelog/#v0.2.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:01:39 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Erklär- und Verlaufsdialoge werden beim Drehen geschlossen, Zurücksetzen sichert die letzte Rechnung vorher im Verlauf</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rot/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Jellyfin Movie Collection 1.3.4</title>
+<link>https://freundlichegeste.github.io/projektarchiv/jmc/changelog/#v1.3.4</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/jmc/changelog/#v1.3.4</guid>
+<pubDate>Thu, 31 Dec 2026 21:01:09 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Shortcut-Aktion aus dem Intent wird auf bekannte Werte geprüft und sicher als JSON-String an JavaScript übergeben</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jmc/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Jellyfin Library Updater 1.6.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/jlu/changelog/#v1.6.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/jlu/changelog/#v1.6.3</guid>
+<pubDate>Thu, 31 Dec 2026 20:45:03 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<category>C#</category>
+<description><![CDATA[<p>Android: SMB- und Jellyfin-Aufrufe der Bridge laufen asynchron, die Oberfläche und „Abbrechen“ bleiben bedienbar und der Abschluss wartet nicht mehr auf dem Main-Thread; die Scan-Überwachung meldet einen gerade startenden Scan nicht mehr vorschnell als abgeschlossen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/jlu/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Pigeon 0.8.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pgn/changelog/#v0.8.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pgn/changelog/#v0.8.1</guid>
+<pubDate>Thu, 31 Dec 2026 20:41:37 +0000</pubDate>
+<category>Kotlin</category>
+<category>HTML/CSS/JS</category>
+<category>JavaScript</category>
+<description><![CDATA[<p>Android: Benachrichtigungen melden eine abgelehnte Berechtigung zurück und starten den Dienst nur bei erteilter Erlaubnis; QR-Scanner zeigt den Hinweis bei ungültigem Code höchstens alle 2,5 Sekunden; Anhänge lassen sich auf Android 8 und 9 über die Dateiauswahl speichern</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pgn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Snap Shelf 1.8.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/sns/changelog/#v1.8.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/sns/changelog/#v1.8.0</guid>
+<pubDate>Thu, 31 Dec 2026 19:54:22 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Umbenennung FotosApp (fts) in SnapShelf (sns): Paketname de.freundlichegeste.sns, App-Name SnapShelf, Kürzel sns, neues Icon und APK-Name</p><p><a href="https://freundlichegeste.github.io/projektarchiv/sns/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Kleinanzeigen 1.1.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/kla/changelog/#v1.1.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/kla/changelog/#v1.1.2</guid>
+<pubDate>Thu, 31 Dec 2026 19:34:47 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Bedienung: seitliche Wischgesten (z. B. Bildergalerie) lösen kein Aktualisieren mehr aus, ruhigeres Wischen ohne Overscroll-Effekt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/kla/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Moor Mates 0.2.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mrm/changelog/#v0.2.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mrm/changelog/#v0.2.0</guid>
+<pubDate>Thu, 31 Dec 2026 19:17:26 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Bedienleiste im Querformat seitlich neben das Spielfeld verlegt, Karten dadurch deutlich größer, lange Streifen an den Seerosen entfernt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mrm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Schafherde 0.0.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/shf/changelog/#v0.0.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/shf/changelog/#v0.0.2</guid>
+<pubDate>Thu, 31 Dec 2026 17:27:35 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Vorbereitungsphase mit LOS vor jeder Weide, sicherer Start in einem Gehege, überarbeitete und anspruchsvollere Weiden, Weiden-Auswahl und Ergebnis-Schaltflächen korrigiert</p><p><a href="https://freundlichegeste.github.io/projektarchiv/shf/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Rempelpiste 0.1.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/rmp/changelog/#v0.1.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/rmp/changelog/#v0.1.1</guid>
+<pubDate>Thu, 31 Dec 2026 17:21:29 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Android: Pokal-Symbole auf der Sieger-Ergebnistafel mit Abstand zum Titel platziert</p><p><a href="https://freundlichegeste.github.io/projektarchiv/rmp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Spurenglas 0.0.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/spg/changelog/#v0.0.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/spg/changelog/#v0.0.1</guid>
+<pubDate>Thu, 31 Dec 2026 17:03:15 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Erstversion mit Fallgenerator, Prüfer, vier Tatorten, Punkte- und Laufsystem</p><p><a href="https://freundlichegeste.github.io/projektarchiv/spg/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Nachtkurier 0.2.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/nkr/changelog/#v0.2.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/nkr/changelog/#v0.2.0</guid>
+<pubDate>Thu, 31 Dec 2026 16:12:19 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Fahrtbericht nach dem Lauf, Paketbonus und aufblitzende Pakete, Garage mit Fahrzeugwechsel im Pausenmenü, drei Lacke je Fahrzeug, Strecken-Themes, Regen und Nebel, acht Medaillen, drei weitere Fahrzeuge mit eigenem Fahrverhalten, Verfolgung ab Abschnitt 8, Blitzer am Fahrbahnrand, Motorgeräusch</p><p><a href="https://freundlichegeste.github.io/projektarchiv/nkr/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Whack Zone 0.3.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/whz/changelog/#v0.3.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/whz/changelog/#v0.3.1</guid>
+<pubDate>Thu, 31 Dec 2026 15:07:42 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Beschriftungen auf dem Schild zwei Pixel tiefer, Startknöpfe zwischen den ersten beiden Lochreihen</p><p><a href="https://freundlichegeste.github.io/projektarchiv/whz/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Moorpolka 0.0.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/mpk/changelog/#v0.0.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/mpk/changelog/#v0.0.3</guid>
+<pubDate>Thu, 31 Dec 2026 14:57:47 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Patronenanzeige im Kopfbereich tiefer gesetzt und an die Zahlenzeile angepasst</p><p><a href="https://freundlichegeste.github.io/projektarchiv/mpk/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Käsedieb 0.1.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/ksd/changelog/#v0.1.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/ksd/changelog/#v0.1.1</guid>
+<pubDate>Thu, 31 Dec 2026 11:15:55 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Titelbild: Maus und Käse im Filmchen doppelt so groß</p><p><a href="https://freundlichegeste.github.io/projektarchiv/ksd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Sky Sweep 0.0.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/swp/changelog/#v0.0.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/swp/changelog/#v0.0.1</guid>
+<pubDate>Thu, 31 Dec 2026 00:31:50 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Erstversion: Arcade-Spiel mit Gefährt, Alien-Arten, Wellen, Kettenwertung, Rekordtafel, Ton und Vibration</p><p><a href="https://freundlichegeste.github.io/projektarchiv/swp/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>App Buddies 0.1.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/abd/changelog/#v0.1.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/abd/changelog/#v0.1.2</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Icon-Cache threadsicher gemacht und parallele Aktualisierungen zusammengeführt; Schüttel-Einflug-Animation ohne Seiteneffekt in der Komposition, Animations-Merkliste wird aufgeräumt</p><p><a href="https://freundlichegeste.github.io/projektarchiv/abd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Chiffre 1.2.3</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.3</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.3</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Tresor: Hinzufügen/Bearbeiten/Löschen laufen mit Ladeanzeige und Fehlermeldung außerhalb des Main-Threads; Dialoge erscheinen nur bei entsperrtem Tresor, werden beim Sperren zurückgesetzt, Passwort- und PIN-Felder überstehen keinen Prozess-Tod mehr; QR-Teilen schreibt auf IO mit eigener Datei pro Vorgang und räumt erst nach 24 Stunden auf; Zwischenablage-Leerung merkt sich Frist und Text-Hash dauerhaft und holt sie beim nächsten Start/Resume nach</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pwd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Chiffre 1.2.2</title>
+<link>https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.2</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/pwd/changelog/#v1.2.2</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<description><![CDATA[<p>Passwort- und PIN-Erzeugung nutzt jetzt SecureRandom, Zeichengruppen werden zufällig und vollständig berücksichtigt; QR-Erzeugung fängt zu lange Inhalte ab und zeigt einen Hinweis; automatische Zwischenablage-Leerung holt sich im Hintergrund ausgesetzte Leerungen beim nächsten Vordergrundbesuch nach; Tresor-Sperre bleibt über Rotation und Neustart erhalten, Entschlüsseln und PIN-Prüfung laufen außerhalb des Main-Threads; Eingaben, QR-Vorschau und Dialoge überstehen Rotation; versteckte Passwörter zeigen eine feste Punktzahl</p><p><a href="https://freundlichegeste.github.io/projektarchiv/pwd/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Cluck Snack 0.1.0</title>
+<link>https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.1.0</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.1.0</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Hofmelodie auf 32 Sekunden erweitert, Anzeige mit Etappe links und Punkten in der Mitte, Fliegerbrille auf Augenhöhe, runderes Wurmgesicht</p><p><a href="https://freundlichegeste.github.io/projektarchiv/csn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Cluck Snack 0.0.1</title>
+<link>https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.0.1</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/csn/changelog/#v0.0.1</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Kotlin</category>
+<description><![CDATA[<p>Erstversion: Arcade-Spiel mit Henne Hilde, fallenden Snacks und Unrat, Kugelrund-Ei, Etappen, Körnern, Garderobe, Rekordtafel mit Initialen, Ton und Vibration</p><p><a href="https://freundlichegeste.github.io/projektarchiv/csn/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Data Beam 1.3.8</title>
+<link>https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.8</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.8</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<category>C#</category>
+<description><![CDATA[<p>Android: Abbruch in der Bestätigungsphase beendet die Anfrage beim Empfänger (Dialog schließt, späte Annahme wird abgelehnt); Empfangs-Sessions haben einen Leerlauf-Watchdog; Fallback-Zielordner wird in der Oberfläche angezeigt; Dateinamen werden bereinigt (kein Pfad-Traversal); Sessions und temporäre Dateien werden nach Abschluss aufgeräumt; Abbruch während der Kopie speichert nicht mehr; nur aktive Sessions können abgebrochen werden, frühere 2,5-s-Reset-Jobs werden abgebrochen; nur eine ausstehende Anfrage mit Request-ID, doppelte Sender erhalten eine Absage; Tokens werden validiert, Session-IDs und Tokens sind zufällig</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dbm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+<item>
+<title>Data Beam 1.3.7</title>
+<link>https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.7</link>
+<guid isPermaLink="true">https://freundlichegeste.github.io/projektarchiv/dbm/changelog/#v1.3.7</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<category>Swift</category>
+<category>Kotlin</category>
+<category>C#</category>
+<description><![CDATA[<p>Android: Empfangen ohne gewählten Zielordner nutzt jetzt einen App-Ablageordner; Geräteerkennung threadsicher und Benachrichtigungen im Main-Thread; Abbruch beendet laufende Übertragung sauber und Teilerfolge werden nicht mehr als Erfolg gemeldet; unvollständige Uploads werden verworfen; Fehlergrößen werden vor dem Senden ermittelt; TLS-Fingerprint wird erzwungen und außerhalb des Main-Threads erzeugt; Dateinamen werden außerhalb des Main-Threads aufgelöst; Alias- und PIN-Eingaben gehen beim Tab-Wechsel nicht mehr verloren; Empfangsfortschritt wird angezeigt; Aktivitätskontext im Server ersetzt und Sockets beim Stoppen geschlossen; Kollisionsabfrage hängt bei Neuerstellung nicht mehr</p><p><a href="https://freundlichegeste.github.io/projektarchiv/dbm/changelog/">Zur Versionshistorie</a></p>]]></description>
+</item>
+</channel>
+</rss>

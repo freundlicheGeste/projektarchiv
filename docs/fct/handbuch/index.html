@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Catalog – Handbuch · Das Archiv</title>
+<meta name="description" content="Film Catalog: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fct/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fct/index.html">Film Catalog</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Film Catalog</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li><li><a href="#zuordnung">Zuordnung</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 33</p>
+      <h1>Film Catalog</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<pre><code>FilmCatalog "/Volumes/&lt;Freigabe&gt;/Filme/COLLECTION &lt;Name&gt;"
+FilmCatalog "/Volumes/&lt;Freigabe&gt;/Filme/COLLECTION &lt;Name&gt;" --typ person
+FilmCatalog "/Volumes/&lt;Freigabe&gt;/Filme/COLLECTION &lt;Name&gt;" --typ reihe --suche "&lt;Reihentitel&gt;"
+FilmCatalog "/Pfad/zu/Filme" --ohne-wikipedia
+FilmCatalog --help</code></pre>
+<div class="table-wrap"><table><thead><tr><th>Option</th><th>Beschreibung</th></tr></thead><tbody><tr><td data-label="Option"><code>&lt;Pfad&gt;</code></td><td data-label="Beschreibung">Filmordner als Argument. Ohne Argument fragt das Programm den Pfad interaktiv ab.</td></tr><tr><td data-label="Option"><code>--suche "A, B"</code></td><td data-label="Beschreibung">Suchbegriffe für Wikidata, mit Komma getrennt. Bei mehreren Darstellern z. B. <code>Name A, Name B</code> wird die Schnittmenge verglichen.</td></tr><tr><td data-label="Option"><code>--typ person</code> oder <code>--typ reihe</code></td><td data-label="Beschreibung">Vergleich über Besetzung (<code>P161</code>) oder Filmreihe (<code>P179</code>). Ohne Angabe gilt <code>auto</code>: erst Besetzung, bei null Treffern Filmreihe.</td></tr><tr><td data-label="Option"><code>--ohne-wikipedia</code></td><td data-label="Beschreibung">nur die sortierte Liste, kein Vollständigkeitsvergleich</td></tr><tr><td data-label="Option"><code>--nicht-ueberschreiben</code></td><td data-label="Beschreibung">vorhandene TXT-Datei bleibt unangetastet</td></tr><tr><td data-label="Option"><code>--diagnose</code></td><td data-label="Beschreibung">schreibt zusätzlich <code>Vergleichsdiagnose.txt</code> in den Filmordner</td></tr><tr><td data-label="Option"><code>--help</code>, <code>-h</code></td><td data-label="Beschreibung">Hilfe anzeigen</td></tr></tbody></table></div>
+<p>Rückgabecodes: <code>0</code> erfolgreich, <code>1</code> Fehler (Pfad nicht erreichbar, keine Filmordner, Datei nicht schreibbar).</p>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Beim ersten Start legt die App <code>FilmCatalog.ini</code> im App-Verzeichnis an. Fehlende Schlüssel werden beim Start automatisch nachgetragen.</p>
+<h3 id="abschnitt-allgemein">Abschnitt [Allgemein]</h3>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Mögliche Werte</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>NasHost</code></td><td data-label="Mögliche Werte">Hostname oder IP</td><td data-label="Standard">vorbelegt</td><td data-label="Bedeutung">Host der NAS-Freigabe für das automatische Einhängen unter macOS</td></tr><tr><td data-label="Schlüssel"><code>AutoMount</code></td><td data-label="Mögliche Werte"><code>true</code>, <code>false</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung">NAS-Freigabe vor dem Lauf automatisch einhängen</td></tr></tbody></table></div>
+<p>Ist die NAS-Freigabe unter macOS nicht eingehängt und <code>AutoMount</code> aktiv, stößt die App das Einhängen über <code>smb://&lt;NasHost&gt;/&lt;Freigabe&gt;</code> an. Der Freigabename wird kodiert, damit kein Auswahlfenster erscheint. Die App wartet bis zu 15 × 500 ms auf die Freigabe. Die Zugangsdaten verwaltet das System über Schlüsselbund bzw. Anmeldedialog von macOS. Mit <code>AutoMount=false</code> entfällt der automatische Mount.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64).</li><li>Windows 10 x64 oder neuer.</li><li>.NET 8 Runtime.</li><li>Für den Wikidata-Vergleich eine Netzwerkverbindung.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Netzwerkvolumes</td><td data-label="Kennung"><code>kTCCServiceSystemPolicyNetworkVolumes</code></td><td data-label="Wird benötigt für">Lesen der Filmbibliothek auf einer SMB-Freigabe unter <code>/Volumes</code></td><td data-label="Ohne Freigabe">Zugriff auf die Filmbibliothek nicht möglich</td></tr></tbody></table></div>
+<h3 id="windows">Windows</h3>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<p>Abgefragt wird Wikidata über die SPARQL-Endpunkte und die API:</p>
+<ul><li>Filme: <code>P31 = Film</code></li><li>Darsteller: <code>P161</code> (bei zwei Suchbegriffen müssen beide in der Besetzung stehen)</li><li>Filmreihe: <code>P179</code></li><li>Jahr: <code>P577</code>, Originaltitel: <code>P1476</code>, deutscher Titel: Eintrag der deutschen Wikipedia</li></ul>
+<p>Der Abgleich vergleicht Jahre und Titel (deutscher Titel oder Originaltitel) nach Normalisierung: Kleinbuchstaben, ohne Satzzeichen und Umlaut-Unterschiede, römische Ziffern wie Ziffern. Zuerst werden exakte Treffer zugewiesen, danach Ähnlichkeitstreffer ab 86 Prozent. Die Reihenfolge der Vergleichsliste ist festgelegt, das Ergebnis ist bei gleichen Daten reproduzierbar. Filme ohne Jahr in Wikidata werden über den Titel abgeglichen.</p>
+<p>Die Suche läuft zuerst auf Deutsch und bei keinem Treffer auf Englisch. Bei mehreren Kandidaten steht der passende für den gewählten Vergleichstyp oben (Filmreihe vor Franchise, Schauspieler vor anderen Personen). Wird Wikidata kurzzeitig gedrosselt (HTTP 429), wartet das Programm automatisch und versucht es erneut.</p>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<pre><code>Filmreihenfolge nach Jahr – Beispielreihe
+=========================================
+
+Nr.  Jahr  Titel in der Collection        Originaltitel
+---  ----  ------------------------------  ------------------------------
+ 1   1999  Beispiel Eins                   Example One
+ 2   2003  Beispiel Zwei                   Example Two
+...
+
+Enthalten: 2 Filme.
+
+Nicht in der Collection
+-----------------------
+
+1995  Beispiel Fehlt (Example Missing)
+...
+
+Vergleichsquelle: Wikidata (abgerufen am TT.MM.JJJJ).</code></pre>
+<p>Enthält ein Ordner keinen Treffer in der Vergleichsquelle, folgt zusätzlich der Abschnitt <code>Im Ordner, aber nicht in der Vergleichsquelle:</code>. Schlägt der Wikidata-Abruf fehl (kein Netz, kein Treffer), entsteht die Datei trotzdem, nur ohne den Abschnitt <code>Nicht in der Collection</code>.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Die automatische NAS-Einbindung nutzt die Zugangsdaten aus dem Schlüsselbund bzw. dem Anmeldedialog von macOS.</li></ul>
+<h2 id="zuordnung">Zuordnung</h2>
+<p>Beim ersten Vergleich einer Sammlung speichert die App die Zuordnung im App-Verzeichnis in <code>Sammlungen.txt</code>. Das Format ist eine Zeile je Sammlung:</p>
+<pre><code># FilmCatalog - Sammlungs-Zuordnung für den Wikidata-Vergleich
+# Format: Sammlung | Suchbegriffe (mit + getrennt) | Typ (person oder reihe) | Ausnahmen (mit ; getrennt)
+
+COLLECTION Beispielreihe|&lt;Suchbegriff&gt;|reihe|Beispiel Ausnahme (1990)
+COLLECTION Beispieldarsteller|&lt;Name A&gt; + &lt;Name B&gt;|person|</code></pre>
+<ul><li><strong>Sammlung</strong> – Name des Filmordners ohne Pfad.</li><li><strong>Suchbegriffe</strong> – Wikidata-Suchbegriffe, mit <code>+</code> getrennt. Mehrere Darsteller werden als Schnittmenge verglichen.</li><li><strong>Typ</strong> – <code>person</code> (Besetzung) oder <code>reihe</code> (Filmreihe).</li><li><strong>Ausnahmen</strong> – Titel, die trotz Treffer in der Vergleichsquelle nicht als „vorhanden“ zählen, etwa Sonderfälle einer Reihe.</li></ul>
+<p>Die Datei kann jederzeit von Hand bearbeitet werden. Fehlende oder geänderte Zeilen werden beim nächsten Lauf automatisch ergänzt bzw. neu gespeichert.</p>
+    <p class="back"><a href="../../fct/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

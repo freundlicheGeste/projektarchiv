@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Filter · Das Archiv</title>
+<meta name="description" content="FilmFilter ist eine Konsolen-App zum Filtern und Auflisten von Filmdateien auf einem Netzlaufwerk.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fff/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Film Filter</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 09</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/fff.png?v=b1d52e1e" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Film Filter</h1>
+        <p class="chapter-sub">Version 1.4.1 · Entstanden im September 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FilmFilter ist eine Konsolen-App zum Filtern und Auflisten von Filmdateien auf einem Netzlaufwerk. Sie durchsucht eine Filmbibliothek rekursiv nach <code>.mkv</code>- und <code>.mp4</code>-Dateien und filtert alle Filme heraus, deren Name auf eines der konfigurierten Suffixe endet. Das Ergebnis wird in einer zeitgestempelten Textdatei gespeichert. So lassen sich z. B. alle Filme finden, die keine BluRay-Qualität haben, oder bestimmte Release-Gruppen filtern. Quelle, Suffixe und das automatische Einhängen der NAS-Freigabe stehen in einer INI-Datei, die sich auch ohne Neustart neu einlesen lässt.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Filtern und auflisten</strong> – durchsucht den konfigurierten Quellordner einschließlich seines eigenen Inhalts rekursiv nach <code>.mkv</code> und <code>.mp4</code>. Dateien, die nicht auf ein konfiguriertes Suffix enden, werden aufgelistet. Dateien mit passendem Suffix werden ausgefiltert.</li><li><strong>Suffixe</strong> – Suffixe werden kommagetrennt angegeben und vergleichen das Dateiende. So filtert <code>BluRay].mkv</code> eine Datei wie <code>Filmname [BluRay].mkv</code> aus. Ein leerer Wert deaktiviert den Ausschluss.</li><li><strong>Ergebnisdatei</strong> – schreibt <code>yyyy-MM-dd_HH-mm-ss_movies.txt</code> im Verzeichnis der ausführbaren Datei.</li><li><strong>Konfiguration anzeigen</strong> – zeigt alle aktuellen Einstellungen inklusive Quellpfad, NAS-Host, automatischem Einhängen und Suffixen an.</li><li><strong>INI öffnen und neu laden</strong> – öffnet <code>FilmFilter.ini</code> im Standardeditor und liest die Datei ohne Neustart neu ein.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.4.1</span><span class="date">08.10.2026</span><span class="change">Fortschrittsanzeige während des Scans (Verzeichnisse, Dateien, Filme, Dauer) ab dem ersten Verzeichnis, sauberes Überdecken der Fortschrittszeile, periodische Zeilen bei umgeleiteter Ausgabe</span></li><li><span class="version">1.4.0</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), kein Mount-Versuch mehr bei eingehängter Freigabe mit fehlendem Ordner (Meldung mit Ordnerliste), Fortschritt während des Wartens, neuer INI-Schlüssel AutoMount, Binärdateien werden beim Bauen atomar ausgetauscht (läuft die App noch, bleibt sie startbar)</span></li><li><span class="version">1.3.0</span><span class="date">08.10.2026</span><span class="change">Quellverzeichnis wird mit gescannt, übersprungene Pfade gezählt und leeres Ergebnis als Warnung gemeldet, Quellprüfung erst bei Option 1 (Menü bleibt nutzbar), fehlende INI-Schlüssel werden automatisch nachgetragen, Dauer-Anzeige im Format hh:mm:ss, ICO-Erzeugung im Build, DRY-Bereinigung</span></li></ol><p class="more"><a href="../fff/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fff/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fff/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fct/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Catalog</span></a><a class="pager-next" href="../ffg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Forge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

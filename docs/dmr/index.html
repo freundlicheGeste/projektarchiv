@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Droid Mirror · Das Archiv</title>
+<meta name="description" content="DroidMirror ist eine App für macOS und Windows, die den Bildschirm eines Android-Geräts in einem eigenen Fenster anzeigt und die Bedienung per Maus …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dmr/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Droid Mirror</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 98</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/dmr.png?v=c98306e8" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Droid Mirror</h1>
+        <p class="chapter-sub">Version 0.2.2 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>DroidMirror ist eine App für macOS und Windows, die den Bildschirm eines Android-Geräts in einem eigenen Fenster anzeigt und die Bedienung per Maus und Tastatur ermöglicht. Der Ton des Geräts wird optional auf den Rechner übertragen und dort abgespielt. Der Geräte-Teil ist in der App enthalten und wird beim Verbinden über ADB auf das Gerät kopiert und gestartet, sodass keine zusätzliche Spiegelungssoftware nötig ist. Aufnahmen entstehen als MP4-Dateien mit H.264-Video und AAC-Ton direkt auf dem Rechner. Die Oberfläche besteht aus einer kompakten Steuerleiste und einem separaten Handybildschirm-Fenster, das immer das Seitenverhältnis des Geräts behält.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Live-Bild</strong> – der Bildschirm des Geräts wird als H.264-Videostream übertragen und im Fenster „DroidMirror – Handybildschirm“ randfüllend im Seitenverhältnis des Geräts dargestellt.</li><li><strong>Bedienung</strong> – klicken, ziehen und scrollen wirken direkt im Handybildschirm-Fenster. Die rechte Maustaste sendet „Zurück“, die mittlere Taste „Home“. Die Tastatur wird an das Gerät weitergegeben, solange dieses Fenster aktiv ist.</li><li><strong>Tastatur</strong> – Text wird als Zeichenfolge eingefügt. Sondertasten wie Enter, Tab, Rücktaste, Entf, Pfeiltasten, Pos1/Ende, Bild auf/ab und F1 bis F12 sowie Strg- und Befehlstastenkürzel werden als Tastencode mit Zusatztasten gesendet.</li><li><strong>Ton und Lautstärke</strong> – der Geräteton wird als AAC übertragen, dekodiert und ausgegeben und lässt sich in den Einstellungen abschalten. Ein hochkantiger Regler „Lautstärke“ erscheint am linken Rand des Handybildschirm-Fensters, stellt die Medienlautstärke des Geräts ein und bleibt mit Änderungen am Gerät synchron. Er wirkt damit auch auf die Lautstärke in Aufnahmen.</li><li><strong>Zwischenablage</strong> – kopierter Text auf dem Gerät landet in der Zwischenablage des Rechners. Mit Befehlstaste+V bzw. Strg+V im Handybildschirm-Fenster wird Text aus der Rechner-Zwischenablage als Tastatureingabe an das Gerät gesendet.</li><li><strong>Handybildschirm-Fenster</strong> – das Fenster hat keine Rahmenelemente, öffnet sich neben dem App-Fenster und rückt bei dessen Verschieben oder Größenänderung wieder daneben. Es hat immer das Seitenverhältnis des Geräts und zeigt keine schwarzen Balken. Beim Ziehen an der Ecke ist das Verhältnis gesperrt. Bei einer Gerätedrehung tauschen Breite und Höhe. Wird das Fenster geschlossen, blendet es die Anzeige aus, und „Anzeigen“ im App-Fenster holt es zurück.</li><li><strong>Steuerfenster</strong> – das App-Fenster ist eine kompakte Leiste aus Geräteauswahl, „Verbinden“/„Trennen“, „Aufnahme“/„Stoppen“ und Statuszeile. Für den Reiter „Einstellungen“ vergrößert sich das Fenster vorübergehend und kehrt danach zur kompakten Leiste zurück.</li><li><strong>Bildschirmaufnahme</strong> – während der Spiegelung lässt sich eine MP4-Aufnahme mit H.264 und AAC (48 kHz, Stereo) starten und stoppen. Gespeichert wird im Aufnahmeordner mit Zeitstempel im Namen.</li><li><strong>Geräteauswahl</strong> – die Geräteliste wird regelmäßig über ADB aktualisiert. Das zuletzt verwendete Gerät wird bevorzugt.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.2</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.2.1</span><span class="date">25.12.2026</span><span class="change">Seitenverhältnis des Handybildschirm-Fensters beim Ziehen gesperrt; App-Fenster auf kompakte Steuerleiste reduziert, Einstellungen vergrößern es vorübergehend</span></li><li><span class="version">0.2.0</span><span class="date">25.12.2026</span><span class="change">Bedienung direkt im Handybildschirm-Fenster, minimales Steuerfenster, Fenster im Geräte-Seitenverhältnis, Lautstärke-Overlay synchron zum Gerät</span></li></ol><p class="more"><a href="../dmr/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dmr/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dmr/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dis/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Driver Info System</span></a><a class="pager-next" href="../ffy/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">File Ferry</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

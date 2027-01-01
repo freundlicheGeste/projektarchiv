@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jellyfin Library Updater · Das Archiv</title>
+<meta name="description" content="Die App prüft und repariert die movie.nfo-Dateien einer Mediathek und stößt anschließend auf Wunsch einen Jellyfin-Bibliotheksscan an.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/jlu/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Jellyfin Library Updater</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 17</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Swift</span><span class="badge badge-language">Kotlin</span><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/jlu.png?v=60448f9c" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Jellyfin Library Updater</h1>
+        <p class="chapter-sub">Version 1.6.3 · Entstanden im September 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>Die App prüft und repariert die <code>movie.nfo</code>-Dateien einer Mediathek und stößt anschließend auf Wunsch einen Jellyfin-Bibliotheksscan an. JellyfinLibraryUpdater gibt es als Android-App, als Konsolenprogramm für macOS und Windows sowie als macOS-App. Android und die Konsolen-App verbinden sich direkt per SMB, die macOS-App hängt die Freigabe bei Bedarf als <code>/Volumes/&lt;Freigabe&gt;</code> ein. Geprüft werden fehlende Sperren, Titelzusätze, Jahresabweichungen und Regisseur oder Producer in der Schauspieler Liste. Ein Datenbank-Abgleich ordnet die Servereinträge über einen einstellbaren Jellyfin-Basispfad den per SMB gescannten Ordnern zu.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Verbindungen testen</strong> – prüft Jellyfin per HTTP-Abfrage (<code>&lt;url&gt;/System/Info</code>, Ergebnis mit Server-Name und Version) und SMB, indem es die Freigabe verbindet und <code>MediaPath</code> auflistet. Hostnamen und IP-Adressen sind möglich, die Konsolen-App begrenzt Verbindung und Namensauflösung auf 15 Sekunden, die Android-App auf 20.</li><li><strong>NFO-Dateien prüfen und reparieren</strong> – scannt den Mediathek-Pfad rekursiv nach <code>movie.nfo</code>-Dateien, auf Wunsch nur Dateien, die seit dem letzten erfolgreichen Lauf geändert wurden. Jede Datei wird als UTF-8 gelesen, repariert und bei Änderung optional mit Backup sicher geschrieben. Der Fortschritt zeigt <code>[X/Y]</code>, Pfad und Prozentbalken und ist abbrechbar. Optional folgen Datenbank-Abgleich und/oder Einzel-Refresh der geänderten Objekte.</li><li><strong>Inhalt der Reparatur</strong> – <code>&lt;lockdata&gt;</code> wird auf <code>false</code> gesetzt und fehlend direkt nach <code>&lt;movie&gt;</code> eingefügt. <code>&lt;lockedfields&gt;</code> wird um <code>Name</code> ergänzt. Ein Jahr-Suffix <code>(YYYY)</code> am Ende von <code>&lt;title&gt;</code> wird entfernt. Auf Wunsch wird <code>&lt;year&gt;</code> an den Jahresnamen des Ordners angeglichen und abweichende <code>&lt;premiered&gt;</code>-/<code>&lt;releasedate&gt;</code>-Angaben werden entfernt. Auf Wunsch werden <code>&lt;actor&gt;</code>-Blöcke entfernt, deren <code>&lt;type&gt;</code> nicht <code>Actor</code> ist oder die kein nicht-leeres <code>&lt;thumb&gt;</code> haben. Verbleibende Einträge ohne <code>&lt;sortorder&gt;</code> erhalten ihre Position aus der Dateiordnung.</li><li><strong>Sicheres Schreiben</strong> – der neue Inhalt wird zuerst in eine temporäre Datei geschrieben, geprüft und dann über das Original gelegt. Bei einem Fehler bleibt das Original erhalten. Optional entsteht vor jeder Änderung ein Backup <code>movie.nfo.bak</code>.</li><li><strong>Jellyfin-Refresh</strong> – löst einen Bibliotheks-Refresh aus und zeigt Zustand und Fortschritt der Aufgabe <code>RefreshLibrary</code> an. Alternativ lassen sich über „Nur geänderte Objekte“ nur die tatsächlich geänderten Objekte einzeln neu einlesen.</li><li><strong>Datenbank-Abgleich und Filmjahr</strong> – gleicht Einträge der Jellyfin-Datenbank mit den NFO-Dateien ab und vergleicht Filmjahre zwischen Ordner, NFO und Jellyfin-Datenbank.</li><li><strong>Abbruch</strong> – Android bricht per Schaltfläche ab, die Konsolen-App per Strg+C. Ein abgebrochener Lauf wird als Teilergebnis protokolliert und aktualisiert den Fortschrittsstand nicht, der nächste Lauf verarbeitet die betroffenen Dateien erneut. Die Konsolen-App beendet die Scan-Überwachung nach spätestens 30 Minuten automatisch.</li><li><strong>Fortschrittsstand</strong> – ein Lauf aktualisiert den Stand des letzten erfolgreichen Laufs nur, wenn er weder abgebrochen noch mit Fehlern geendet hat.</li><li><strong>Protokoll</strong> – jeder Lauf hält Datum, Zielverzeichnis, Status bei Abbruch, Optionen, Zusammenfassung, Laufzeiten, geänderte Titel und Jahre, Datenbank-Änderungen, Fehlerliste und geänderte Dateien fest. Android zeigt den Verlauf in der App und begrenzt ihn über „Logs behalten“. Die Konsolen-App legt <code>YYYY-MM-DD_HH-mm-ss_Protokoll.txt</code> im Ordner <code>Protokolle</code> ab und zeigt ihn über Menü 5 bzw. <code>logs</code>. Die macOS-App schreibt Protokolle in ihren Ablageordner.</li></ul>
+<h3 id="android">Android</h3>
+<ul><li><strong>Einstellungen</strong> – Jellyfin-Adresse, API-Key und Basispfad, SMB-Zugang (Server, Freigabe, Benutzer, Passwort, Domäne, Mediathek-Pfad), Optionen (Dry-Run, Backup, Inkrementell, Auto-Refresh, Jahre korrigieren, Datenbank-Abgleich, Nur geänderte Objekte, Schauspieler bereinigen, Logs behalten) und die Schaltfläche „Verbindungen testen“.</li><li><strong>Aktionen</strong> – „NFO-Dateien prüfen &amp; fixen“, „Jellyfin-Refresh auslösen“, „Vergleiche Filmjahr“ und „Verlauf anzeigen“.</li><li><strong>Fortschritt und Ergebnis</strong> – Fortschrittsbalken mit Prozent und Dateipfad, Statistik-Grid, Fehlerliste und Scan-Status.</li><li><strong>Darstellung</strong> – die Themes Nord, Dunkel und Hell lassen sich oben rechts umschalten.</li></ul>
+<h3 id="konsole">Konsole</h3>
+<ul><li><strong>Interaktives Menü</strong> – Verbindungen testen, NFO-Dateien prüfen &amp; fixen, Jellyfin-Refresh, Filmjahr-Vergleich, Verlauf, Konfiguration, INI öffnen, INI neu laden, Zugangsdaten eingeben und Beenden.</li><li><strong>Kommandozeile</strong> – <code>JellyfinLibraryUpdater [test|fix|refresh|years|logs|config|reload|selftest|help]</code>.</li><li><strong>Erster Start</strong> – legt automatisch eine <code>JellyfinLibraryUpdater.ini</code> mit Standardwerten im App-Verzeichnis an. API-Key und Passwort werden AES-verschlüsselt gespeichert, fehlende INI-Schlüssel ergänzt die App beim Start, Benutzerkommentare bleiben erhalten.</li></ul>
+<h3 id="macos">macOS</h3>
+<ul><li><strong>Reiter App</strong> – Aktionen „Verbindungen testen“, „NFO prüfen &amp; fixen“, „Jellyfin-Refresh“, „Vergleiche Filmjahr“ und „Abbrechen“, Optionsliste, Pfad- und Letzter-Lauf-Anzeige, Ergebnis-Kacheln, Listen der bereinigten Titel und Jahre, Abweichungen und Fehler sowie das Protokoll.</li><li><strong>Reiter Einstellungen</strong> – Erscheinungsbild, Akzentfarbe, Jellyfin-Verbindung (Server-URL, API-Key), NAS-Freigabe (Host, Freigabe, Medienpfad, Jellyfin-Pfad, automatisch einhängen), Protokoll-Aufbewahrung, Ordner öffnen und Fenstergröße.</li><li><strong>Menüpunkte</strong> – „NFO prüfen &amp; fixen“ (⌘P) und „Jellyfin-Refresh“ (⌘R).</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.6.3</span><span class="date">31.12.2026</span><span class="change">Android: SMB- und Jellyfin-Aufrufe der Bridge laufen asynchron, die Oberfläche und „Abbrechen“ bleiben bedienbar und der Abschluss wartet nicht mehr auf dem Main-Thread; die Scan-Überwachung meldet einen gerade startenden Scan nicht mehr vorschnell als abgeschlossen</span></li><li><span class="version">0.3.6</span><span class="date">09.12.2026</span><span class="change">macOS: Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.3.5</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li></ol><p class="more"><a href="../jlu/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../jlu/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../jlu/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../jds/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">JDownloader Setup</span></a><a class="pager-next" href="../jmc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Jellyfin Movie Collection</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

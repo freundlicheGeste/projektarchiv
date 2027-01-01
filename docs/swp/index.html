@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sky Sweep · Das Archiv</title>
+<meta name="description" content="SkySweep ist ein Arcade-Spiel im Querformat für Android, das die Regeln klassischer Automaten auf eine nächtliche Wüstenstraße überträgt.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/swp/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Sky Sweep</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 128</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/swp.png?v=8e169f97" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Sky Sweep</h1>
+        <p class="chapter-sub">Version 0.0.1 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>SkySweep ist ein Arcade-Spiel im Querformat für Android, das die Regeln klassischer Automaten auf eine nächtliche Wüstenstraße überträgt. Der Spieler steuert ein Gefährt, das nur am unteren Bildrand nach links und rechts fahren kann. Vom Himmel fallen kleine Aliens, denen man über die Zielmarke am Boden ausweicht, um sie anschließend am Boden zu überfahren. Wer fünf Aliens entkommen lässt oder drei Lufttreffer kassiert, verliert den Lauf. Kurze Runden, eine Kettenwertung bis zum Achtfachen und eine lokale Rekordtafel mit drei Initialen halten den Wiederspielreiz hoch.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Fahren</strong> – Das Gefährt bewegt sich ausschließlich waagerecht am unteren Bildrand. Die linke und die rechte Bildschirmhälfte steuern die Richtung, beide gleichzeitig bremsen.</li><li><strong>Zielmarken</strong> – Jedes fallende Alien kündigt seine Einschlagstelle mit einem Ring und einem Pfeil auf der Fahrbahn an. Der Ring wird kleiner, je näher das Alien kommt.</li><li><strong>Lufttreffer</strong> – Berührt ein fallendes Alien das Gefährt, kostet das ein Leben. Das Alien platzt, die Kette reißt und das Gefährt blinkt kurz unverwundbar. Bei null Leben endet der Lauf.</li><li><strong>Landung und Fluchtrichtung</strong> – Setzt ein Alien neben dem Gefährt auf, rennt es sofort zu dem Bildrand, der weiter vom Gefährt entfernt ist. Die Richtung steht bei der Landung fest. Wer sich zwischen Alien und näherem Rand postiert, treibt es in die Bildmitte und gewinnt Zeit für die Verfolgung.</li><li><strong>Überfahren</strong> – Berührt das Gefährt ein rennendes Alien, wird es plattgefahren und bringt Punkte. Auch ein Zwilling, der noch nicht geteilt ist, lässt sich vorher überfahren.</li><li><strong>Kette</strong> – Jeder Plattfuß innerhalb von 2,5 Sekunden erhöht den Multiplikator. Der erste Plattfuß zählt einfach, danach steigt die Kette bis zum Achtfachen. Ein Treffer, ein Ausbruch oder eine Pause von 2,5 Sekunden setzt sie zurück.</li><li><strong>Randtreffer</strong> – Wird ein rennendes Alien in den letzten 15 Prozent vor dem Bildrand überfahren, zählt der doppelte Grundwert vor dem Kettenmultiplikator.</li><li><strong>Perfekte Welle</strong> – Bleibt eine Welle ohne Treffer und ohne Ausbruch, gibt es einen Bonus in Höhe des Zweihundertfachen der Wellennummer.</li><li><strong>Ausbrüche</strong> – Erreicht ein Alien den Bildrand, leuchtet eine der fünf Ausbruchslampen im Kopfbereich dunkel. Beim fünften Ausbruch endet der Lauf.</li><li><strong>Krabbler</strong> – Das grüne Standard-Alien mit mittlerem Lauftempo. Es bringt 100 Punkte.</li><li><strong>Flitzer</strong> – Das gelbe Alien fällt etwas schneller und rennt deutlich schneller als der Krabbler. Es bringt 150 Punkte.</li><li><strong>Brocken</strong> – Das große violette Alien fällt am schnellsten, rennt dafür langsam. Es bringt 250 Punkte.</li><li><strong>Zwilling</strong> – Das pinke Alien ploppt nach der Landung kurz auf und teilt sich in zwei kleine Minis. Ein Mini rennt nach links, das andere nach rechts. Der Zwilling bringt vor der Teilung 300 Punkte, jede Mini 150 Punkte.</li><li><strong>Goldi</strong> – Das seltene goldene Alien erscheint ab Welle 3 mit einer Wahrscheinlichkeit von 60 Prozent und bringt 1000 Punkte.</li><li><strong>Wellen</strong> – Die Wellen 1 bis 4 führen je eine neue Alien-Art ein, Welle 5 mischt alle Arten. Ab Welle 6 werden Muster und Tempo bis Welle 15 gesteigert und danach nicht weiter verschärft.</li><li><strong>Rekordtafel</strong> – Die fünf besten Läufe werden mit drei Initialen, Punkten und Welle auf dem Gerät gespeichert. Bei einem neuen Eintrag werden die Initialen über Pfeiltasten gewählt, die zuletzt verwendeten sind vorbelegt. Ein neuer Spitzenwert heißt „Neuer Rekord“, jeder andere neue Eintrag „Neuer Eintrag“.</li><li><strong>Anleitung</strong> – Der Bereich „SO GEHT'S“ erklärt Ausweichen, Überfahren, Ketten und die Punkte der Aliens.</li><li><strong>Pause</strong> – Der Knopf oben rechts, die Zurück-Taste oder ein Wechsel in den Hintergrund hält den Lauf an. Im Pausenmenü lässt sich der Lauf fortsetzen, neu starten oder verlassen, außerdem lassen sich Ton und Vibration schalten.</li><li><strong>Grafik und Ton</strong> – Pixelgrafiken, eine Wüstenkulisse mit Mutterschiff, Partikel, Kamerawackeln und Meldungen wie „Randtreffer“ oder „Ausbruch“ begleiten das Spiel. Musik und Effekte werden im Projekt selbst erzeugt.</li><li><strong>Offline</strong> – Das Spiel benötigt keine Netzverbindung und enthält weder Werbung noch Käufe.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.1</span><span class="date">31.12.2026</span><span class="change">Erstversion: Arcade-Spiel mit Gefährt, Alien-Arten, Wellen, Kettenwertung, Rekordtafel, Ton und Vibration</span></li></ol><p class="more"><a href="../swp/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../swp/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../swp/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../shs/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Shot Studio</span></a><a class="pager-next" href="../zzz/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Sleep Timer</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

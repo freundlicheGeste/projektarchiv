@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File Ferry · Das Archiv</title>
+<meta name="description" content="FileFerry überträgt Dateien und Ordner sicher zwischen zwei Ordnern, auf macOS, unter Windows oder zwischen Rechner und NAS-Freigabe.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/ffy/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>File Ferry</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 97</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/ffy.png?v=e6ad8bc8" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>File Ferry</h1>
+        <p class="chapter-sub">Version 0.1.2 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FileFerry überträgt Dateien und Ordner sicher zwischen zwei Ordnern, auf macOS, unter Windows oder zwischen Rechner und NAS-Freigabe. Die App kopiert oder verschiebt die Quelle unter ihrem eigenen Namen in den Zielordner. Erst wenn alle Kopien durchgelaufen sind, liest die Prüfung jede Zieldatei zurück und vergleicht sie per SHA-256 mit der Quelle. Einmal gestartet läuft der Auftrag autonom durch: Konflikte und Fehler werden gesammelt und erst am Ende im Abschlussbericht entschieden. Pausieren, App-Neustart, Ruhezustand, Netzwerkwechsel oder eine kurzzeitig nicht erreichbare Freigabe unterbrechen den Auftrag nicht dauerhaft, denn der Transfer setzt an der letzten bestätigten Position fort.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kopieren und Verschieben</strong> – Quelle und Zielordner wählen. Die Quelle wird unter ihrem eigenen Namen im Zielordner abgelegt. Zwischen Mac und Windows funktioniert der Austausch über jeden erreichbaren Ordner oder eine eingehängte Freigabe.</li><li><strong>Zweiphasiger Ablauf</strong> – zuerst werden alle möglichen Dateien kopiert oder verschoben, danach startet die Prüfung für die gesamte Aufgabe. Die Quelle wird beim Kopieren per SHA-256 gehasht. Anschließend wird jede Zieldatei mit deaktiviertem lokalem Cache zurückgelesen und mit dem Quell-Hash verglichen.</li><li><strong>Prüfung pausieren oder abbrechen</strong> – die Prüfung lässt sich anhalten und nach einem Neustart fortsetzen. Ein Abbruch beendet nur die Kontrolle, die kopierten Dateien bleiben erhalten. Ungeprüfte Dateien lassen sich über „Prüfung fortsetzen“ nachholen.</li><li><strong>Sicheres Verschieben</strong> – Quelldateien werden erst nach bestandener SHA-256-Prüfung gelöscht. Wird die Prüfung abgebrochen oder schlägt sie fehl, bleibt die Quelle erhalten. Leere Quellordner werden nur bei vollständig erfolgreichem Lauf entfernt.</li><li><strong>Wiederaufnehmen</strong> – nach Pause, Absturz, Ruhezustand oder App-Neustart setzt der Transfer an der letzten bestätigten Stelle fort.</li><li><strong>Autonomer Lauf</strong> – fehlerhafte, unlesbare oder konfliktbehaftete Dateien halten den Lauf nicht an. Sie werden vorgemerkt, und die nächste Datei wird bearbeitet. Ein Prüfsummenfehler wird als Fehler vorgemerkt, die beschädigte Zieldatei entfernt und die Quelle erhalten.</li><li><strong>Vorhandene Zieldateien</strong> – sind Größe und SHA-256 identisch, wird die Datei als „identisch“ übersprungen. Sonst entsteht ein Konflikt ohne Überschreiben.</li><li><strong>Speicherplatzprüfung</strong> – vor dem Start müssen Datenmenge plus 1 GB frei sein, sonst startet der Auftrag nicht. Während des Laufs wird vor jedem Block geprüft. Unter 1 GB frei pausiert der Transfer und setzt ab 2 GB frei automatisch fort.</li><li><strong>Netzwerk- und Freigabe-Wartezustand</strong> – bei getrennter Freigabe oder Netzwerkfehler wartet der Auftrag und versucht auf Wunsch das automatische Einhängen der SMB-Freigabe. Danach wird automatisch fortgesetzt.</li><li><strong>WLAN-Warnung</strong> – bei aktivem WLAN weist die App auf den langsameren Übertragungsweg hin, ohne zu pausieren.</li><li><strong>Fortschritt, Durchsatz und Dauer</strong> – kompakte Statuskachel mit Fortschrittsbalken, bearbeiteten Dateien, kopierten, identischen, Konflikt- und Fehlerfällen, aktueller Datei bzw. Prüfdatei, gleitendem Durchsatz in MB/s und Mbit/s, ETA, laufender Dauer, Gesamtdauer nach Abschluss und freiem Zielspeicher.</li><li><strong>Abschlussbericht</strong> – Zusammenfassung mit Kopier- und Prüfstatus sowie SHA-256-Werten je Datei, gespeichert unter <code>~/Library/Application Support/FileFerry/reports</code> bzw. <code>%APPDATA%\FileFerry\reports</code>. Konflikte können am Ende überschrieben, fehlgeschlagene Dateien erneut versucht und abgebrochene Prüfungen fortgesetzt werden.</li><li><strong>Protokoll</strong> – zeitgestempelte Ereignisse in der App, maximal 400 Zeilen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.2</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.1.1</span><span class="date">24.12.2026</span><span class="change">Kompaktere Transfer-Kachel, Anzeige der laufenden Dauer und der Gesamtdauer nach Abschluss</span></li><li><span class="version">0.1.0</span><span class="date">24.12.2026</span><span class="change">Prüfung startet erst nach Abschluss aller Kopien, Prüfung pausierbar/abbrechbar und nachholbar, Verschieben löscht Quelle erst nach Prüfung, Untertitel „zwischen zwei Ordnern“</span></li></ol><p class="more"><a href="../ffy/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../ffy/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../ffy/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dmr/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Droid Mirror</span></a><a class="pager-next" href="../fbg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Budget</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

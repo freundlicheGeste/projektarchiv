@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desk Board · Das Archiv</title>
+<meta name="description" content="DeskBoard steuert TURZX-USB-Monitore an, die nicht als Bildschirm, sondern als eigenes USB-Gerät erscheinen – über das USB-Bulk-Protokoll oder die …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dsb/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Desk Board</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 91</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/dsb.png?v=6407f521" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Desk Board</h1>
+        <p class="chapter-sub">Version 0.4.8 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>DeskBoard steuert TURZX-USB-Monitore an, die nicht als Bildschirm, sondern als eigenes USB-Gerät erscheinen – über das USB-Bulk-Protokoll oder die serielle Schnittstelle des 3,5″-Modells. Die App rendert pro Monitor ein vollständiges Bild aus Hintergrund und frei angeordneten Widgets in der Geräteauflösung und überträgt es als PNG oder JPEG an den Monitor. Widgets zeigen OBS-Status, Hardware-Werte und FPS und lassen sich in einer Vorschau verschieben und skalieren. Die Vorschau zeigt das tatsächlich gerenderte Gerätebild, sodass Layout und Anzeige übereinstimmen. Die App läuft unter macOS und Windows, die Hardware- und FPS-Quellen sind auf Windows ausgelegt.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Monitorerkennung</strong> – findet TURZX-Geräte automatisch über Hersteller- und Produktkennung oder den seriellen CH340-Adapter des 3,5″-Modells und ordnet sie anhand der Seriennummer zu. Beim ersten Fund wird ein Layout angelegt. Bekannte USB-Bulk-Modelle sind 2,8″ rund, 4,6″, 5,2″, 8,0″, 8,8″, 9,2″ und 12,3″. Die Geräteauflösung wird aus der Produktkennung bestimmt. Das 3,5″-Modell rendert mit 480 × 320 Pixeln im Querformat.</li><li><strong>Echtes Gerätebild</strong> – rendert Hintergrund, Karten, Schriften, Balken und Icons selbst in der Auflösung des Monitors und überträgt das Bild über USB. Es werden keine Fenster auf einem Betriebssystem-Bildschirm geöffnet.</li><li><strong>Bildübertragung</strong> – das 9,2″-Panel erhält ein Baseline-JPEG in nativer Porträtgröße (462 × 1920, Qualität 90, 4:2:0-Chroma), weil die Firmware PNGs dieses Panels farblich und im Zeilenaufbau verfälscht. Bei Bedarf wird die Qualität schrittweise gesenkt, bis das Bild in die Nutzlast von 1 MB passt. Andere USB-Bulk-Modelle senden bevorzugt RGBA-PNG mit JPEG-Rückfall. Beim 3,5″-Modell laufen die Bilddaten als RGB565 über die USB-Bulk-Schnittstelle (macOS) oder die serielle Schnittstelle (Windows). Nach dem ersten Vollbild werden nur noch geänderte Kachelbereiche übertragen.</li><li><strong>Vorschau und Layout</strong> – zeigt das gerenderte Gerätebild im Steuerfenster. Widgets lassen sich mit der Maus verschieben und an der rechten unteren Ecke in der Größe ändern. Beim Ziehen rastet das Widget an Kanten und Mitten der anderen Widgets ein, hält 12 Pixel Abstand ein und zeigt Hilfslinien. Ohne Kantentreffer rastet die Bewegung im 20-Pixel-Raster ein, das auch eingeblendet werden kann. Große Monitore erhalten elf Widgets in zwei Reihen, kleine Displays wie das 3,5″-Modell sechs Widgets in zwei Spalten und drei Reihen.</li><li><strong>Hintergrundbild</strong> – eigenes PNG- oder JPEG-Bild mit den Modi Füllen, Einpassen oder Verzerren, einstellbarer Abdunklung, Sättigung (50 bis 150 Prozent) und Farbton (±40 Grad). Eingebettete Farbprofile (zum Beispiel Display P3, DCI-P3 oder Adobe RGB) werden nach sRGB umgerechnet. Das gewählte Bild wird in den App-Ordner kopiert und bleibt erhalten, wenn die Originaldatei verschwindet. Ohne Bild dient ein dunkler Verlauf als Hintergrund.</li><li><strong>Gerätesteuerung</strong> – Anzeige je Monitor ein- und ausschalten, Helligkeit von 1 bis 100 Prozent setzen sowie Fehlerzustände wie fehlenden Zugriff anzeigen. Die Helligkeit wird gespeichert und nach jedem übertragenen Bild erneut an den Monitor gesendet.</li><li><strong>Widgets</strong> – Uhr mit Datum, CPU-Auslastung mit Balken, Arbeitsspeicher, freier Speicher eines gewählten Laufwerks, GPU-Auslastung, CPU- und GPU-Temperatur, FPS sowie OBS-Aufnahme mit Timer, OBS-Szene und OBS-Stream. Dazu kommen Akku (Ladestand, Ladezustand, Restzeit, Leistung, Zyklen), Netzwerk (Download- und Upload-Rate je Schnittstelle oder gesamt) und Uptime (Laufzeit und Startzeitpunkt). Jedes Widget hat eigene Einstellungen, etwa die Sensor-, Laufwerks- oder Schnittstellenauswahl.</li><li><strong>Widget-Darstellung</strong> – für jedes Widget lassen sich ein eigener Titel, eine eigene Akzentfarbe aus acht Vorgaben sowie das Ein- und Ausblenden von Titel, Untertitel und Kartenhintergrund einstellen. Die Vorschau zeigt jede Änderung sofort. „Alle Widgets entfernen“ leert das Layout nach Bestätigung. Hintergrund und Geräteeinstellungen bleiben erhalten.</li><li><strong>Standardlayouts</strong> – unter macOS enthält das Standardlayout des 9,2″-Monitors Uhr, OBS-Aufnahme, OBS-Szene, OBS-Stream, Uptime, CPU, RAM, Laufwerk, Netzwerk und Akku in zwei Reihen zu fünf Karten. Das 3,5″-Modell erhält Uhr, OBS-Aufnahme, CPU, RAM, Laufwerk und Akku. Unter Windows enthält das Standardlayout die Sensor- und FPS-Karten.</li><li><strong>OBS-Anbindung</strong> – verbindet sich per WebSocket 5 mit OBS 28 oder neuer, authentifiziert mit Passwort, wertet Ereignisse für Aufnahme, Stream und Szene aus und fragt den Status jede Sekunde nach. Verbindungsabbrüche werden automatisch erneut aufgebaut. Die Oberfläche zeigt verbunden, verbindet, Passwort abgelehnt oder getrennt.</li><li><strong>Hardware unter Windows</strong> – liest Temperaturen, Last, Lüfter und Leistung über OpenHardwareMonitor aus dem WMI-Namensraum und lässt für Temperatur-Widgets einen Sensor auswählen.</li><li><strong>FPS unter Windows</strong> – liest den Shared Memory <code>MAHMSharedMemory</code> von MSI Afterburner direkt aus und zeigt Bildrate und Framezeit, solange ein Spiel läuft. Läuft kein Spiel, zeigt das Widget „Kein Spiel aktiv“.</li><li><strong>Akku</strong> – liest unter macOS Ladestand, Ladezustand, Restzeit und Leistung über <code>pmset</code> und den IORegistry-Eintrag <code>AppleSmartBattery</code> (Zyklen, Spannung, Strom). Auf anderen Systemen zeigt das Widget einen Hinweis. Netzwerk und Uptime funktionieren plattformübergreifend.</li><li><strong>Netzwerk und Uptime</strong> – die Netzwerkrate wird aus den Byte-Zählern der physischen Schnittstellen im Sekundentakt berechnet. Virtuelle Schnittstellen wie Loopback oder VPN-Tunnel werden nicht mitgezählt. Die Uptime kommt aus der Systemlaufzeit und nennt zusätzlich den Startzeitpunkt.</li><li><strong>Statusquellen</strong> – CPU, RAM und Laufwerke kommen aus Systemabfragen und funktionieren auf beiden Plattformen. Fehlen OpenHardwareMonitor, MSI Afterburner oder ein Sensor, zeigt das Widget einen erklärenden Hinweis statt eines falschen Werts.</li><li><strong>Protokoll und Selbstdiagnose</strong> – die Statuszeile unter der Vorschau nennt Verbindung, Übertragungsdauer, Bildgröße und Format. Das Protokoll hält Geräte-, Hintergrund- und OBS-Meldungen fest.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.4.8</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.4.7</span><span class="date">27.12.2026</span><span class="change">Farbtonregler für Hintergrundbilder</span></li><li><span class="version">0.4.6</span><span class="date">27.12.2026</span><span class="change">9,2-Zoll-Panel erhält natives Baseline-JPEG (462 × 1920, 4:2:0) statt PNG</span></li></ol><p class="more"><a href="../dsb/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dsb/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dsb/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../dwd/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">DDL-Warez Filter Dashboard</span></a><a class="pager-next" href="../dfg/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Disc Forge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

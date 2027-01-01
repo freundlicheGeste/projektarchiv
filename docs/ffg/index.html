@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Film Forge · Das Archiv</title>
+<meta name="description" content="FilmForge wandelt ganze Filmordner ohne Eingriff in kleinere MKV-Dateien um.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/ffg/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Film Forge</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 44</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/ffg.png?v=96646759" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Film Forge</h1>
+        <p class="chapter-sub">Version 0.23.3 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FilmForge wandelt ganze Filmordner ohne Eingriff in kleinere MKV-Dateien um. Filmart, Ton und Korn werden je Datei automatisch erkannt, die Qualität bleibt fest, und nur der Speicherbedarf sinkt. Die Quelldateien werden nie verändert. Je Film misst die App den tatsächlichen Datenbedarf in kurzen Probefenstern, rechnet die erwartete Endgröße hoch und entscheidet zwischen konstanter Qualität und einem festen Deckel mit zweitem Durchgang, bevor die vollständige Umwandlung mit HandBrakeCLI läuft. Daneben gibt es den Abschnitt „Post“, der vorhandene MKV-Dateien in Spuren, Namen und Flags überführt, ohne die Quelle anzufassen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Automatische Filmart</strong> – UHD, BluRay oder DVD wird an der Bildbreite erkannt: ab 2560 Pixel UHD, ab 1280 Pixel BluRay, sonst DVD.</li><li><strong>Presets je Filmart</strong> – UHD nutzt SVT-AV1 10 Bit (CRF 26, bei körnigen Quellen CRF 30), BluRay x265 10 Bit (CRF 24, körnig CRF 30) und DVD x264 (CRF 21).</li><li><strong>Größenentscheidung</strong> – die App misst den Bedarf in kurzen Fenstern über die Laufzeit und rechnet auf die Endgröße hoch, inklusive Ton, Untertiteln und Container. Reicht konstante Qualität für den Deckel, läuft ein Durchgang; sonst folgt ein zweiter Durchgang mit fester Bitrate aus Deckel minus Ton und Untertiteln.</li><li><strong>Deckel und Mindestbitrate</strong> – der wirksame Deckel ist der größere Wert aus festem Deckel und Laufzeit-Zuwachs. Fällt die Messung unter die Mindestbitrate der Filmart, läuft die Umwandlung mit dieser Rate, höchstens bis zur Deckelbitrate. Der Wert 0 schaltet die Grenze ab.</li><li><strong>Tonspuren</strong> – übernommen werden alle deutschen Tonspuren ohne Kommentar und die beste englische Spur. Doppelte Begleitspuren (DTS-Kern neben DTS-HD, AC-3 neben TrueHD/DTS-HD) werden ausgelassen, 5.1 und 2.0 bleiben getrennt. Im Pro-Film-Fenster lassen sich andere Auswahlen treffen und je Spur Ziele wie AC-3 640/448/224/192 setzen; Ziele senken nur ab.</li><li><strong>Tonspur-Umwandlung</strong> – bei UHD bleiben deutsche DTS-Spuren als DTS-Kern erhalten, bei BluRay und DVD werden sie als AC-3 gespeichert. Verlustfreie Spuren (TrueHD, PCM, FLAC) und fremdsprachige DTS-Spuren werden zu AC-3; vorhandenes AC-3 bleibt unverändert. 7.1 wird als 5.1 geführt.</li><li><strong>Sprache und Reihenfolge</strong> – die erste Tonspur erhält im Pro-Film-Fenster eine Sprache (<code>ger</code>, <code>eng</code>, <code>und</code> oder eigener Eintrag), fehlt sie, gilt <code>eng</code>. Die fertige Datei führt deutsche, englische und weitere Sprachen nacheinander; die Reihenfolge lässt sich mit zwei Pfeilen je Spur ändern.</li><li><strong>Untertitel</strong> – deutsche, alle oder keine Untertitel; PGS wird nicht eingebrannt. Die Forced-Spur wird automatisch erkannt oder von Hand gewählt, steht am Anfang der deutschen Untertitel und wird als Standard und Forced markiert. Alle anderen Untertitel erhalten <code>default=0</code> und <code>forced=0</code>; die Reihenfolge ist änderbar.</li><li><strong>Kapitel und Tags</strong> – die Kachel „Kapitel“ zeigt die Kapitelanzahl oder „ohne“; „Kapitel entfernen“ ist je Film einstellbar. Globale Tags, Track-Tags, Segmenttitel und Statistik-Tags werden entfernt; Tracknamen und Sprachflags schreibt der abschließende Remux.</li><li><strong>Namensschema</strong> – Dateiname <code>Titel (Jahr) [Edition][Filmart]</code> wie <code>Film (Jahr) [EX][BluRay].mkv</code>; der Filmordner heißt <code>Titel (Jahr) [TMDb-Kennung]</code>. Editionskürzel wie <code>4KRM</code>, <code>DC</code>, <code>EX</code>, <code>KV</code>, <code>OM</code>, <code>RM</code>, <code>SV</code>, <code>UR</code> und Formate wie <code>BluRay</code>, <code>DUBB</code>, <code>DVD</code>, <code>DVD2BD</code>, <code>MED</code>, <code>REMU</code>, <code>UHD</code>, <code>UHD2BD</code>, <code>WEB</code> werden aus dem Dateinamen gelesen oder frei gesetzt.</li><li><strong>Bildrate und Bildzuschnitt</strong> – die Bildrate bleibt wie die Quelle. Schwarzbalken werden erkannt und nur auf einer Achse beschnitten; DVDs bleiben unbeschnitten. Je Film sind „Automatisch“, „Ohne“ oder „Von Hand“ wählbar. HDR10-Metadaten werden durchgereicht, Dolby Vision nur als Base Layer.</li><li><strong>Liste und Protokoll</strong> – je Zeile Quell-/Zielname, Filmart, Bildgröße, Qualitätsstufe, Deckel, erwartete und tatsächliche Größe, Dauer und Status; jede Entscheidung steht im Protokoll.</li><li><strong>Pause und Fortsetzen</strong> – Pause hält die laufende Kodierung an und setzt sie an derselben Stelle fort. Die Warteschlange überlebt einen Neustart; ein offener Lauf wird automatisch fortgesetzt.</li><li><strong>Erneut versuchen</strong> – fehlgeschlagene oder abgebrochene Dateien lassen sich über das Kreissymbol oder gesammelt erneut starten; gemessene Werte bleiben erhalten.</li><li><strong>Bildvergleich</strong> – optional werden vier Ausschnitte (10 %, 35 %, 60 %, 85 %) als Original und Ergebnis abgelegt, dazu ein SSIM-Befund. Halbbildmaterial wird für den Vergleich deinterlaced, ein Zeitversatz ausgeglichen.</li><li><strong>Stapelbetrieb und Presets</strong> – Ordner oder Dateilisten laufen ohne Eingriff durch. Ein Fenster wendet Ton- und Untertitelwahl, Forced-Spur, Editionskürzel, Filmformat und Sprachkürzel auf alle neuen Dateien an; „Für alle“ überträgt das Preset auf offene Aufträge. Ein festes Preset je Film schaltet Messung, Mindestbitrate und Deckel ab; fehlt es, entscheidet die Automatik und protokolliert einen Hinweis.</li><li><strong>Dateien markieren</strong> – markierte Dateien gelten gezielt für „Nur messen“, „Starten“ und „Für alle“; ohne Markierung gelten sie für alle offenen Dateien.</li><li><strong>Nur messen</strong> – führt die Warteschlange ohne Schreiben durch und zeigt Filmart, Messung, Kornprüfung, Entscheidung und erwartete Größe. „Starten“ übernimmt die Messwerte ohne erneute Messung.</li><li><strong>Pro Film anpassen</strong> – das Fenster setzt Videotitel, Dateiname, Editionskürzel, Filmformat, TMDb-Kennung, Sprache, Preset, Zuschnitt, Ton- und Untertitelspuren samt Sprache und Forced-Spur; die Reihenfolge ist per Pfeil änderbar. Vorschau von Titelzeile, Dateiname und Filmordner; Textfelder unterstützen die üblichen Tastenkürzel.</li><li><strong>Preset-Import</strong> – HandBrake-JSON-Exporte lassen sich je Filmart importieren, ergänzen oder ersetzen Presets gleichen Namens; mitgelieferte Stufen bleiben erhalten. Gleichwertige Presets werden erkannt und nicht doppelt gespeichert. Presets mit fester Durchschnittsbitrate laufen als 2-Pass. Für jede Filmart gibt es Qualitäts-, Deckel- und bei BluRay/UHD körnige Stufen.</li><li><strong>Energie</strong> – während des Laufs wird der Systemschlaf verhindert. Am Ende sind Ton, Mitteilung und Ruhezustand optional. Unter 10 % Akkuladung wird das Wachhalten beendet und die Warteschlange angehalten.</li><li><strong>Quelldateien und Ausgabe</strong> – Quelldateien wandern nur auf Wunsch in den Papierkorb. Alle fertigen Filme, Bildvergleiche und Berichte landen im gemeinsamen Ausgabeordner, der in den Einstellungen änderbar, zurücksetzbar und im Finder zu öffnen ist.</li><li><strong>Kodierbericht</strong> – optional schreibt die App neben die fertige Datei einen Bericht mit Start, Ende, Dauer, Schätzung, Preset, Stufe, Ausführung, Deckel, Beschnitt, Messwerten sowie Ton- und Untertitelspuren von Quelle und Ergebnis.</li><li><strong>Nachbearbeitung (Post)</strong> – bearbeitet vorhandene MKVs ohne Umkodieren: Spuren auswählen, DTS-Kern extrahieren, Namen und Flags setzen, Kapitel optional entfernen. Vorhandenes DTS und AC-3 bleiben unverändert.</li><li><strong>Post: Spuren und Flags</strong> – deutsche und englische Ton- und Untertitelspuren lassen sich einzeln oder über Schaltflächen wählen, die letzte Tonspur nicht abwählen. Die fertige Datei führt deutsche, englische und weitere Spuren nacheinander; Forced- und Default-Flags werden wie bei der Umwandlung gesetzt, globale Tags, Track-Tags und Segmenttitel entfernt.</li><li><strong>Post: Ablauf und Ablage</strong> – „MKV auswählen“ liest Spuren im Hintergrund, „Starten“ arbeitet die Liste nacheinander ab, „Abbrechen“ stoppt die laufende Datei; Post und Umwandlung laufen nie gleichzeitig. Das Ergebnis landet im Ausgabeordner; eine Nachkontrolle prüft die Spurauswahl. Die Warteschlange überlebt einen Neustart; der Bildvergleich steht für verlinkte Originale bereit.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.23.3</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.23.2</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.23.1</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../ffg/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../ffg/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../ffg/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fff/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Film Filter</span></a><a class="pager-next" href="../fid/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Film Index</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

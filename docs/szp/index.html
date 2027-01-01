@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Slimzip · Das Archiv</title>
+<meta name="description" content="Slimzip ist ein eigener Kurzlinkdienst auf Cloudflare Workers mit D1-Datenbank.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/szp/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Slimzip</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 111</span><span class="badges"><span class="badge badge-platform">Android</span><span class="badge badge-platform">Web</span></span><span class="badges"><span class="badge badge-language">Kotlin</span><span class="badge badge-language">JavaScript</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/szp.png?v=a976acb4" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Slimzip</h1>
+        <p class="chapter-sub">Version 0.0.5 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>Slimzip ist ein eigener Kurzlinkdienst auf Cloudflare Workers mit D1-Datenbank. Er macht aus langen Web-Adressen kurze, einprägsame Links wie <code>https://slimzip.de/sommer</code> und leitet jeden Aufruf per 302-Redirect auf die hinterlegte Ziel-URL um. Jeder Link zählt seine Klicks. Erstellen dürfen Links nur der Admin und Freunde mit einem persönlichen Zugangscode. Weiterleiten ist für alle öffentlich. Die Oberfläche besteht aus einer Startseite für Freunde und einem Admin-Bereich für Verwaltung, Statistik und Zugänge. Für Android gibt es eine eigene App, die den Zugangscode verschlüsselt speichert, Links in einem Schritt kürzt und als Teilen-Ziel in anderen Apps auftaucht.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Kurzlink erstellen</strong> – Auf der Startseite Ziel-URL eintragen, auf Wunsch ein eigenes Kürzel setzen und „Kürzen“ drücken. Der fertige Kurzlink erscheint mit Kopieren- und Öffnen-Schaltfläche.</li><li><strong>Eigenes Kürzel</strong> – Erlaubt sind Kleinbuchstaben, Ziffern, Bindestrich und Unterstrich, beginnend mit Buchstabe oder Ziffer, höchstens 64 Zeichen. Großschreibung wird in Kleinbuchstaben umgewandelt. Die Kürzel <code>admin</code>, <code>api</code>, <code>assets</code>, <code>v1</code> und <code>health</code> sind reserviert.</li><li><strong>Automatisches Kürzel</strong> – Ohne eigene Eingabe erzeugt der Dienst ein zufälliges Kürzel aus vier Zeichen des Alphabets <code>abcdefghjkmnpqrstuvwxyz23456789</code> (ohne leicht verwechselbare Zeichen wie <code>0</code>, <code>1</code>, <code>l</code> und <code>o</code>).</li><li><strong>Persönliche Zugangscodes</strong> – Jeder Freund bekommt im Admin-Bereich einen eigenen Code im Format <code>szp-xxxx-xxxx-xxxx-xxxx</code>, entweder als Text oder als Einladungslink <code>https://…/#code=…</code>. Der Code wird nur beim Erstellen einmal angezeigt. Gespeichert wird nur sein SHA-256-Hash.</li><li><strong>Tageslimit pro Zugang</strong> – Jeder Zugang erlaubt eine feste Anzahl neuer Links pro Kalendertag (UTC). Ein Versuch über dem Limit wird abgelehnt und hinterlässt keinen Link.</li><li><strong>Zugänge verwalten</strong> – Zugänge lassen sich umbenennen, im Tageslimit ändern, deaktivieren, wieder aktivieren und löschen. Ein deaktivierter oder gelöschter Zugang kann sofort keine Links mehr erstellen. Bereits erstellte Links bleiben bestehen.</li><li><strong>Zuordnung</strong> – Die Linkliste zeigt, welcher Zugang einen Link erstellt hat. Admin-Links tragen keine Zuordnung.</li><li><strong>Weiterleitung</strong> – <code>GET /&lt;kürzel&gt;</code> leitet auf die Ziel-URL um. Unbekannte Kürzel liefern eine gestaltete 404-Seite.</li><li><strong>Klickzähler</strong> – Jeder <code>GET</code>-Aufruf eines bekannten Kürzels erhöht den Klickzähler und merkt sich den letzten Klick. Die Admin-Seite zeigt beides an.</li><li><strong>Ziel ändern und löschen</strong> – In der Linkliste lässt sich die Ziel-URL ersetzen, das Kürzel bleibt gleich. Löschen entfernt den Kurzlink sofort.</li><li><strong>Filter und Statistik</strong> – Die Linkliste filtert nach Kürzel, Ziel-URL oder Zugangsname. Vier Kennzahlen zeigen Links, Klicks gesamt, aktive Zugänge und heute erstellte Links.</li><li><strong>Admin-Schutz</strong> – Der Admin-Bereich und die Admin-Endpunkte sind durch ein Admin-Token geschützt. Die Admin-Seite meldet sich mit dem Token an und speichert es nur im Browser-Tab.</li><li><strong>Prüfung der Ziel-URL</strong> – Nur <code>http</code> und <code>https</code>, höchstens 2048 Zeichen, keine Ziele auf den Kurzlinkdienst selbst.</li><li><strong>Ansicht Classic/Modern</strong> – Ein Umschalter mittig im Header wechselt die Startseite zwischen der redaktionellen Classic-Ansicht und einer modernen Ansicht mit Farbverlauf in Orange. Die Wahl bleibt im Browser gespeichert. Der Admin-Bereich nutzt immer Classic.</li><li><strong>Design</strong> – Startseite und Admin-Bereich nutzen ein gemeinsames Erscheinungsbild mit Orange als Akzentfarbe, klaren Linien und eigenem Hell-/Dunkel-Umschalter. Dialoge ersetzen Browser-Abfragen, Hinweise erscheinen als kurze Einblendungen.</li><li><strong>Fußzeile</strong> – Die Fußzeile nennt Dienst und Version sowie Copyright und den Link zum Projektarchiv. Der Admin-Bereich lässt sich über das X oben rechts schließen.</li><li><strong>Lokale Liste</strong> – Die Startseite merkt sich die zuletzt erstellten Links im Browser des Freundes.</li><li><strong>Android-App</strong> – Die App speichert den persönlichen Zugangscode verschlüsselt auf dem Gerät. Auf dem Hauptbildschirm wird die Ziel-URL eingefügt oder getippt und mit „Kürzen“ in einen Kurzlink verwandelt. Der Link landet automatisch in der Zwischenablage und erscheint mit „Kopieren“, „Teilen“ und „Öffnen“. Ein optionales eigenes Kürzel ist möglich, ebenso eine lokale Liste der zuletzt gekürzten Links. Das Design folgt dem System und lässt sich in der App zwischen hell und dunkel umschalten.</li><li><strong>Teilen-Ziel</strong> – Wird Slimzip im Teilen-Menü einer anderen Android-App gewählt, übernimmt die App die geteilte URL und kürzt sie sofort. Beim ersten Start nach der Installation wird zuerst der Zugangscode gespeichert und der geteilte Link anschließend automatisch gekürzt.</li><li><strong>Zugang in der App</strong> – Beim Einrichten prüft die App den Zugangscode über den Dienst und zeigt Name und verbleibendes Tageskontingent an. Der Zugang lässt sich in der App wechseln oder vom Gerät entfernen.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.5</span><span class="date">31.12.2026</span><span class="change">Android: Geteilte Links gehen beim Kaltstart mit gespeichertem Zugangscode nicht mehr verloren, mehrere geteilte Links werden in einer Warteschlange nacheinander gekürzt und überstehen Drehungen</span></li><li><span class="version">0.0.4</span><span class="date">31.12.2026</span><span class="change">Android: Geteilter Link wird nach Drehen oder Neustart nicht mehr doppelt gekürzt, während eines laufenden Vorgangs geteilte Links gehen nicht verloren, Zugangscode wird sicher im Hintergrund geladen (Rücksetzung bei beschädigtem Keystore), laufende Kürzungen und Ergebnisse überstehen Drehungen</span></li><li><span class="version">0.0.3</span><span class="date">30.12.2026</span><span class="change">Android: Ziel-API 36 (Android 16)</span></li></ol><p class="more"><a href="../szp/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../szp/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../szp/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../zzz/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Sleep Timer</span></a><a class="pager-next" href="../sfo/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Smart File Organizer</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

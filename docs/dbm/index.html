@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Beam · Das Archiv</title>
+<meta name="description" content="DataBeam ist eine plattformübergreifende App zum drahtlosen Senden und Empfangen von Dateien und Ordnern über das lokale Netzwerk – ähnlich wie …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dbm/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Data Beam</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 16</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Swift</span><span class="badge badge-language">Kotlin</span><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/dbm.png?v=c719c881" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Data Beam</h1>
+        <p class="chapter-sub">Version 1.3.9 · Entstanden im September 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>DataBeam ist eine plattformübergreifende App zum drahtlosen Senden und Empfangen von Dateien und Ordnern über das lokale Netzwerk – ähnlich wie AirDrop, aber für Android, macOS und Windows. Kein Internet, kein Server, keine Datenabgabe: Die Übertragung erfolgt direkt zwischen den Geräten. Andere DataBeam-Geräte erscheinen automatisch per UDP-Broadcast, die Übertragung selbst läuft TLS-verschlüsselt über HTTPS. Drei Modi regeln die Zustimmung des Empfängers: Bestätigung, Quick Send oder ein vierstelliger PIN. Zielordner, Ports, Alias und Kollisionsbehandlung lassen sich in den Einstellungen anpassen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Automatische Geräteerkennung</strong> – andere DataBeam-Geräte im lokalen Netzwerk werden automatisch per UDP-Broadcast angezeigt.</li><li><strong>TLS-Verschlüsselung</strong> – alle HTTP-Verbindungen sind TLS-verschlüsselt. Jedes Gerät erzeugt beim Start ein selbstsigniertes Zertifikat. Der SHA-256-Fingerprint wird im Discovery-Broadcast mitgesendet.</li><li><strong>Dateien und Ordner senden</strong> – beliebige Dateien oder Ordner auswählen und per Tipp auf das Zielgerät senden.</li><li><strong>Drei Übertragungsmodi</strong> – <strong>Bestätigung</strong>: Empfänger muss jede Übertragung freigeben; <strong>Quick Send</strong>: Senden ohne Nachfrage beim Empfänger; <strong>PIN</strong>: Sender gibt einen 4-stelligen Code ein, Empfänger akzeptiert automatisch.</li><li><strong>Zielordner</strong> – Speicherort empfangener Dateien in den Einstellungen wählbar.</li><li><strong>Alias-Name</strong> – optionaler eigener Name, der auf anderen Geräten angezeigt wird.</li><li><strong>PIN-Code</strong> – bei App-Start wird automatisch ein zufälliger 4-stelliger PIN erzeugt; optional ist ein eigener Code einstellbar.</li><li><strong>Kollisionsbehandlung</strong> – bei bestehenden Dateien nachfragen oder automatisch beide behalten. Der Suffix-Modus ergänzt Namen mit einem Zähler oder einem Datum-Zeit-Stempel.</li><li><strong>Konfigurierbare Ports</strong> – HTTPS-Port und Discovery-Port lassen sich in den Einstellungen ändern.</li><li><strong>Auto-Switch</strong> – beim Empfang automatisch zum Empfangs-Tab wechseln.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">1.3.9</span><span class="date">31.12.2026</span><span class="change">Android: Abschlussanzeige wird bei neuer Anfrage/Session/Timeout zurückgesetzt; /cancel akzeptiert Desktop-Sender ohne Token weiterhin per gültiger Zufalls-Session-ID (mitgeschicktes Token muss passen); Überschreiben ersetzt alte Dateien erst nach erfolgreicher Kopie über eine Temp-Datei; Idle-Watchdog startet erst mit den ersten Daten und lässt großzügige Startphase; /cancel-request ist an die nur dem Sender bekannte Request-ID gebunden</span></li><li><span class="version">1.3.8</span><span class="date">31.12.2026</span><span class="change">Android: Abbruch in der Bestätigungsphase beendet die Anfrage beim Empfänger (Dialog schließt, späte Annahme wird abgelehnt); Empfangs-Sessions haben einen Leerlauf-Watchdog; Fallback-Zielordner wird in der Oberfläche angezeigt; Dateinamen werden bereinigt (kein Pfad-Traversal); Sessions und temporäre Dateien werden nach Abschluss aufgeräumt; Abbruch während der Kopie speichert nicht mehr; nur aktive Sessions können abgebrochen werden, frühere 2,5-s-Reset-Jobs werden abgebrochen; nur eine ausstehende Anfrage mit Request-ID, doppelte Sender erhalten eine Absage; Tokens werden validiert, Session-IDs und Tokens sind zufällig</span></li><li><span class="version">1.3.7</span><span class="date">31.12.2026</span><span class="change">Android: Empfangen ohne gewählten Zielordner nutzt jetzt einen App-Ablageordner; Geräteerkennung threadsicher und Benachrichtigungen im Main-Thread; Abbruch beendet laufende Übertragung sauber und Teilerfolge werden nicht mehr als Erfolg gemeldet; unvollständige Uploads werden verworfen; Fehlergrößen werden vor dem Senden ermittelt; TLS-Fingerprint wird erzwungen und außerhalb des Main-Threads erzeugt; Dateinamen werden außerhalb des Main-Threads aufgelöst; Alias- und PIN-Eingaben gehen beim Tab-Wechsel nicht mehr verloren; Empfangsfortschritt wird angezeigt; Aktivitätskontext im Server ersetzt und Sockets beim Stoppen geschlossen; Kollisionsabfrage hängt bei Neuerstellung nicht mehr</span></li></ol><p class="more"><a href="../dbm/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../dbm/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../dbm/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../ccp/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Cut Compare</span></a><a class="pager-next" href="../dld/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Data-Load Filter Dashboard</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Mirror · Das Archiv</title>
+<meta name="description" content="AppMirror ist das Übersichts-Tool für alle Mac-Apps im Projektordner.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/amr/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>App Mirror</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 31</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/amr.png?v=cb5f6894" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>App Mirror</h1>
+        <p class="chapter-sub">Version 0.8.6 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>AppMirror ist das Übersichts-Tool für alle Mac-Apps im Projektordner. Es vergleicht für jede Mac-App die Version im Projekt, in <code>outputs</code> und im Installationsordner und zeigt Abweichungen in einer Statusspalte an. Veraltete Apps lassen sich aus der Tabelle heraus auf Knopfdruck ersetzen. AppMirror selbst bleibt ausgenommen und wird über einen eigenen Ablauf aktualisiert.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Übersicht</strong> – Tabelle mit den Spalten App, Quelle, Outputs, Installiert, Status und Aktion. Die Spalte Quelle zeigt die Version aus <code>work/mac-*/Info.plist</code>, Outputs die Version in <code>&lt;Projekt&gt;/outputs/&lt;App&gt;.app</code> und Installiert die Version in <code>/Applications/freundlicheGeste/&lt;App&gt;.app</code>.</li><li><strong>Einzelne App aktualisieren</strong> – über die Schaltfläche in der Spalte „Aktion“ lässt sich eine App direkt installieren oder aktualisieren. Die Aktion wird bestätigt.</li><li><strong>Neu einlesen</strong> – durchsucht Projekte, Outputs und Installationsordner erneut. Der Befehl ist auch über das Menü und ⌘R erreichbar. Bleibt das Einlesen länger als 20 Sekunden ohne Ergebnis, zeigt die App einen Hinweis auf eine vom System blockierte Ordnerfreigabe.</li><li><strong>Alle aktualisieren</strong> – ersetzt nach Bestätigung alle veralteten oder fehlenden Apps. Laufende Instanzen werden beendet, jede App aus <code>outputs/&lt;App&gt;.app</code> als <code>&lt;App&gt;.app.sync</code> kopiert und geprüft, anschließend atomar ausgetauscht und die installierte Version verifiziert. Der Vorgang lässt sich abbrechen, bereits ersetzte Apps bleiben ersetzt.</li><li><strong>Selbst-Aktualisieren</strong> – AppMirror erscheint nicht in der eigenen Tabelle und wird von „Alle aktualisieren“ nie ersetzt. Beim Start und nach „Neu einlesen“ vergleicht die App ihre installierte Version mit <code>outputs/AppMirror.app</code>.</li><li><strong>Selbst-Update-Hinweise</strong> – liegt ein neuer Build vor, erscheint „Neue AppMirror-Version verfügbar“ mit „Installieren“ oder „Später“. Läuft bei aktueller Version noch eine alte Instanz, erscheint „läuft aber noch als …“ mit „Jetzt neu starten“ oder „Später“.</li><li><strong>Manuell installieren</strong> – App schließen und <code>outputs/AppMirror.app</code> selbst nach <code>/Applications/freundlicheGeste</code> kopieren.</li><li><strong>Fremd-Apps</strong> – Apps im Installationsordner ohne Projekt werden nur angezeigt und nie verändert.</li><li><strong>Protokoll</strong> – zeichnet Einlesen, Ersetzen, Selbst-Update und Fehler mit Zeitstempel in einem Fensterprotokoll auf. Das Protokoll lässt sich leeren.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.8.6</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.8.5</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.8.4</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../amr/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../amr/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../amr/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../apm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">App Manager</span></a><a class="pager-next" href="../asl/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Audio Slim</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smart File Organizer – Handbuch · Das Archiv</title>
+<meta name="description" content="Smart File Organizer: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/sfo/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../sfo/index.html">Smart File Organizer</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Smart File Organizer</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 93</p>
+      <h1>Smart File Organizer</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ul><li>Links wechselt die Seitenleiste zwischen Übersicht, Index, Regeln und Bereinigung. Oben rechts schaltet das Segment zwischen App und Einstellungen, davor steht das Drei-Wege-Segment für die Berechtigungsstufe (Analyse, Sortieren, Bereinigen). Die Fußleiste zeigt die aktive Stufe als Punkt mit Namen.</li><li>„Inventar importieren …“ öffnet die Textdatei, „Ordner scannen …“ den Ordnerdialog. Ein unterbrochener Scan wird beim nächsten Start automatisch fortgesetzt, die Fußleiste zeigt „fortgesetzt“ und den bereits gelesenen Stand. Ein erneuter Scan derselben Quelle läuft inkrementell und nennt neu, geändert, entfernt und unverändert.</li><li>Im Index sucht das obere Feld nach Name und Pfad. Die Sortierleiste zeigt die aktuelle Reihenfolge als gefülltes Segment. Die Spalte „Kategorie“ nennt Kategorie und Sicherheit, der Tooltip erklärt die Zuordnung. „Öffnen“ oder Doppelklick zeigt den Eintrag im Finder beziehungsweise Explorer.</li><li>Regeln lassen sich in der Liste bearbeiten, löschen und über „Im JSON“ im rechten Editor markieren. „Neue Kategorieregel“ ergänzt eine eigene Kategorie, die Trefferprüfung zeigt die Wirkung vor dem Speichern.</li><li>Im Regelbereich schalten die Kästchen links eine Regel sofort ein oder aus. Der Editor rechts zeigt die vollständige Datei, ein Fehler erscheint als roter Hinweis über dem Editor und verhindert das Speichern. „Neue Regel“ öffnet den Assistenten, die Trefferprüfung zeigt Anzahl und Größe vor dem Speichern.</li><li>In der Bereinigung bestimmen die Kästchen, welche Gruppen in Bericht und Quarantäne landen, „Alle“ und „Keine“ setzen die Auswahl. Der Bericht verändert nichts, „In Quarantäne verschieben …“ fragt vorher nach einer Bestätigung.</li><li>Unter „Duplikate“ startet „Duplikate suchen“ die dreistufige Prüfung, Fortschritt und Abbruch laufen über die Fußleiste. Die Gruppen zeigen Original, Pfade, Datum und die einsparbare Menge, vorausgewählt sind nur die überzähligen Kopien, Hardlinks bleiben außen vor. „Ordner-Duplikate suchen“ prüft danach ganze Ordner und verschiebt einen ausgewählten Ordner komplett in die Quarantäne. „Bilder vergleichen“ und „Dokumente vergleichen“ zeigen ähnliche Dateien als Vorschläge.</li><li>Unter „Sortieren“ werden Vorlage, Zielordner und Kategorien gewählt. „Vorschau erstellen“ zeigt jeden Zielordner mit Beispielen, Anzahl und Größe sowie wie viele Dateien in Projekt- oder Junk-Ordnern bewusst liegen bleiben. Die Kästchen wählen die Zielordner aus, „Sortierung ausführen“ fragt vorher nach.</li><li>Unter „Software“ baut „Inventar aufbauen“ die Produkt- und Versionsliste auf, APP-Bündel werden über ihre Info.plist erkannt. „Bibliotheken (DLL) anzeigen“ blendet reine Bibliotheksprodukte ein oder aus. „Details“ zeigt die Versionen eines Produkts mit Beispielpfaden, der Filter blendet Produkte mit nur einer Version aus. „Pakete ermitteln“ listet Installer mit Begleitdateien, „Projekte ermitteln“ Projektordner mit Art, Version, Framework und Artefakt-Hinweis, „Archive prüfen“ Archive mit Installer-Zählung.</li><li>Unter „KI“ prüft „Verbindung prüfen“ den lokalen Ollama-Dienst. Das Fragefeld beantwortet Software-, Datei-, Größen-, Alters-, Duplikat- und Bereinigungsfragen, „Als Suche übernehmen“ setzt den Begriff in den Index. Die semantische Suche ordnet Dateien nach Bedeutung, ohne etwas zu verändern.</li><li>Im Journal steht jeder Stapel mit Datum, Quelle, Anzahl, Größe und Zustand. „Details“ klappt die Einträge auf, „Auswahl zurückholen“ holt nur die markierten Dateien zurück, „Rückgängig“ den ganzen Stapel. Belegte Zielpfade werden übersprungen und im Ergebnis genannt. „Abgelaufene löschen“ erscheint, sobald Stapel die Aufbewahrungsfrist überschritten haben, und löscht sie nach einer Sammelbestätigung endgültig. Dafür und für „Endgültig löschen“ ist die Stufe „Bereinigen“ nötig.</li><li>In den Einstellungen zeigt die Karte „Datenhaltung“ Datenbank, Regeldatei und Einstellungsdatei an und bietet „Datenordner öffnen“, „Regeldatei öffnen“ und „Index leeren“. „Index leeren“ entfernt alle Datenquellen aus der lokalen Datenbank, ohne das NAS zu berühren.</li></ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Mögliche Werte">System, Hell, Dunkel</td><td data-label="Standard">System</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Mögliche Werte">8 Auswahlfarben oder eigene Farbe</td><td data-label="Standard"><code>#00BEFF</code></td></tr><tr><td data-label="Einstellung">Aufbewahrung</td><td data-label="Mögliche Werte">7, 30 oder 90 Tage</td><td data-label="Standard">30 Tage</td></tr><tr><td data-label="Einstellung">Versteckte Dateien im Index anzeigen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr></tbody></table></div>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>Appearance</code></td><td data-label="Standard"><code>System</code></td><td data-label="Bedeutung">Erscheinungsbild: <code>System</code>, <code>Hell</code>, <code>Dunkel</code></td></tr><tr><td data-label="Schlüssel"><code>Accent</code></td><td data-label="Standard"><code>00BEFF</code></td><td data-label="Bedeutung">Akzentfarbe als sechsstelliger Hex-Wert</td></tr><tr><td data-label="Schlüssel"><code>LastInventory</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">Zuletzt importierte Inventardatei</td></tr><tr><td data-label="Schlüssel"><code>LastRoot</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">Zuletzt gescannter Ordner</td></tr><tr><td data-label="Schlüssel"><code>DatabasePath</code></td><td data-label="Standard"><code>leer (Standardpfad)</code></td><td data-label="Bedeutung">Abweichender Pfad für <code>catalog.db</code></td></tr><tr><td data-label="Schlüssel"><code>RulesPath</code></td><td data-label="Standard"><code>leer (Standardpfad)</code></td><td data-label="Bedeutung">Abweichender Pfad für <code>rules.json</code></td></tr><tr><td data-label="Schlüssel"><code>WindowWidth</code></td><td data-label="Standard"><code>1240</code></td><td data-label="Bedeutung">Fensterbreite in Punkten</td></tr><tr><td data-label="Schlüssel"><code>WindowHeight</code></td><td data-label="Standard"><code>820</code></td><td data-label="Bedeutung">Fensterhöhe in Punkten</td></tr><tr><td data-label="Schlüssel"><code>ShowHidden</code></td><td data-label="Standard"><code>0</code></td><td data-label="Bedeutung">Versteckte Dateien im Index anzeigen (<code>0</code>/<code>1</code>)</td></tr><tr><td data-label="Schlüssel"><code>RetentionDays</code></td><td data-label="Standard"><code>30</code></td><td data-label="Bedeutung">Aufbewahrungsfrist der Quarantäne in Tagen</td></tr><tr><td data-label="Schlüssel"><code>SortTarget</code></td><td data-label="Standard"><code>Ablage</code></td><td data-label="Bedeutung">Zielordner für die Sortierung innerhalb der Datenquelle</td></tr><tr><td data-label="Schlüssel"><code>SortTemplate</code></td><td data-label="Standard"><code>category</code></td><td data-label="Bedeutung">Kennung der Sortiervorlage (<code>category</code>, <code>year</code>, <code>year-month</code>, <code>extension</code>, <code>letter</code>, <code>software</code>, <code>custom</code>)</td></tr><tr><td data-label="Schlüssel"><code>SortLayout</code></td><td data-label="Standard"><code>{Kategorie}/{Datei}</code></td><td data-label="Bedeutung">Eigene Struktur bei <code>SortTemplate=custom</code>, Platzhalter wie <code>{Kategorie}/{Jahr}/{Datei}</code></td></tr><tr><td data-label="Schlüssel"><code>Mode</code></td><td data-label="Standard"><code>Analyse</code></td><td data-label="Bedeutung">Berechtigungsstufe: <code>Analyse</code>, <code>Sortieren</code>, <code>Bereinigen</code></td></tr><tr><td data-label="Schlüssel"><code>OllamaUrl</code></td><td data-label="Standard"><code>http://127.0.0.1:11434</code></td><td data-label="Bedeutung">Adresse des lokalen Ollama-Dienstes</td></tr><tr><td data-label="Schlüssel"><code>ChatModel</code></td><td data-label="Standard"><code>llama3.2:3b</code></td><td data-label="Bedeutung">Modell für freie Fragen und die Klassifizierung</td></tr><tr><td data-label="Schlüssel"><code>EmbeddingModel</code></td><td data-label="Standard"><code>nomic-embed-text</code></td><td data-label="Bedeutung">Modell für die semantische Suche</td></tr></tbody></table></div>
+<p>Speicherort:</p>
+<ul><li>Windows: <code>%APPDATA%\SmartFileOrganizer\settings.ini</code></li><li>macOS: <code>~/Library/Application Support/SmartFileOrganizer/settings.ini</code></li></ul>
+<p>Fehlende Schlüssel werden beim Start automatisch ergänzt. Bestehende Werte und Kommentare bleiben erhalten. Die Datenbank liegt im selben Ordner, die Regeln unter <code>rules/rules.json</code>, Berichte unter <code>exports/</code>.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64).</li><li>Windows 10 x64 oder neuer.</li><li>.NET 8 Runtime auf dem Zielrechner.</li><li>Schreibrechte im Benutzerprofil für Einstellungen, Datenbank und Berichte.</li><li>Für den NAS-Zugriff: gemountetes Volume (macOS) beziehungsweise Netzlaufwerk oder UNC-Pfad (Windows). Die App nutzt den normalen Dateizugriff des Systems.</li><li>Für die optionale lokale KI: ein erreichbarer Ollama-Dienst unter der eingestellten Adresse.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Netzwerk-Volumes</td><td data-label="Kennung"><code>NSNetworkVolumesUsageDescription</code></td><td data-label="Wird benötigt für">Ausgewählten Ordner auf einem gemounteten NAS lesen</td><td data-label="Ohne Freigabe">Der NAS-Ordner lässt sich nicht auswählen oder nicht vollständig lesen</td></tr></tbody></table></div>
+<h3 id="windows">Windows</h3>
+<p>Keine besonderen Berechtigungen nötig. Der Zugriff auf Netzlaufwerke und UNC-Pfade erfolgt mit den Anmeldedaten des angemeldeten Benutzers.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>C# mit .NET 8 und Avalonia 12, eine Codebasis für macOS und Windows.</li><li>SQLite im WAL-Modus mit Tabellen für Quellen, Einträge, Scan-Fehler, Hashes, Stapel, Journal und Metadaten. Verschobene Einträge bleiben erhalten, damit die Rückholung den Index ohne neuen Scan wiederherstellt.</li><li>Duplikate und Ordnervergleiche arbeiten mit Größe, Teilhash, SHA-256 im Streaming und dHash für Bilder. Der Hash-Cache hängt an Wurzel und relativem Pfad und wandert beim Sortieren mit.</li><li>Scans schreiben Checkpoints in derselben Transaktion wie die Einträge und aktualisieren erneute Läufe nur bei Abweichungen. Software-Metadaten kommen aus eigenen PE- und MSI-Lesern, Archive liest SharpCompress ohne Entpacken, MIME-Regeln prüfen die ersten 32 Bytes.</li><li>Die optionale KI nutzt Ollama über <code>/api/tags</code>, <code>/api/chat</code> und <code>/api/embed</code> mit Rückfall auf <code>/api/embeddings</code>; Embeddings liegen als 32-Bit-Vektoren in der Datenbank. Schreibende Aktionen sperren über <code>.sfo-lock</code> mit zwölfstündigem Verfall.</li></ul>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<p>Eine Regel im Regelwerk:</p>
+<pre><code>{
+  "id": "build-folders",
+  "title": "Build-Ausgaben (obj, bin)",
+  "enabled": true,
+  "match": "name",
+  "patterns": [ "obj", "bin" ],
+  "targets": "dirs",
+  "risk": "caution",
+  "note": "Kompilierte Ausgaben. Aus dem Quellcode jederzeit neu erzeugbar."
+}</code></pre>
+<p>Ein Bericht als CSV beginnt so:</p>
+<pre><code>Gruppe;Risiko;Typ;Groesse;Pfad
+Build-Ausgaben (obj, bin);Vorsicht;Ordner;1,2 GB;Projekte/Beispiel/obj</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Die Quarantäne liegt unter <code>&lt;Datenquelle&gt;/.sfo-quarantine/&lt;Stapel&gt;/</code> und wird bei neuen Scans übersprungen.</li><li>Vor dem ersten Aufräumen sollte eine Sicherung oder ein NAS-Snapshot existieren. Die Rückholung schützt vor Fehlgriffen, nicht vor einem defekten Datenträger.</li><li>Die Datenbank ist lokal. Auf mehreren Rechnern entstehen getrennte Kataloge, die <code>.sfo-lock</code> verhindert gleichzeitige Schreibaktionen. Vor dem gewaltsamen Entfernen einer Sperre prüfen, ob der genannte Rechner noch arbeitet.</li><li>Symlinks werden weder gescannt noch gehasht. Hardlinks lassen sich über SMB nicht zuverlässig erkennen und zählen daher als normale Kopien.</li><li>Ein Abbruch der Quarantäne stoppt vor dem nächsten Eintrag, der Stapel bleibt als „Teilweise“ im Journal und lässt sich vollständig zurückholen. Wird die App mitten in einem Stapel beendet, ordnet sie den Stapel beim nächsten Start ein.</li><li>Das Software-Inventar liest PE-Dateien und MSI-Pakete. Dateien ohne Versionsblock erscheinen unter „Ohne Produktangabe“.</li></ul>
+    <p class="back"><a href="../../sfo/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

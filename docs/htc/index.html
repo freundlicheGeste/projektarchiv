@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heat Cost · Das Archiv</title>
+<meta name="description" content="HeatCost berechnet die Heizkosten aus Gaszählerständen.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/htc/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Heat Cost</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 38</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/htc.png?v=537285c9" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Heat Cost</h1>
+        <p class="chapter-sub">Version 0.5.7 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>HeatCost berechnet die Heizkosten aus Gaszählerständen. Sie nutzt die Preisbestandteile der eigenen Gasabrechnung und führt einen speicherbaren Verlauf aller Messungen. Aus zwei Zählerständen ermittelt sie den Verbrauch in Kubikmeter und Kilowattstunden und zeigt die variablen Heizkosten sofort an, netto, brutto und aufgeschlüsselt nach Arbeitspreis, Energiesteuer, CO₂-Abgabe und Gasspeicherumlage. Die Zählerstände lassen sich in m³ oder kWh eingeben, bei kWh-Eingabe wird der m³-Wert über den Umrechnungsfaktor bestimmt. Alle Preise sind in den Einstellungen anpassbar, und die App weist zusätzlich den verbrauchsunabhängigen Grundpreis aus.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Berechnen</strong> – Zählerstand vorher und nachher eingeben, auch mit Komma als Dezimaltrennzeichen. Die Kosten für diesen Verbrauch erscheinen sofort.</li><li><strong>Ergebnis</strong> – Kosten brutto als Großanzeige, dazu Verbrauch in m³ und kWh mit dem einstellbaren Umrechnungsfaktor sowie Preis pro kWh, pro m³ brutto und pro m³ netto.</li><li><strong>Preisaufschlüsselung</strong> – jede Position (Arbeitspreis, Energiesteuer, CO₂-Abgabe, Gasspeicherumlage) mit Cent je kWh netto und Anteil an den Gesamtkosten, dazu Summe netto, Umsatzsteuer und Gesamt brutto.</li><li><strong>Grundpreis</strong> – der Fixpreis wird jährlich angegeben wie in der Rechnung und für Jahr (netto und brutto), Monat und Tag angezeigt. Er fließt nicht in die Verbrauchskosten ein.</li><li><strong>Preisblatt laden</strong> – übernimmt Preise einer anderen Periode aus einer Markdown-Datei. Erkannt werden die Tabelle mit Preisstufen (Arbeitspreis netto in ct/kWh, Grundpreis netto in EUR/Jahr) sowie Energiesteuer, CO₂-Abgabe, Gasspeicherumlage und Umsatzsteuer aus den Hinweisen. Die gefundenen Preisstufen erscheinen in den Einstellungen und werden per Klick übernommen. Weil der Arbeitspreis des Blatts bereits alle Abgaben enthält, zieht die App die erkannten Abgaben ab.</li><li><strong>Verlauf</strong> – „Eintrag speichern“ legt den berechneten Verbrauch mit Datum, Zählerständen, kWh und Kosten ab. Danach wird der vorherige Zählerstand automatisch auf den zuletzt gemessenen Stand gesetzt, sodass sich Messungen leicht aneinanderreihen lassen. „Verlauf löschen“ entfernt alle Einträge nach einer Rückfrage. Die Fußleiste zeigt Anzahl, Gesamtverbrauch und Gesamtkosten.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.5.7</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.5.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.5.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../htc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../htc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../htc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../gnm/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Gnome Defense</span></a><a class="pager-next" href="../hcc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Hillclimb Challenge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

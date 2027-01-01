@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lic Kit · Das Archiv</title>
+<meta name="description" content="LicKit ist eine wiederverwendbare Lizenzprüfung für Apps, die signierte Lizenzdateien und online aktivierte Geräte nutzen.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/lkt/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Lic Kit</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 101</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span><span class="badge badge-language">Rust</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/lkt.png?v=02382b10" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Lic Kit</h1>
+        <p class="chapter-sub">Version 0.0.1 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>LicKit ist eine wiederverwendbare Lizenzprüfung für Apps, die signierte Lizenzdateien und online aktivierte Geräte nutzen. Es gibt zwei Fassungen mit identischem Verhalten. Beide prüfen Signaturen, Produkt, Gerätebindung, maximale Gerätezahl, Major-Version und Ablaufdatum vollständig offline und liefern Käufername und E-Mail als Wasserzeichen zurück. Eine der Fassungen enthält zusätzlich einen HTTP-Client für Aktivierung und Deaktivierung.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Offline-Lizenz</strong> – prüft eine gerätegebundene Lizenz. Die <code>deviceId</code> muss zur Geräte-ID passen. Lizenzen mit <code>deviceId: "*"</code> werden abgelehnt und verlangen eine Online-Aktivierung.</li><li><strong>Aktivierte Lizenz</strong> – prüft Lizenz und Aktivierungstoken. Token und Lizenz müssen dieselbe Lizenz-ID, dasselbe Produkt und dieselbe Geräte-ID tragen.</li><li><strong>Grenzen</strong> – <code>maxMajorVersion</code> begrenzt die App-Major-Version, <code>expiresAt</code> (Format <code>yyyy-MM-dd</code>, UTC) beendet die Gültigkeit, <code>maxDevices</code> wird mitgeliefert.</li><li><strong>Wasserzeichen</strong> – liefert <code>Name &lt;E-Mail&gt;</code> aus der signierten Lizenz.</li><li><strong>Geräte-ID</strong> – ermittelt die Geräte-ID des Rechners (macOS <code>IOPlatformUUID</code>, Windows <code>MachineGuid</code>, Linux <code>/etc/machine-id</code>).</li><li><strong>Aktivierungs-API</strong> – die .NET-Fassung ruft für die Online-Aktivierung und -Deaktivierung die Endpunkte <code>/v1/activate</code> und <code>/v1/deactivate</code> am Lizenzserver auf. Die Rust-Fassung enthält keinen HTTP-Client, die App sendet die Anfrage selbst.</li><li><strong>Fehlercodes</strong> – beide Fassungen melden dieselben Fehlercodes:</li><li><code>InvalidFormat</code> – Dokument ist kein JSON oder unvollständig.</li><li><code>InvalidSignature</code> – Signatur ist falsch oder die Nutzlast wurde verändert.</li><li><code>UnsupportedVersion</code> – Lizenzversion wird nicht unterstützt.</li><li><code>WrongProduct</code> – Lizenz gehört zu einer anderen App.</li><li><code>WrongDevice</code> – Gerätebindung passt nicht.</li><li><code>VersionNotCovered</code> – App-Major-Version ist größer als <code>maxMajorVersion</code>.</li><li><code>Expired</code> – Ablaufdatum ist überschritten.</li><li><code>InvalidExpiry</code> – Ablaufdatum hat ein ungültiges Format.</li><li><code>ActivationRequired</code> – Lizenz mit <code>deviceId: "*"</code> liegt ohne Aktivierungstoken vor.</li><li><code>InvalidActivation</code> – Aktivierungstoken passt nicht zur Lizenz.</li><li><code>MissingPublicKey</code> – öffentlicher Schlüssel fehlt oder ist ungültig.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.1</span><span class="date">25.12.2026</span><span class="change">Erstversion: Lizenz- und Aktivierungstoken-Prüfung für .NET 8 und Rust</span></li></ol><p class="more"><a href="../lkt/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../lkt/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../lkt/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../lgn/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Lic Gen</span></a><a class="pager-next" href="../lsv/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Lic Server</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

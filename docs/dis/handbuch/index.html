@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Driver Info System – Handbuch · Das Archiv</title>
+<meta name="description" content="Driver Info System: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/dis/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../dis/index.html">Driver Info System</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Driver Info System</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#beispiel-dateistruktur">Beispiel-Dateistruktur</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 96</p>
+      <h1>Driver Info System</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ul><li><strong>RB + Steuerkreuz hoch</strong> – Oberfläche öffnen oder schließen (Tastatur: Q + ↑).</li><li><strong>RB + A</strong> – Fahrzeug aufschließen, abschließen oder hacken; offene Fahrzeuge werden übernommen und abgeschlossen (Tastatur: Q + Umschalt).</li><li><strong>RB + Steuerkreuz rechts</strong> – Komfortbeleuchtung einschalten; auf Cabrios halten für die Komfortsteuerung (Tastatur: Q + →).</li><li><strong>Handbremse + B</strong> – Schnellentriegelung bei niedriger Geschwindigkeit (Tastatur: Leertaste + X).</li><li><strong>Steuerkreuz</strong> – in der Oberfläche navigieren, <strong>A</strong> bestätigt (Tastatur: Enter), <strong>B</strong> geht eine Ebene zurück (Tastatur: Backspace/Esc). Links/rechts ändert Auswahlwerte (Tastatur: Pfeil links/rechts).</li><li><strong>F9</strong> – Marker-Editor öffnen oder schließen und speichern.</li><li><strong>F15 / F16 / F17</strong> – Tank-Test, Zustand-Test, Motor ein/aus.</li></ul>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Sprache</td><td data-label="Mögliche Werte"><code>Deutsch</code>, <code>English</code></td><td data-label="Standard"><code>Deutsch</code></td></tr><tr><td data-label="Einstellung">Zeitformat</td><td data-label="Mögliche Werte"><code>12 Stunden</code>, <code>24 Stunden</code></td><td data-label="Standard"><code>24 Stunden</code></td></tr><tr><td data-label="Einstellung">Zeitquelle</td><td data-label="Mögliche Werte"><code>Spiel</code>, <code>System</code></td><td data-label="Standard"><code>Spiel</code></td></tr><tr><td data-label="Einstellung">Einheiten</td><td data-label="Mögliche Werte"><code>Metrisch</code>, <code>Imperial</code></td><td data-label="Standard"><code>Metrisch</code></td></tr><tr><td data-label="Einstellung">Animationen</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Bildschirmposition</td><td data-label="Mögliche Werte"><code>Oben</code>, <code>Unten</code></td><td data-label="Standard"><code>Oben</code></td></tr><tr><td data-label="Einstellung">Farbwahl</td><td data-label="Mögliche Werte"><code>Farbschemata aus themes/</code></td><td data-label="Standard"><code>Yellow</code></td></tr><tr><td data-label="Einstellung">Overlay</td><td data-label="Mögliche Werte"><code>PNG-Dateien aus overlays/</code></td><td data-label="Standard"><code>vic_overlay.png</code></td></tr><tr><td data-label="Einstellung">Theme-Overlay</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Automatische Verriegelung</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Verriegelung ab Geschwindigkeit</td><td data-label="Mögliche Werte"><code>10</code>, <code>15</code>, <code>20</code>, <code>25</code>, <code>30</code></td><td data-label="Standard"><code>20</code></td></tr><tr><td data-label="Einstellung">Weggeh-Alarm</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Weggeh-Abstand</td><td data-label="Mögliche Werte"><code>2</code>, <code>3</code>, <code>4</code>, <code>5</code>, <code>6</code></td><td data-label="Standard"><code>4</code></td></tr><tr><td data-label="Einstellung">Auto-Entriegeln</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Blinkbestätigung</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Signalton</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Türmarkierungen</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Markierungen nachts dimmen</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Tür-offen-Warnung</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Parksensoren</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Abstandssensor</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Tempomat</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Airbags</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Start-Stop-Automatik</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Komfortbeleuchtung</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Dauer der Komfortbeleuchtung</td><td data-label="Mögliche Werte"><code>5</code>, <code>10</code>, <code>15</code>, <code>20</code>, <code>25</code></td><td data-label="Standard"><code>10</code></td></tr><tr><td data-label="Einstellung">Lichter beim Aufschließen</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Lichtsensor</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Blinker</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Ambientebeleuchtung</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Einschaltzeit</td><td data-label="Mögliche Werte"><code>5</code>, <code>10</code>, <code>15</code>, <code>20</code>, <code>30</code></td><td data-label="Standard"><code>10</code></td></tr><tr><td data-label="Einstellung">Farbe</td><td data-label="Mögliche Werte"><code>Rot bis Magenta</code></td><td data-label="Standard"><code>Magenta</code></td></tr><tr><td data-label="Einstellung">Maximale Helligkeit</td><td data-label="Mögliche Werte"><code>10</code>, <code>25</code>, <code>50</code>, <code>75</code>, <code>100</code></td><td data-label="Standard"><code>100</code></td></tr><tr><td data-label="Einstellung">Überblenden</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>aus</code></td></tr><tr><td data-label="Einstellung">Überblendzeit</td><td data-label="Mögliche Werte"><code>5</code>, <code>10</code>, <code>15</code>, <code>20</code>, <code>30</code></td><td data-label="Standard"><code>10</code></td></tr><tr><td data-label="Einstellung">Fahrzeuge sammeln</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Dienstmodus (je Dienst)</td><td data-label="Mögliche Werte"><code>Nächste</code>, <code>Alle</code></td><td data-label="Standard"><code>Nächste</code></td></tr><tr><td data-label="Einstellung">Lokale Brücke</td><td data-label="Mögliche Werte"><code>ein</code>, <code>aus</code></td><td data-label="Standard"><code>ein</code></td></tr><tr><td data-label="Einstellung">Port der lokalen Brücke</td><td data-label="Mögliche Werte"><code>1024 bis 65535</code></td><td data-label="Standard"><code>8977</code></td></tr><tr><td data-label="Einstellung">Token der lokalen Brücke</td><td data-label="Mögliche Werte"><code>freier Text</code></td><td data-label="Standard"><code>leer</code></td></tr></tbody></table></div>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Beim ersten Start legt der Mod im Datenordner <code>DriverInfoSystem</code> neben der ASI die Datei <code>DriverInfoSystem.ini</code> an. Fehlende Schlüssel werden bei späteren Starts ergänzt; eigene Kommentare bleiben erhalten. Wahrheitswerte dürfen als <code>true</code>/<code>false</code>, <code>1</code>/<code>0</code>, <code>ja</code>/<code>nein</code>, <code>an</code>/<code>aus</code>, <code>on</code>/<code>off</code> oder <code>yes</code>/<code>no</code> geschrieben werden. Fehlt ein Schlüssel oder ist er leer, gilt der Standardwert.</p>
+<p>Die Sektionen heißen <code>[SYSTEM]</code>, <code>[SETTINGS]</code>, <code>[FUEL]</code>, <code>[DOORS]</code>, <code>[ALARM]</code>, <code>[GMHL]</code>, <code>[AMBILIGHTS]</code>, <code>[PARKING]</code>, <code>[SAFETY]</code> und <code>[EXCLUDED VEHICLES …]</code> für nicht zu verfolgende Kennzeichen. Zusätzliche Schlüssel wie <code>SPAWN DISTANCE</code>, <code>WASH COOLDOWN</code>, <code>FUEL MULTIPLIER</code>, <code>PARKING RANGE</code> und <code>PARKING CONTINUOUS DISTANCE</code> steuern Funktionen ohne eigenen Schalter.</p>
+<p>Farbschemata liegen als JSON-Datei unter <code>DriverInfoSystem/themes/</code>. Der Dateiname ist die Kennung in <code>COLOUR THEME</code> (<code>Yellow.json</code> → <code>Yellow</code>). Eigene Schemata lassen sich als zusätzliche JSON-Datei anlegen und über „Themes neu laden“ im Steuerungsmenü einlesen.</p>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>GTA VI auf dem PC.</li><li>ViceHook in einer Version mit Overlay-Zeichnung, Tastatur-/Controller-Eingabe, <code>worldGetAll</code>, <code>spawnVehicle</code>, Audio und Kartenmarkern.</li><li>Die mitgelieferten Daten unter <code>DriverInfoSystem/</code> (Themes, Overlays, Sounds, <code>locations.txt</code>).</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Der Mod liest und schreibt nur Dateien im eigenen Ordner <code>DriverInfoSystem</code> und öffnet optional einen lokalen HTTP-Server ausschließlich an <code>127.0.0.1</code>.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Ziel: Windows-x64-DLL (<code>DriverInfoSystem.asi</code>), gebaut mit MinGW-w64 als C++17, statisch gegen die MinGW-Laufzeitbibliotheken gelinkt.</li><li>ViceHook-Schnittstelle: Die Exporte von <code>ViceHook.dll</code> (<code>scriptRegister</code>, <code>nativeInit</code>, <code>nativePush64</code>, <code>nativeCall</code>, <code>nativeExists</code>, Overlay-Zeichnung, Eingabe, Audio, <code>spawnVehicle</code>, <code>worldGetAll</code>, Kartenmarker) werden zur Laufzeit per <code>GetProcAddress</code> aufgelöst. Die Native-Wrapper stammen aus dem ViceHook-SDK (GTA-VI-NativeDB, CC BY 4.0).</li><li>Fahrzeugprofile liegen als XML unter <code>DriverInfoSystem/vehicles/&lt;Profil-ID&gt;.xml</code>, eigene Standorte in <code>DriverInfoSystem/locations.xml</code>. Fehlende Ordner legt der Mod beim Start an.</li><li>Die lokale Brücke nutzt Winsock auf <code>127.0.0.1</code>. HTTP-Anfragen werden in einem eigenen Thread bearbeitet, Befehle in eine Warteschlange gelegt und im Script-Tick ausgeführt, damit Spielzugriffe ausschließlich im Script-Thread laufen.</li><li>Standortdaten: 34 Dienste in Leonida (18 Tankstellen, 11 Reparatur-Services, 4 Werkstätten, 1 Waschanlage). Positionen aus „GTA VI Landmarks Data“ (CC BY 4.0, gtadb.org und Mitwirkende), bezogen über die Standortliste von Kerosene (MIT).</li><li>Fahrzeugnamen und -kategorien: 327 GTA-VI-Modelle aus der Fahrzeugliste von Kerosene (MIT).</li><li>Die Oberfläche wird über die ViceHook-Overlay-Aufrufe gezeichnet (Rechtecke, Linien, Polygone, Texte, Texturen). Die Hintergrundgrafik stammt aus <code>overlays/</code> und fällt auf <code>vic_overlay.png</code> beziehungsweise eine einfarbige Fläche zurück.</li></ul>
+<h2 id="beispiel-dateistruktur">Beispiel-Dateistruktur</h2>
+<pre><code>&lt;Mods-Ordner&gt;/
+├── DriverInfoSystem.asi
+└── DriverInfoSystem/
+    ├── DriverInfoSystem.ini
+    ├── DriverInfoSystem.log
+    ├── locations.txt
+    ├── locations.xml
+    ├── overlays/
+    │   └── vic_overlay.png
+    ├── themes/
+    │   ├── Yellow.json
+    │   └── &lt;eigenes Theme&gt;.json
+    ├── sounds/
+    │   ├── car_lock.wav
+    │   ├── car_unlock.wav
+    │   └── …
+    └── vehicles/
+        └── &lt;Profil-ID&gt;.xml</code></pre>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Beim ersten Start werden Standardwerte in die INI geschrieben. Fehlende Schlüssel ergänzt der Mod auch in einer vorhandenen Datei.</li><li>Wo der Spiel-Build keine passende Native bereitstellt, arbeitet der Mod mit eigenen Daten: Kennzeichen werden als <code>DIS0001</code> und folgende vergeben, Lackierung und Aufsätze werden nicht ausgelesen, die Komfortsteuerung des Dachs löst die Komfortbeleuchtung aus, und die Ambientebeleuchtung schaltet die Innenraumbeleuchtung sowie einen farbigen Rahmen.</li><li>Nach einem Spiel-Update muss ViceHook zur neuen Spielversion passen.</li><li>Die lokale Brücke ist standardmäßig aktiv, lauscht nur auf <code>127.0.0.1</code> und lässt sich über <code>API ENABLED</code> abschalten oder mit <code>API TOKEN</code> sichern.</li></ul>
+    <p class="back"><a href="../../dis/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

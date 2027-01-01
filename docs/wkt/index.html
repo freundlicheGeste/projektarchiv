@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workout Timer · Das Archiv</title>
+<meta name="description" content="WorkoutTimer ist ein Trainings-Timer für Android, der vollständig vom Sperrbildschirm aus bedient wird.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/wkt/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Workout Timer</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 43</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/wkt.png?v=c749f0e1" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Workout Timer</h1>
+        <p class="chapter-sub">Version 0.7.4 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>WorkoutTimer ist ein Trainings-Timer für Android, der vollständig vom Sperrbildschirm aus bedient wird. Ein Tipp startet den Timer, ein weiterer stoppt ihn, ohne dass das Gerät entsperrt werden muss. Die Benachrichtigung zeigt den Countdown live und bietet neben „Stopp“ auch „Pause“ und „Weiter“, sodass ein Lauf an genau dieser Stelle einfriert und später fortgesetzt wird. Die Dauer ist zwischen 5 und 600 Sekunden frei wählbar, alternativ läuft ein Intervallplan aus Übung und Pause, etwa Tabata mit 20 s Übung, 10 s Pause und 8 Runden, von selbst durch alle Runden. Tick, Sprachansage und Signalton sind optional, der Rundenzähler ist überall sichtbar, und eine Schnelleinstellungs-Kachel startet oder stoppt den Timer ebenfalls vom Sperrbildschirm aus.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ein Tipp pro Schritt</strong> – der Timer liegt als dauerhafte Benachrichtigung auf dem Sperrbildschirm. Ein Tipp auf „30 s starten“ startet, ein Tipp auf „Stopp“ beendet, das Gerät bleibt gesperrt.</li><li><strong>Countdown in der Benachrichtigung</strong> – während der Timer läuft, zeigt die Benachrichtigung den Countdown live vom System gerendert an.</li><li><strong>Pause vom Sperrbildschirm</strong> – die Benachrichtigung bietet während eines Laufs neben „Stopp“ auch „Pause“. Der Countdown friert exakt an dieser Stelle ein, „Weiter“ setzt ihn fort. In der App erscheint dafür unter dem Stopp-Knopf ein zusätzlicher Knopf an derselben Stelle.</li><li><strong>Rundenzähler</strong> – Benachrichtigung, App, Kachel und Ablauf-Schirm zeigen die aktuelle Runde („Runde 3“). Die Zählung beginnt bei 1, sobald aus dem Ruhezustand gestartet wird, „Nochmal“ und der Automatikbetrieb zählen weiter.</li><li><strong>Tick</strong> – optional tickt es in den letzten drei Sekunden jeder Runde leise. Zusätzlich ist ein kurzer Tick bei jedem vollen 10-Sekunden-Schritt möglich, die letzten vier Sekunden bleiben frei.</li><li><strong>Sprachansage</strong> – optional sagt die App zu Beginn jeder Runde die Rundennummer auf Deutsch an („Runde 3“), inklusive Übungsname, wenn einer eingetragen ist („Runde 3, Ausfallschritte“). Die Ansage läuft über den Wecker-Stream und ist damit auch bei „Nicht stören“ hörbar. Stopp und Pause brechen sie ab. Im Intervallplan sagt sie beim Wechsel in die Pause zusätzlich „Pause, &lt;Sekunden&gt;“ an.</li><li><strong>Übungsname</strong> – ein optionaler Name für die Übung erscheint als Titel in der Benachrichtigung und wird in der Ansage mitgesprochen.</li><li><strong>Darstellung</strong> – die App folgt dem Systemdesign oder lässt sich fest auf Hell oder Dunkel stellen. Die Akzentfarbe ist frei wählbar als eine von acht Vorgaben oder als eigene Hex-Farbe. Sie färbt Hauptknopf, Fortschrittsring, Schalter, Regler, Textfelder und den Ablauf-Schirm, die Schriftfarbe darauf wird automatisch passend gewählt.</li><li><strong>Launcher-Kurzbefehle</strong> – langes Drücken auf das App-Symbol bietet Start, Pause/Weiter und Stopp. Die Aktion läuft sofort, ohne dass die App geöffnet wird.</li><li><strong>Intervallplan</strong> – statt einer einzelnen Dauer lässt sich ein Plan aus Übung und Pause verwenden, etwa Tabata oder 30/15 s über 5 Runden. Der Plan läuft nach dem Start von selbst durch alle Intervalle. Am Ende jeder Übung ertönt das Signal, danach folgt die Pause bzw. die nächste Übung bis zur letzten Runde. Danach erscheint der Ablauf-Schirm („Plan geschafft“) mit Zusammenfassung. Die Pause lässt sich auf „ohne Pause“ stellen. Der Abschnitt „Dauer“ wird durch den Plan ersetzt, die Werte sind während eines Laufs gesperrt.</li><li><strong>Ablauf-Alarm über den Sperrbildschirm</strong> – ist die Zeit um, erscheint ein Vollbild-Schirm über dem Sperrbildschirm mit zwei großen Schaltflächen. „Stopp“ quittiert den Alarm und der Timer ist sofort wieder startbereit, „Nochmal &lt;Dauer&gt;“ startet direkt die nächste Runde. Dazu ertönt ein Signalton und das Gerät vibriert, beides ist in den Einstellungen abschaltbar.</li><li><strong>Schnelleinstellungs-Kachel</strong> – optional lässt sich die Kachel „Timer“ in die Schnelleinstellungen legen. Ein Tipp startet, stoppt oder setzt den Timer fort, die Kachel zeigt die Restsekunden bzw. den Planfortschritt, auch vom Sperrbildschirm aus.</li><li><strong>Automatikbetrieb</strong> – optional läuft der Timer in Runden weiter. Am Ende jeder Runde ertönt das gewählte Signal mit kurzer Vibration, die nächste Runde startet sofort von selbst. Der Stopp-Schirm erscheint nicht, die Benachrichtigung zeigt „Automatik läuft“ mit laufendem Countdown, gestoppt wird mit „Stopp“.</li><li><strong>Signale</strong> – für Ablauf und Automatik lässt sich der Ton einzeln wählen: kurzer Doppelton, kurzer Einzelton, Wecker-Ton des Systems oder Benachrichtigungston des Systems. Beim Auswählen wird der Ton kurz als Vorschau abgespielt. Beide Töne haben eine eigene Lautstärke und werden von der App selbst abgespielt, deshalb laufen sie auch bei aktivem „Nicht stören“.</li><li><strong>Dauer frei wählbar</strong> – Vorgaben 30/60/90/120/180 Sekunden, bis zu fünf eigene Vorgaben und Feineinstellung in 5-Sekunden-Schritten von 5 bis 600 Sekunden. Läuft der Timer, sind die Dauer-Knöpfe gesperrt. Die gewählte Dauer gilt für App, Benachrichtigung, Kachel und Alarm.</li><li><strong>Zustand bleibt erhalten</strong> – läuft der Timer, während die App geschlossen wird, läuft er weiter. Beim nächsten Öffnen zeigt die App den aktuellen Stand. Nach einem Gerätestart oder einer App-Aktualisierung wird aufgeräumt und der Timer ist wieder startbereit.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.7.4</span><span class="date">31.12.2026</span><span class="change">Android: Intervallplan ohne Pause läuft korrekt als reine Übungsrunden ohne eingeschobene 5-Sekunden-Pausen, Gesamtzeit und Ansagen stimmen; Alarm-Benachrichtigung wird beim erneuten Öffnen oder nach App-Update nicht noch einmal zugestellt</span></li><li><span class="version">0.7.3</span><span class="date">31.12.2026</span><span class="change">Android: Wiederholen nach dem Ende startet wieder bei Runde 1, verpasster Weckerschirm wird beim Öffnen der App nachgeholt, Kurzbefehl-Aktivität ist nicht mehr für fremde Apps erreichbar, laufender Timer übersteht ein App-Update, Sprachausgabe wird nach Ende freigegeben, Timer-Anzeige aktualisiert nur noch Uhrzeit und Fortschritt</span></li><li><span class="version">0.7.2</span><span class="date">30.12.2026</span><span class="change">Android: Ziel-API 36 (Android 16); Inhalte passen sich an Status- und Navigationsleiste an</span></li></ol><p class="more"><a href="../wkt/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../wkt/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../wkt/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../whz/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Whack Zone</span></a><a class="pager-next" href="../knf/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Wuerfelspiel</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

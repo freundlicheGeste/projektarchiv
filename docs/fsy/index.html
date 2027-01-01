@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Sync · Das Archiv</title>
+<meta name="description" content="FolderSync gleicht zwei Ordner miteinander ab: Quelle und Ziel werden einmal als Ordnerpaar festgelegt, danach genügt ein Klick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fsy/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Folder Sync</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 89</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">Rust</span><span class="badge badge-language">TypeScript</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/fsy.png?v=16aa8ea9" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Folder Sync</h1>
+        <p class="chapter-sub">Version 0.8.6 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>FolderSync gleicht zwei Ordner miteinander ab: Quelle und Ziel werden einmal als Ordnerpaar festgelegt, danach genügt ein Klick. Die App kopiert nur neue und geänderte Dateien, überspringt unveränderte und zeigt mit „Nur prüfen“ vorab alle geplanten Aktionen. Im Spiegelmodus entfernt sie überzählige Dateien nicht, sondern legt sie in einer Versionsablage ab, aus der sie sich zurückholen lassen. Vor dem Start prüft sie Pfade, Schreibrechte und freien Speicher, verhindert Doppelläufe und protokolliert jeden Lauf. Ordnerpaare lassen sich als JSON sichern und wieder einlesen, und ein Stream-Deck-Plugin sowie die Kommandozeile starten Abgleiche ohne Fenster.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ordnerpaare</strong> – Quelle und Ziel werden einmal als Paar festgelegt; je Paar werden Name, Quelle, Ziel, ignorierte Ordner und Dateien, Spiegelmodus, Versionsablage, Obergrenze für überzählige Dateien und die Sicherung ersetzter Fassungen gespeichert.</li><li><strong>Karten</strong> – je Paar eine Karte mit Pfaden, Zustand und allen Aktionen. Zwei Karten stehen ab Standardbreite nebeneinander, darunter nutzt eine Karte die volle Breite.</li><li><strong>Startpaar</strong> – beim ersten Start entsteht ein Paar <code>Schreibtisch</code> mit Quelle Schreibtisch und Ziel Downloads als Beispiel.</li><li><strong>Nur Änderungen</strong> – kopiert nur neue und geänderte Dateien und überspringt unveränderte. Verglichen werden Größe und Änderungszeit mit zwei Sekunden Toleranz für Netzlaufwerke; auf Dateisystemen ohne Unterscheidung von Groß-/Kleinschreibung oder Zeichenkodierung werden Namen zusammengefasst, echte Konflikte gemeldet.</li><li><strong>Paralleles Kopieren</strong> – ein bis acht gleichzeitige Vorgänge für das Lesen von Quelle und Ziel und das Kopieren.</li><li><strong>Nur prüfen</strong> – zeigt vorab jede geplante Aktion mit Pfad und Größe und legt den Zielordner nicht an.</li><li><strong>Spiegelmodus mit Versionsablage</strong> – überzählige Dateien im Ziel wandern in die Versionsablage und bleiben zurückholbar. Ersetzte Fassungen können auf Wunsch vor dem Überschreiben zusätzlich dort landen. Die Ablage ist je Paar einstellbar; ohne Eintrag liegt sie als <code>.FolderSync-versions</code> im Ziel.</li><li><strong>Zurückholen und Aufbewahrung</strong> – ein Knopf holt den neuesten Stapel zurück; belegte Ziele bleiben stehen und werden gemeldet. Stapel, die älter als die eingestellte Frist sind, werden nach jedem Lauf entfernt; 0 hebt die Begrenzung auf.</li><li><strong>Löschbremse und leere Quelle</strong> – je Paar lässt sich eine Obergrenze für überzählige Dateien eintragen; liegt das Ziel darüber, bricht der Lauf vor dem Kopieren oder Verschieben ab. Im Spiegelmodus bricht der Lauf ab, wenn die Quelle leer oder nicht vollständig lesbar ist.</li><li><strong>Bestätigung vor dem Verschieben</strong> – gibt es im Spiegelmodus überzählige Dateien, fragt die App nach; danach wird derselbe Plan ausgeführt.</li><li><strong>Sichere Kopie</strong> – jede Datei wird zuerst als Teildatei geschrieben und dann umbenannt, ein Abbruch hinterlässt keine halbe Zieldatei. Rechte und Änderungszeit der Quelle bleiben erhalten.</li><li><strong>Fremde Systemordner</strong> – Papierkorb- und Vorschauordner von NAS-Systemen sowie die eigene Versionsablage werden weder kopiert noch im Ziel angefasst.</li><li><strong>Fehlerausgabe</strong> – Fehler werden nach Ursache gruppiert, mit Anzahl und bis zu drei Beispielpfaden. Die Karte zeigt übernommene und verworfene Dateien und Bytes; das Protokoll führt jede betroffene Datei.</li><li><strong>Vorabprüfung</strong> – Quelle erreichbar, Ziel beschreibbar, Quelle und Ziel nicht identisch oder ineinanderliegend, Versionsablage außerhalb der Quelle und ausreichend freier Speicher. Fenster und Kommandozeile prüfen gleich.</li><li><strong>Sperre und Einzelstart</strong> – ein zweiter Lauf desselben Paares wird verhindert; verwaiste Sperren werden erkannt. Die App startet nur einmal und holt ein laufendes Fenster nach vorn.</li><li><strong>Import und Export</strong> – Ordnerpaare lassen sich einzeln oder gesammelt als JSON sichern und wieder einlesen; Kennungen werden dabei eindeutig gemacht.</li><li><strong>Protokoll</strong> – jeder Lauf schreibt eine eigene Logdatei; je Ordnerpaar bleiben 5 bis 200 Läufe erhalten.</li><li><strong>Kommandozeile</strong> – <code>FolderSyncCLI</code> prüft, startet und verwaltet Ordnerpaare, gibt Status und JSON aus und holt Stapel zurück.</li><li><strong>Stream Deck</strong> – vier Aktionen: Ordnerpaar abgleichen (langer Druck prüft nur), Nur prüfen mit Zahlen, Ordnerpaar-Status und Ordnerpaare verwalten. Die Tasten zeigen Name, Zustand und Laufzeit.</li><li><strong>Zeitplan</strong> – je Paar <code>Aus</code>, <code>Intervall</code> oder <code>Ordner beobachten</code>, optional nur bei geänderter Quelle. Dazu Zeitfenster, Wochentage und Ruhephase; nach Fehlern wartet die App 1, 5, 15 und danach 60 Minuten, verpasste Läufe holt sie beim Start nach. Zeitpläne laufen im Hintergrund, solange das Fenster geöffnet ist.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.8.6</span><span class="date">28.12.2026</span><span class="change">Dialogtexte (Titel und Meldung) zentriert dargestellt</span></li><li><span class="version">0.8.5</span><span class="date">13.12.2026</span><span class="change">Quelle und Ziel werden parallel eingelesen: Der Regler „Gleichzeitige Dateien“ gilt jetzt auch für den Scan (jede Ordnerebene mit so vielen Threads); auf der SMB-Freigabe mit 9.500 Dateien sinkt die Prüfzeit von 57 s auf 30 s bei 4 Threads bzw. 25 s bei 8</span></li><li><span class="version">0.8.4</span><span class="date">13.12.2026</span><span class="change">Spiegelmodus plant nur noch einmal: Die Bestätigung für überzählige Dateien kommt mitten im Lauf, danach wird mit demselben Plan sofort kopiert. Vorher wurde vor dem Dialog und nach der Bestätigung je ein vollständiger Abgleich gerechnet – bei großen Zielen bedeutete das zwei Scans hintereinander. Abbrechen im Dialog oder in der Fußleiste beendet den Lauf, ohne etwas zu verschieben</span></li></ol><p class="more"><a href="../fsy/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../fsy/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../fsy/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../fls/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Folder Lister</span></a><a class="pager-next" href="../fnp/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Funkpost</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

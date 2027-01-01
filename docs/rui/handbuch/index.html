@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rust UI Reference – Handbuch · Das Archiv</title>
+<meta name="description" content="Rust UI Reference: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/rui/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../rui/index.html">Rust UI Reference</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Rust UI Reference</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 80</p>
+      <h1>Rust UI Reference</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Bedienung</th></tr></thead><tbody><tr><td data-label="Aktion">Reiter wechseln</td><td data-label="Bedienung">Segment „App“ oder „Einstellungen“ in der Kopfzeile</td></tr><tr><td data-label="Aktion">Ordner wählen</td><td data-label="Bedienung">Schaltfläche <code>Ordner wählen</code> oder in der Werkzeugkachel</td></tr><tr><td data-label="Aktion">Demo starten</td><td data-label="Bedienung">Schaltfläche <code>Demo starten</code>, Menü <code>Demo starten</code> oder ⌘D</td></tr><tr><td data-label="Aktion">Demo abbrechen</td><td data-label="Bedienung">Schaltfläche <code>Abbrechen</code> in der Hauptzeile oder Fußleiste</td></tr><tr><td data-label="Aktion">Fortschritt setzen</td><td data-label="Bedienung">Wert von 0 bis 100 eintragen oder <code>Laufen lassen</code></td></tr><tr><td data-label="Aktion">Vorgabe wählen</td><td data-label="Bedienung">Dropdown mit Maus oder Pfeiltasten, Return übernimmt die Auswahl</td></tr><tr><td data-label="Aktion">Dialog anzeigen</td><td data-label="Bedienung">Schaltflächen <code>Hinweis</code>, <code>Fehler</code>, <code>Bestätigung</code> oder <code>Über</code></td></tr><tr><td data-label="Aktion">Dialog schließen</td><td data-label="Bedienung">Hinweis und Fehler nur per Schaltfläche, Bestätigung mit <code>Verwerfen</code> oder Return beziehungsweise <code>Abbrechen</code> oder Esc, Über mit <code>Schließen</code> oder Esc</td></tr><tr><td data-label="Aktion">Fenstergröße setzen</td><td data-label="Bedienung">Werte eintragen und Return drücken oder <code>Setzen</code>, eine Vorgabe füllt die Felder</td></tr><tr><td data-label="Aktion">Werkzeug prüfen</td><td data-label="Bedienung"><code>Erneut prüfen</code>, gefundene Pfade erscheinen als Platzhalter</td></tr><tr><td data-label="Aktion">Protokoll leeren</td><td data-label="Bedienung"><code>Leeren</code> in der Protokollkarte</td></tr><tr><td data-label="Aktion">Beenden</td><td data-label="Bedienung">⌘Q oder <code>Beenden</code> im App-Menü</td></tr></tbody></table></div>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Mögliche Werte">System, Hell, Dunkel</td><td data-label="Standard">System</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Mögliche Werte">8 Auswahlfarben oder eigene Farbe</td><td data-label="Standard"><code>#00BEFF</code></td></tr><tr><td data-label="Einstellung">Demo beim Start automatisch ausführen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Fensterbreite</td><td data-label="Mögliche Werte">550 pt bis Bildschirmbreite</td><td data-label="Standard">1080 pt</td></tr><tr><td data-label="Einstellung">Fensterhöhe</td><td data-label="Mögliche Werte">560 pt bis Bildschirmhöhe</td><td data-label="Standard">740 pt</td></tr><tr><td data-label="Einstellung">Fenster-Vorgabe</td><td data-label="Mögliche Werte">Desktop, Minimal, Standard</td><td data-label="Standard">Standard</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64) oder Intel (x86_64).</li><li>Windows 10 x64 oder neuer.</li><li>Rust über <code>rustup</code> mit den Zielen <code>aarch64-apple-darwin</code>, <code>x86_64-apple-darwin</code> und <code>x86_64-pc-windows-gnu</code>.</li><li>Xcode Command Line Tools für <code>lipo</code>, <code>sips</code>, <code>iconutil</code> und <code>codesign</code>.</li><li>mingw-w64 für die Windows-Ausgabe.</li><li>Python 3 mit Pillow für die Erzeugung der Windows-ICO aus der Icon-Quelle.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig. Ordner werden ausschließlich über den System-Dateidialog ausgewählt. Die App liest und schreibt nur die selbst gewählten Ordner und ihren Einstellungsordner.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Rust 2021 mit <code>eframe</code>/<code>egui</code> 0.29, <code>rfd</code> für Dateidialoge, <code>serde_json</code> für Einstellungen, <code>chrono</code> für Zeitstempel und <code>image</code> für das Fenstersymbol.</li><li>Die Schriftarten sind fest eingebettet.</li><li>Alle Controls sind selbst gezeichnet. Es gibt keine nativen Schalter, Auswahlfelder, Regler oder Fortschrittsbalken.</li><li>Der Demo-Lauf arbeitet in einem eigenen Thread, meldet Fortschritt über einen Kanal und wird über ein atomares Abbruchsignal beendet.</li><li>Unter macOS stellen kleine Brücken die native Fensterleiste samt Titelleiste, den System-Farbwähler und das reduzierte App-Menü bereit. Alles andere ist plattformunabhängig.</li><li>Die Windows-Ausgabe erhält beim Bau Icon und Versionsinformationen.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Das UI-Kit wird unverändert übernommen. Angepasst werden nur App-Name, Texte und die Fachlogik.</li><li>Neue Farben werden zentral in der Farbpalette ergänzt, nicht als fester Wert in einer Ansicht.</li><li>Dropdown-Listen werden in einer eigenen Ebene gezeichnet und liegen dadurch automatisch über den folgenden Karten.</li></ul>
+    <p class="back"><a href="../../rui/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

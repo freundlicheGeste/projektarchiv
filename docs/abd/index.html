@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Buddies · Das Archiv</title>
+<meta name="description" content="AppBuddies sammelt alle selbst erstellten Apps mit dem gemeinsamen Paketpräfix de.freundlichegeste.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/abd/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>App Buddies</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 116</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/abd.png?v=156c10bc" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>App Buddies</h1>
+        <p class="chapter-sub">Version 0.1.3 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>AppBuddies sammelt alle selbst erstellten Apps mit dem gemeinsamen Paketpräfix <code>de.freundlichegeste.</code> an einem Ort. Statt jede App einzeln auf dem Startbildschirm zu platzieren, erscheinen alle installierten eigenen Apps automatisch als Kachelraster in einer Übersicht. Jede Kachel zeigt Icon, Name, Version und ein Debug- oder Release-Badge. Neu hinzugekommene Apps erhalten ein Neu-Badge, werden mit einer Konfetti-Animation begrüßt und verlieren das Badge beim ersten Öffnen. Suche, Filter, Sortierung, ein Info-Blatt mit Aktionen sowie spielerische Wackel- und Zufallsfunktionen runden die Übersicht ab.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Buddy-Übersicht</strong> – findet automatisch alle installierten Apps mit dem Präfix <code>de.freundlichegeste.</code> und aktualisiert die Liste bei Installation, Update und Deinstallation.</li><li><strong>Debug/Release-Badge</strong> – kennzeichnet jede Kachel als Debug (orange) oder Release (grün), erkannt über das Debug-Flag der installierten App.</li><li><strong>Neu-Erkennung</strong> – markiert Apps, die neu dazugekommen sind, mit einem Neu-Badge. Ein neuer Buddy wird mit Konfetti und Begrüßungsmeldung empfangen. Enthält der Schwung eine Release-App, ist das Konfetti golden und kommt als Doppel-Salve, sonst ist es bunt.</li><li><strong>Frisch gebaut</strong> – merkt sich die zuletzt gesehene Version jeder App. Nach einem Update zeigt die Kachel einen Frisch-Badge und den Versionssprung wie <code>v1.2.3→v1.2.4</code>, das Info-Blatt zeigt ihn in der Zeile „Frisch gebaut“.</li><li><strong>Einflug-Animation</strong> – die Kacheln fliegen beim ersten Erscheinen gestaffelt mit einer federnden Bewegung an ihren Platz.</li><li><strong>Selbst-Eintrag</strong> – die App selbst erscheint in der Übersicht mit der Kennzeichnung „Das bin ich“.</li><li><strong>Info-Blatt</strong> – langes Drücken auf eine Kachel öffnet Details zu Version, Build, Installations- und Aktualisierungsdatum, Ziel-SDK, APK-Größe und APK-Pfad. Von dort aus lassen sich die App öffnen, die System-App-Info aufrufen, die APK teilen oder deinstallieren. Die eigene App lässt sich von dort nicht deinstallieren.</li><li><strong>Suche, Filter und Sortierung</strong> – Suchfeld für Name oder Paketname, Filter für Alle, Debug und Release sowie Sortierung nach A–Z, Neueste oder Debug zuerst.</li><li><strong>Kopfbereich</strong> – zeigt die Anzahl der Buddies und der Debug-Apps. Antippen lässt alle Kacheln kurz wackeln, fünf schnelle Berührungen starten eine Party mit tanzenden Kacheln und Konfetti-Sturm.</li><li><strong>Schütteln</strong> – Schütteln des Geräts würfelt die Kacheln kurz durcheinander und räumt sie anschließend wieder an ihren Platz.</li><li><strong>Überrasch mich</strong> – wählt nach einer kurzen Hervorhebungsrunde eine zufällige App aus und startet sie.</li><li><strong>Design</strong> – Material-You-Farben ab Android 12, helles und dunkles Erscheinungsbild nach Systemeinstellung, haptisches Feedback.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.3</span><span class="date">31.12.2026</span><span class="change">Kacheln sind während der Zufallsauswahl nicht mehr klickbar, damit kein doppelter App-Start durch Tipp und Roll-Ergebnis entsteht</span></li><li><span class="version">0.1.2</span><span class="date">31.12.2026</span><span class="change">Icon-Cache threadsicher gemacht und parallele Aktualisierungen zusammengeführt; Schüttel-Einflug-Animation ohne Seiteneffekt in der Komposition, Animations-Merkliste wird aufgeräumt</span></li><li><span class="version">0.1.1</span><span class="date">30.12.2026</span><span class="change">Konfetti und Begrüßung nur für neue Buddies, frisch gebaute Apps zeigen nur Badge und Versionssprung</span></li></ol><p class="more"><a href="../abd/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../abd/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../abd/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../adb/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">ADB Devices</span></a><a class="pager-next" href="../apm/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">App Manager</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

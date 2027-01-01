@@ -1,0 +1,39 @@
+{
+  "title": "Das Archiv",
+  "subtitle": "Projekte und ihre Entwicklung",
+  "author": "freundlicheGeste",
+  "description": "Ein Archiv der eigenen Softwareprojekte: was sie tun, wie sie entstanden sind und was sich über die Versionen verändert hat.",
+  "base_url": "https://freundlichegeste.github.io/projektarchiv",
+  "exclude": [],
+  "media": false,
+  "platforms": {
+    "mac": ["macOS"],
+    "android": ["Android"],
+    "win": ["Windows"],
+    "con": ["macOS", "Windows"],
+    "gui": ["macOS", "Windows"],
+    "rst": ["macOS", "Windows"],
+    "web": ["Web"],
+    "usr": ["Web"],
+    "worker": ["Web"],
+    "sdp": ["macOS", "Windows"],
+    "tpp": ["macOS", "Windows"],
+    "shvdn": ["Windows"],
+    "net": ["macOS", "Windows"]
+  },
+  "languages": {
+    "mac": ["Swift"],
+    "android": ["Kotlin"],
+    "win": ["C#"],
+    "con": ["C#"],
+    "gui": ["C#"],
+    "rst": ["Rust"],
+    "sdp": ["TypeScript"],
+    "tpp": ["TypeScript"],
+    "web": ["HTML/CSS/JS"],
+    "usr": ["JavaScript"],
+    "worker": ["JavaScript"],
+    "shvdn": ["C#"],
+    "net": ["C#"]
+  }
+}

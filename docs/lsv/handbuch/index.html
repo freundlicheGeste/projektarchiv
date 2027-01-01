@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lic Server – Handbuch · Das Archiv</title>
+<meta name="description" content="Lic Server: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/lsv/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../lsv/index.html">Lic Server</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Lic Server</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#ausgabe-beispiel">Ausgabe-Beispiel</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 102</p>
+      <h1>Lic Server</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<ol><li>Ein Spender unterstützt per PayPal oder Patreon und öffnet <code>/anfordern</code> auf dem Server.</li><li>Das Formular speichert Name, E-Mail, Spendenart, Nachweis (PayPal-Transaktionsnummer oder Patreon-Name), gewünschte Gerätezahl und eine optionale Nachricht als offene Anfrage in D1.</li><li>Der Anbieter öffnet <code>/admin</code>, gibt den Admin-Token ein, prüft die Spende und klickt „Lizenz ausstellen“ (Gerätezahl anpassbar). Die <code>.lic</code>-Datei wird heruntergeladen und per E-Mail an den Spender geschickt.</li><li>Der Spender lädt die Lizenzdatei in der App und aktiviert sie online. Einen Gerätewechsel erledigt er danach über die App oder <code>/manage</code>.</li></ol>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>Kostenloses Cloudflare-Konto</li><li>Node.js für <code>npx wrangler</code></li><li>D1-Datenbank <code>licserver-db</code></li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Signatur</strong> – Lizenzdateien und Token werden mit ECDSA P-256 und SHA-256 signiert. Die Schlüssel liegen als Worker-Secret vor.</li><li><strong>Konfiguration</strong> – <code>ADMIN_TOKEN</code>, <code>LICENSE_PRIVATE_KEY_B64</code>, <code>LICENSE_PUBLIC_KEY_B64</code> und <code>PRODUCT_ID</code> werden als Worker-Secrets hinterlegt.</li><li><strong>Datenhaltung</strong> – D1 speichert Lizenzen, aktivierte Geräte und Spendenanfragen. Die Migrationen legen die Tabellen für Lizenzen, Geräte und Anfragen an.</li><li><strong>Endpunkte</strong>:</li><li><code>GET /v1/health</code> – Erreichbarkeitsprüfung</li><li><code>POST /v1/activate</code> – Lizenz und Geräte-ID aktivieren, Token und Prüfnachweis holen</li><li><code>GET /</code> oder <code>GET /manage</code> – Webseite zur Geräteverwaltung mit der Lizenzdatei</li><li><code>POST /v1/deactivate</code> – Gerät mit Lizenzdatei freigeben</li><li><code>POST /v1/license/info</code> – Lizenzdaten, Geräteliste und signierten Prüfnachweis abfragen, optional mit <code>deviceId</code> für <code>active</code></li><li><code>GET /anfordern</code> – Spendenformular für Kunden</li><li><code>POST /v1/requests</code> – Spendenanfrage speichern (öffentlich)</li><li><code>GET /admin</code> – Admin-Seite für Anfragen und Lizenzausstellung</li><li><code>GET /v1/admin/requests</code> – Anfragen auflisten (Admin)</li><li><code>POST /v1/admin/requests/:id/issue</code> – Lizenz aus Anfrage ausstellen (Admin)</li><li><code>POST /v1/admin/requests/:id/reject</code> – Anfrage ablehnen (Admin)</li><li><code>GET /v1/admin/licenses</code> – alle Lizenzen mit Gerätezahl (Admin)</li><li><code>POST /v1/admin/licenses/issue</code> – neue Lizenz ausstellen (Admin)</li><li><code>GET /v1/admin/licenses/:id</code> – Lizenz und Geräteliste (Admin)</li><li><code>PATCH /v1/admin/licenses/:id</code> – <code>maxDevices</code>, <code>maxMajorVersion</code>, <code>expiresAt</code> oder <code>revoked</code> ändern (Admin)</li><li><code>DELETE /v1/admin/licenses/:id/devices/:deviceId</code> – Gerät entfernen (Admin)</li></ul>
+<h2 id="ausgabe-beispiel">Ausgabe-Beispiel</h2>
+<p>Anfrage an <code>POST /v1/activate</code>:</p>
+<pre><code>{
+  "license": { "payload": "…", "signature": "…" },
+  "deviceId": "…",
+  "deviceName": "…",
+  "appVersion": "…"
+}</code></pre>
+<p>Antwort bei Erfolg (<code>200</code>):</p>
+<pre><code>{
+  "ok": true,
+  "licenseId": "…",
+  "product": "…",
+  "deviceId": "…",
+  "maxDevices": 5,
+  "activeDevices": 1,
+  "remainingDevices": 4,
+  "activation": { "payload": "…", "signature": "…" },
+  "proof": { "payload": "…", "signature": "…" }
+}</code></pre>
+<p>Fehlercodes: <code>invalid_signature</code>, <code>license_expired</code>, <code>license_revoked</code>, <code>version_not_covered</code>, <code>wrong_device</code>, <code>device_limit</code>, <code>missing_device_id</code>, <code>invalid_license</code>.</p>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li><strong>Datenhaltung</strong> – In D1 werden Lizenz-ID, Produkt, Käufername, E-Mail, Grenzen sowie Geräte-ID, Gerätename, App-Version und Zeitstempel gespeichert. Spendenanfragen enthalten Name, E-Mail, Spendenart, Nachweis, gewünschte Gerätezahl und eine optionale Nachricht. Geräte-ID und Gerätename sind personenbezogene Daten und gehören in eine Datenschutzerklärung.</li><li><strong>Schlüssel</strong> – der private Schlüssel liegt nur als Worker-Secret und gehört nie in eine App oder ins Repository.</li><li><strong>Grenzen</strong> – wer die App patcht, kann die lokale Prüfung umgehen. Der Server erschwert Weitergabe und ermöglicht Widerruf, ist aber kein absoluter Schutz. Aktivierungstoken sollten in der App regelmäßig gegen den Server geprüft werden, wenn Widerruf wirken soll.</li><li><strong>Öffentliches Formular</strong> – <code>/v1/requests</code> ist ohne Anmeldung erreichbar. Das Formular weist ausdrücklich darauf hin, keine Zahlungsdaten wie Kartennummern oder Zugangsdaten einzutragen.</li></ul>
+    <p class="back"><a href="../../lsv/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

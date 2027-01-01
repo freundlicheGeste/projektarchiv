@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freundlichegeste.github.io/projektarchiv/sitemap.xml

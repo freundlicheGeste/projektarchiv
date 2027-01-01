@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Inspector · Das Archiv</title>
+<meta name="description" content="VideoInspector ist eine Konsolen-App, die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vin/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Video Inspector</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 28</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/vin.png?v=b1d52e1e" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Video Inspector</h1>
+        <p class="chapter-sub">Version 0.3.2 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>VideoInspector ist eine Konsolen-App, die eine Filmbibliothek nach Videos durchsucht und alle Dateien auflistet, deren Auflösung nicht 1080p entspricht. Zusätzlich prüft sie die Videotitel gegen die <code>movie.nfo</code> und kann sie auf Wunsch korrigieren. Die App wandert rekursiv durch einen Filmordner und liest von jeder Videodatei die native Auflösung, den Videotrack-Titel und die tatsächliche Dateidauer über <code>mediainfo</code> aus. Berichte schreibt sie als Textdateien mit Zeitstempel in den App-Ordner. Als 1080p gelten auch beschnittene Rips (zum Beispiel 1920 × 800 bei 2,35:1) und Videos mit 1080 Pixeln Höhe (zum Beispiel 1792 × 1080), 4K/UHD, 720p, DVD-Qualitäten und sehr niedrige Auflösungen fallen heraus.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Auflösungs-Scan</strong> – läuft bei jedem Start mit und prüft den Filmordner rekursiv nach Videodateien mit konfigurierbaren Endungen. Die Auflösung wird parallel über <code>mediainfo</code> ermittelt, mit Fortschrittsanzeige.</li><li><strong>Auflösungsklassen</strong> – Einstufung in 4K/UHD, über 1080p, 1080p, 720p/sonstiges HD, 576p/DVD, niedrig und unbekannt. Der Bericht <code>&lt;ts&gt;_Nicht1080p.txt</code> gruppiert die Treffer nach Filmordner, nicht auswertbare Dateien werden gesondert ausgewiesen.</li><li><strong>Titelprüfung</strong> – läuft bei jedem Start mit und prüft jeden MKV-Videotrack-Titel gegen den Soll-Titel aus der <code>movie.nfo</code> und die tatsächliche Dateidauer. Das Sollmuster lautet <code>&lt;dt. Filmname&gt; (&lt;Jahr&gt;) &lt;engl. Filmname&gt; [&lt;x&gt;mins / hh:mm:ss][tmdbid:&lt;id&gt;]</code>.</li><li><strong>Soll-Titel</strong> – der englische bzw. Originaltitel entfällt, wenn er vom deutschen nicht abweicht. Minuten und Uhrzeit stammen aus der Videodauer der Datei, nicht aus der <code>&lt;runtime&gt;</code>-Angabe der NFO, sodass auch Extended- und Theatrical-Fassungen stimmen. Datenquellen sind <code>title</code>, <code>originaltitle</code>, <code>year</code> und <code>tmdbid</code> aus <code>movie.nfo</code>. Fehlt ein Bestandteil, wird die Datei mit Begründung als Fehler ausgewiesen.</li><li><strong>Nicht unterstützte Dateien</strong> – MP4-Dateien haben keinen Videotrack-Titel und erscheinen als „nicht unterstützt“. Der Bericht <code>&lt;ts&gt;_Videotitel.txt</code> enthält die Abschnitte Abweichungen, Nicht auswertbar und Nicht unterstützt.</li><li><strong>Titel korrigieren</strong> – <code>--fix-titles</code> setzt abweichende Videotitel mit <code>mkvpropedit</code> aus MKVToolNix ins Video. Geändert wird nur der Name des Videotracks im MKV-Header, kein Remux, Audio- und Untertitelspuren bleiben unangetastet. Vor der Änderung erscheint eine Vorschau der ersten zehn Korrekturen mit Gesamtanzahl und Rückfrage.</li><li><strong>Titel-Backup und Verifikation</strong> – nach Bestätigung entsteht <code>&lt;ts&gt;_TitelBackup.txt</code> mit Pfad und altem Titel, danach läuft <code>mkvpropedit</code> mit Fortschrittsanzeige. Anschließend folgen eine Verifikation und der Bericht <code>&lt;ts&gt;_Titelkorrektur.txt</code> mit Alt, Neu und Ergebnis je Datei. Ohne <code>--fix-titles</code> wird nichts geschrieben.</li><li><strong>Titelliste</strong> – <code>--title-list</code> schreibt eine alphabetisch sortierte Liste aller Videotitel, eine Zeile je MKV-Datei, ohne Kopfzeile, als UTF-8 ohne BOM. Die Sortierung folgt der deutschen Reihenfolge, Umlaute werden in der Normalform NFC abgelegt. Die Datei wird bei jedem Aufruf komplett neu geschrieben und enthält keinen Zeitstempel. Kombiniert mit <code>-x</code> werden zuerst die Titel korrigiert und danach die Liste geschrieben.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.2</span><span class="date">09.10.2026</span><span class="change">Fehlerbehebung – die nach outputs/ kopierte macOS-Binary wurde beim Start von macOS 26 gekillt (ungültige Seiten-Signatur nach dem Kopieren); build-app.sh signiert sie nach dem Kopieren jetzt neu</span></li><li><span class="version">0.3.1</span><span class="date">09.10.2026</span><span class="change">Startparameter als Kommentarblock oben in der VideoInspector.ini – wird bei bestehenden INI-Dateien beim Start automatisch nachgetragen</span></li><li><span class="version">0.3.0</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), Meldung mit Ordnerliste wenn die Freigabe eingehängt ist aber der Ordner fehlt, Fortschritt beim Warten, neuer INI-Schlüssel AutoMount, fehlende INI-Schlüssel werden nachgetragen</span></li></ol><p class="more"><a href="../vin/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../vin/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vin/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../vts/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Vic Theme Studio</span></a><a class="pager-next" href="../vqc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Video Quality Check</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

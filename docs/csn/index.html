@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cluck Snack · Das Archiv</title>
+<meta name="description" content="CluckSnack ist ein Arcade-Spiel für Android im Querformat, in dem die verfressene Henne Hilde vom Heuboden fallendes Futter auffängt.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/csn/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Cluck Snack</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 119</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/csn.png?v=17c993c2" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Cluck Snack</h1>
+        <p class="chapter-sub">Version 0.2.0 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>CluckSnack ist ein Arcade-Spiel für Android im Querformat, in dem die verfressene Henne Hilde vom Heuboden fallendes Futter auffängt. Sie läuft am unteren Bildrand nach links und rechts, sammelt Mais, Würmer, Erdbeeren und Goldkorn und weicht Eimern, Stiefeln und Gießkannen aus. Nach acht Snacks ist Hilde kugelrund und legt ein Bonus-Ei, das alle Hindernisse vom Hof fegt. Ab der Etappe Abendbrot wechseln kurze Hof-Events den Rhythmus, besondere Leistungen füllen Hildes Eierregal über der Stalltür, und mit verdienten Körnern lassen sich Hüte kaufen. Eine lokale Rekordtafel mit drei Initialen hält die besten Runden fest, und das Spiel läuft vollständig offline, ohne Werbung und ohne Käufe.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Hilde bewegen</strong> – Ein Finger auf dem Spielfeld zieht Hilde nach links und rechts. Sie folgt der Bewegung des Fingers, ohne dass er sie verdecken muss. Am unteren Spielfeldrand begrenzen feste Ränder den Weg.</li><li><strong>Snacks</strong> – Mais bringt 10 Punkte, ein Wurm 20, eine Erdbeere 30 und das seltene Goldkorn 100 Punkte. Jeder gefangene Snack zählt für das Bäuchlein und bringt ein Korn für die Garderobe.</li><li><strong>Unrat</strong> – Eimer, Stiefel und Gießkannen kosten ein Herz und reißen die Serie. Ab der dritten Etappe „Mittag“ fallen sie zwischen das Futter. Wer sie verfehlt, verliert nichts.</li><li><strong>Serie</strong> – Jeder gefangene Snack erhöht die Serie. Alle fünf Fänge steigt der Multiplikator bis auf das Fünffache. Ein Treffer oder ein verpasster Snack setzt die Serie zurück.</li><li><strong>Kugelrund</strong> – Nach acht Snacks wird Hilde kugelrund und legt ein Bonus-Ei. Es bringt 100 Punkte mal Multiplikator, fegt alle fallenden Unrate vom Hof und schützt Hilde kurz. Während des Eierlegens ruht das Spielfeld einen Moment.</li><li><strong>Etappen</strong> – Die Runde steigert sich über fünf benannte Etappen: Frühstück, Zweites Frühstück, Mittag, Kaffeepause und Abendbrot. Mit jeder Etappe fallen die Sachen schneller und häufiger, der Unratanteil steigt und die letzte Etappe bleibt auf gleichbleibendem Tempo. In der oberen Anzeige steht die Etappe ganz links, die Punkte folgen in der Mitte, rechts stehen Serie und Multiplikator.</li><li><strong>Hof-Events</strong> – Ab „Abendbrot“ wechseln sich alle 24 Sekunden kurze Hof-Events ab, die jeweils 15 Sekunden dauern und mit einem Banner angekündigt werden. Beim <strong>Goldregen</strong> fällt deutlich mehr Goldkorn und kaum Unrat, beim <strong>Futterrausch</strong> regnet es nur Snacks in dichter Folge, und bei der <strong>Sturmwarnung</strong> fällt mehr Unrat, der weiterhin mit fairen Lücken geplant wird. Die Anzeige nennt das aktive Event und die verbleibenden Sekunden.</li><li><strong>Eierkorb und Regal</strong> – Für besondere Leistungen legt Hilde fünf Sammeleier dazu. Das <strong>Glücksei</strong> gibt es für einen neuen Rekord, das <strong>Serienei</strong> für eine Serie von mindestens 20 Snacks, die <strong>Sauberei</strong> für das Erreichen von Abendbrot ohne Treffer, das <strong>Goldnest</strong> für drei Goldkörner in einer Runde und das <strong>Riesenei</strong> für fünf Bonus-Eier in einer Runde. Gefundene Eier stehen im Regal über der Stalltür, der Eierkorb auf dem Hof zeigt alle fünf Eier mit ihrer Bedingung. Neue Eier werden in der Auswertung genannt.</li><li><strong>Herzen und Runde</strong> – Drei Herzen stehen zur Verfügung. Nach einem Treffer blinkt Hilde kurz unverwundbar, ein zweiter Treffer in dieser Zeit zählt nicht. Bei null Herzen endet die Runde, die Auswertung zeigt Punkte, Snacks, Eier, beste Serie und die gesammelten Körner.</li><li><strong>Faire Würfe</strong> – Der Spawnplaner achtet darauf, dass Unrat nicht direkt über Hilde, nicht gleichzeitig mit einem Snack an fast derselben Stelle und nicht zu dicht neben anderem Unrat erscheint. Snacks und Unrat werden so angekündigt, dass genug Zeit zum Ausweichen bleibt.</li><li><strong>Körner und Garderobe</strong> – Für jeden Snack gibt es ein Korn, für jedes Bonus-Ei fünf Körner. In der Garderobe kauft Hilde Strohhut, Schleife, Kochmütze, Krönchen oder Pilotenbrille und legt sie an. Die Hüte sind reine Kosmetik und im Spiel sowie auf dem Hof sichtbar.</li><li><strong>Rekordtafel</strong> – Die fünf besten Runden werden lokal mit drei Initialen, Snackanzahl, Punkten und Datum gespeichert. Wer sich qualifiziert, trägt die Initialen über Pfeiltasten ein. Ein neuer Rekord wird mit Konfetti gefeiert.</li><li><strong>Hof und Berta</strong> – Hintergrund ist ein sonniger Bauernhof mit Wolken, Windmühle, blühender Wiese und einem roten Stall. Ziege Berta schaut aus der Heubodenluke und wippt bei Etappen und besonderen Momenten.</li><li><strong>Ton und Vibration</strong> – Kurze Klänge begleiten Fangen, Treffer, Bonus-Ei, Etappen und Rekorde, dazu läuft eine rund halbe Minute lange Hofmelodie in Schleife. Ein kräftiger Vibrationsimpuls markiert Treffer, Goldkorn und das Bonus-Ei, ein leichter tickt beim Fangen.</li><li><strong>Anleitung</strong> – Der Bereich „SO GEHT'S“ erklärt Steuerung, Snacks, Unrat, Bonus-Ei, Serie und Körner.</li><li><strong>Pause</strong> – Die Pause hält das Spiel an und erlaubt Weiter, Neustart, Rückkehr zum Hof sowie das Umschalten von Ton, Vibration und Steuerung.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.2.0</span><span class="date">31.12.2026</span><span class="change">Hof-Events nach Abendbrot (Goldregen, Futterrausch, Sturmwarnung), Eierkorb mit fünf besonderen Eiern und Regal im Stall, optionale Steuerung über Bildschirmhälften</span></li><li><span class="version">0.1.0</span><span class="date">31.12.2026</span><span class="change">Hofmelodie auf 32 Sekunden erweitert, Anzeige mit Etappe links und Punkten in der Mitte, Fliegerbrille auf Augenhöhe, runderes Wurmgesicht</span></li><li><span class="version">0.0.1</span><span class="date">31.12.2026</span><span class="change">Erstversion: Arcade-Spiel mit Henne Hilde, fallenden Snacks und Unrat, Kugelrund-Ei, Etappen, Körnern, Garderobe, Rekordtafel mit Initialen, Ton und Vibration</span></li></ol><p class="more"><a href="../csn/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../csn/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../csn/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../pwd/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Chiffre</span></a><a class="pager-next" href="../clc/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Code Lab Care</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

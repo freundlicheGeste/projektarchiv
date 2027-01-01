@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jellyfin Library Updater – Handbuch · Das Archiv</title>
+<meta name="description" content="Jellyfin Library Updater: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/jlu/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../jlu/index.html">Jellyfin Library Updater</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Jellyfin Library Updater</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#konfiguration-ini">Konfiguration (INI)</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 17</p>
+      <h1>Jellyfin Library Updater</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Trockenlauf (Dry-Run)</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Sicherungskopie (Backup)</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Inkrementell</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Auto-Refresh</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Jahre korrigieren</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Datenbank-Abgleich</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Nur geänderte Objekte</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Schauspieler bereinigen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Protokolle aufbewahren</td><td data-label="Mögliche Werte">0 = alle, Android 0 bis 99, macOS 1 bis 50</td><td data-label="Standard">5</td></tr><tr><td data-label="Einstellung">Freigabe automatisch einhängen (macOS)</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Erscheinungsbild (macOS)</td><td data-label="Mögliche Werte">System, Hell, Dunkel</td><td data-label="Standard">System</td></tr><tr><td data-label="Einstellung">Akzentfarbe (macOS)</td><td data-label="Mögliche Werte">8 Auswahlfarben oder eigene Farbe</td><td data-label="Standard"><code>#00BEFF</code></td></tr><tr><td data-label="Einstellung">Fensterbreite (macOS)</td><td data-label="Mögliche Werte">805 pt bis Bildschirmbreite</td><td data-label="Standard">967 pt</td></tr><tr><td data-label="Einstellung">Fensterhöhe (macOS)</td><td data-label="Mögliche Werte">700 pt bis Bildschirmhöhe</td><td data-label="Standard">757 pt</td></tr><tr><td data-label="Einstellung">Fenster-Vorgabe (macOS)</td><td data-label="Mögliche Werte">Desktop, Minimal, Standard</td><td data-label="Standard">Standard</td></tr><tr><td data-label="Einstellung">Theme (Android)</td><td data-label="Mögliche Werte">Nord, Dunkel, Hell</td><td data-label="Standard">Nord</td></tr></tbody></table></div>
+<p>Verbindungsdaten werden pro Gerät eingetragen. Die Konsolen-App hält sie in der INI (siehe Abschnitt <code>Konfiguration (INI)</code>), die Android- und macOS-App in ihren Einstellungen. Serveradresse und Freigabe sind beim ersten Start vorbelegt und müssen durch die eigenen Angaben ersetzt werden.</p>
+<h2 id="konfiguration-ini">Konfiguration (INI)</h2>
+<p>Die Konsolen-App legt <code>JellyfinLibraryUpdater.ini</code> im App-Verzeichnis an. API-Key und Passwort speichert sie verschlüsselt. Fehlende Schlüssel ergänzt sie beim Start, vorhandene Kommentare bleiben erhalten.</p>
+<h3 id="abschnitt-jellyfin">Abschnitt [Jellyfin]</h3>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>Url</code></td><td data-label="Standard"><code>vorbelegt</code></td><td data-label="Bedeutung">Adresse des Jellyfin-Servers</td></tr><tr><td data-label="Schlüssel"><code>ApiKey</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">API-Schlüssel für den Datenbank-Abgleich, verschlüsselt gespeichert</td></tr><tr><td data-label="Schlüssel"><code>MediaRoot</code></td><td data-label="Standard"><code>/media</code></td><td data-label="Bedeutung">Basispfad der Mediathek im Jellyfin-Container</td></tr></tbody></table></div>
+<h3 id="abschnitt-smb">Abschnitt [SMB]</h3>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>Host</code></td><td data-label="Standard"><code>vorbelegt</code></td><td data-label="Bedeutung">Server der Freigabe</td></tr><tr><td data-label="Schlüssel"><code>Share</code></td><td data-label="Standard"><code>vorbelegt</code></td><td data-label="Bedeutung">Name der SMB-Freigabe</td></tr><tr><td data-label="Schlüssel"><code>Username</code></td><td data-label="Standard"><code>vorbelegt</code></td><td data-label="Bedeutung">Benutzername für die SMB-Anmeldung</td></tr><tr><td data-label="Schlüssel"><code>Password</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">Passwort, verschlüsselt gespeichert</td></tr><tr><td data-label="Schlüssel"><code>Domain</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">Domäne oder Arbeitsgruppe</td></tr><tr><td data-label="Schlüssel"><code>MediaPath</code></td><td data-label="Standard"><code>Filme</code></td><td data-label="Bedeutung">Pfad innerhalb der Freigabe</td></tr></tbody></table></div>
+<h3 id="abschnitt-options">Abschnitt [Options]</h3>
+<div class="table-wrap"><table><thead><tr><th>Schlüssel</th><th>Standard</th><th>Bedeutung</th></tr></thead><tbody><tr><td data-label="Schlüssel"><code>DryRun</code></td><td data-label="Standard"><code>false</code></td><td data-label="Bedeutung">nur simulieren, nichts schreiben</td></tr><tr><td data-label="Schlüssel"><code>Backup</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung"><code>movie.nfo.bak</code> vor jeder Änderung erstellen</td></tr><tr><td data-label="Schlüssel"><code>Incremental</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung">nur Dateien seit dem letzten Lauf verarbeiten</td></tr><tr><td data-label="Schlüssel"><code>AutoRefresh</code></td><td data-label="Standard"><code>true</code></td><td data-label="Bedeutung">nach dem Fix automatisch Jellyfin-Refresh auslösen</td></tr><tr><td data-label="Schlüssel"><code>FixYears</code></td><td data-label="Standard"><code>false</code></td><td data-label="Bedeutung">Jahr aus dem Ordnernamen korrigieren, abweichende Premiere-Daten entfernen</td></tr><tr><td data-label="Schlüssel"><code>DbSync</code></td><td data-label="Standard"><code>false</code></td><td data-label="Bedeutung">Jellyfin-Datenbank mit der NFO abgleichen</td></tr><tr><td data-label="Schlüssel"><code>RefreshChangedItems</code></td><td data-label="Standard"><code>false</code></td><td data-label="Bedeutung">nur geänderte Objekte neu einlesen</td></tr><tr><td data-label="Schlüssel"><code>CleanActors</code></td><td data-label="Standard"><code>false</code></td><td data-label="Bedeutung"><code>&lt;actor&gt;</code>-Einträge ohne Typ <code>Actor</code> oder ohne <code>&lt;thumb&gt;</code> entfernen</td></tr><tr><td data-label="Schlüssel"><code>LogKeep</code></td><td data-label="Standard"><code>5</code></td><td data-label="Bedeutung">wie viele Verlaufseinträge behalten werden, 0 = alle</td></tr><tr><td data-label="Schlüssel"><code>LastRunTimestamp</code></td><td data-label="Standard"><code>leer</code></td><td data-label="Bedeutung">Zeitpunkt des letzten erfolgreichen Laufs, wird automatisch gesetzt</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64).</li><li>Windows 10 x64 oder neuer.</li><li>Android: Android 8.0 oder neuer, Netzwerkzugriff auf den SMB-Server (Port 445) und Jellyfin (Port 8096).</li><li>Konsolen-App: .NET 8 Runtime, derselbe Netzwerkzugriff.</li><li>macOS-App: Zugriff auf Jellyfin (Port 8096). Die SMB-Freigabe wird als <code>/Volumes/&lt;Freigabe&gt;</code> eingebunden, die Zugangsdaten kommen aus dem macOS-Schlüsselbund.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="android">Android</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Internet</td><td data-label="Kennung"><code>INTERNET</code></td><td data-label="Wird benötigt für">Verbindung zum Jellyfin-Server und zur SMB-Freigabe</td><td data-label="Ohne Freigabe">Keine Verbindung möglich</td></tr></tbody></table></div>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Netzwerklaufwerke</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">SMB-Freigaben unter <code>/Volumes</code> einbinden und lesen oder schreiben</td><td data-label="Ohne Freigabe">Zugriff auf die Freigabe nicht möglich, falls sie nicht bereits eingebunden ist</td></tr><tr><td data-label="Berechtigung">Lokales Netzwerk</td><td data-label="Kennung"><code>–</code></td><td data-label="Wird benötigt für">Verbindung zum Jellyfin-Server im lokalen Netz</td><td data-label="Ohne Freigabe">Die Bibliothek lässt sich nicht aktualisieren</td></tr></tbody></table></div>
+<h3 id="konsole">Konsole</h3>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<h2 id="technik">Technik</h2>
+<ul><li><strong>Android</strong> – Oberfläche in einer Webansicht mit nativer Anbindung für SMB und HTTP. SMB über die Bibliothek smbj (SMB2/DirectTCP, 20 Sekunden Timeout), HTTP über die Standardbibliothek. Konfiguration und Verlauf liegen lokal auf dem Gerät, API-Key und SMB-Passwort im lokalen App-Speicher, Cloud-Backups sind abgeschaltet. Der Fortschritt eines laufenden Vorgangs liegt nur im Speicher.</li><li><strong>Konsole</strong> – .NET-8-Konsolenprogramm mit interaktivem Menü und Kommandozeilenbefehlen. API-Key und Passwort werden AES-256-verschlüsselt in der INI gespeichert und in der Konfigurationsanzeige nur als <code>****</code> ausgegeben.</li><li><strong>macOS</strong> – native macOS-App mit hellem und dunklem Design und umschaltbarer Akzentfarbe. Einstellungen werden lokal gespeichert, das Protokoll liegt unter <code>~/Library/Application Support/JellyfinLibraryUpdater/Protokolle/</code>. Die NAS-Freigabe wird über <code>open smb://&lt;Host&gt;/&lt;Freigabe&gt;</code> eingehängt und unter <code>/Volumes/&lt;Freigabe&gt;/&lt;Medienpfad&gt;</code> gelesen. Zugangsdaten kommen aus dem macOS-Schlüsselbund, der API-Key liegt in den App-Einstellungen.</li></ul>
+    <p class="back"><a href="../../jlu/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

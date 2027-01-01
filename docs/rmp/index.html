@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rempelpiste · Das Archiv</title>
+<meta name="description" content="Rempelpiste ist ein Arcade-Kartspiel im Querformat mit Draufsicht.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/rmp/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Rempelpiste</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 126</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/rmp.png?v=c71a3d7f" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Rempelpiste</h1>
+        <p class="chapter-sub">Version 0.1.1 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>Rempelpiste ist ein Arcade-Kartspiel im Querformat mit Draufsicht. Ein Rundkurs passt vollständig auf den Bildschirm, auf dem der Spieler gegen vier KI-Karts über drei Runden fährt. Kisten liefern Rakete, Ölspur oder Sprungfeder, mit denen sich das Rennen drehen lässt. Neben der Platzierung zählen knappe Überholmanöver, Rempler und die schnellste Runde für die Rempelpunkte. Jede Strecke führt eigene Rekorde und gewonnene Pokale, die lokal auf dem Gerät gespeichert werden.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Rennen</strong> – fünf Karts, drei Runden und stehender Start mit Countdown. Der Spieler beginnt auf Platz 5. Das Rennen endet mit seinem Zieleinlauf, offene Gegner werden nach Fortschritt platziert.</li><li><strong>Zwölf Strecken in drei Klassen</strong> – Weit, Gemischt und Eng. Jede Strecke entsteht deterministisch aus einem festen Seed und wird vor der Aufnahme in den Katalog per Geometrieprüfung und Referenzfahrt mit der echten Fahrphysik geprüft.</li><li><strong>Vier KI-Fahrer</strong> – Blitz, Kante, Motte und Bolle fahren mit eigenen Farben, Tempo- und Linienprofilen. Sie weichen Öl aus, suchen Überholspuren und setzen ihre Items ein. Eine milde Aufholhilfe hält das Feld zusammen, ohne Items zu manipulieren.</li><li><strong>Rakete</strong> – fliegt in der Abschussspur entlang der Strecke und trifft das erste Kart voraus. Ein Spurwechsel weicht ihr aus. Ein Treffer kostet Tempo und lässt das Kart kurz trudeln.</li><li><strong>Ölspur</strong> – bleibt hinter dem Kart auf dem Asphalt liegen. Wer hineinfährt, verliert Tempo und dreht sich kurz.</li><li><strong>Sprungfeder</strong> – katapultiert das Kart kurz in die Luft. In der Luft ist es gegen Öl, Raketen und Kartkontakt geschützt und etwas schneller.</li><li><strong>Kisten</strong> – drei Reihen mit je drei Kisten pro Runde. Eine Kiste füllt sich nach drei Sekunden wieder auf, es wird immer nur ein Item getragen.</li><li><strong>Rempelpunkte</strong> – Platzierung 50, 34, 24, 16 und 10 Punkte, schnellste Runde 5 Punkte, jeder zählende Rempler 2 Punkte (höchstens drei) und jedes Beinahe-Überholmanöver 2 Punkte (höchstens zwei). Der Rennsieger hat immer die höchste Punktzahl.</li><li><strong>Rempler</strong> – zählt nur, wenn der Spieler den Gegner selbst anfährt, der Gegner nicht bereits trudelt und seit dem letzten Treffer mit diesem Gegner genug Zeit vergangen ist.</li><li><strong>Beinahe-Überholmanöver</strong> – ein knappes, erfolgreiches Überholen auf gleicher Höhe ohne Kontakt. Gescheiterte Versuche bringen keine Punkte.</li><li><strong>Rekorde und Pokale</strong> – pro Strecke werden beste Rennzeit, beste Runde, beste Punktzahl, gefahrene Rennen und gewonnene Pokale gespeichert. Einen Pokal gibt es für Platz 1. Die Rekordliste zeigt alle zwölf Strecken und die Gesamtzahl der Pokale.</li><li><strong>Rettung</strong> – wer zu lange neben der Strecke fährt oder stecken bleibt, wird am letzten Checkpoint abgesetzt. Die Rennuhr läuft weiter.</li><li><strong>Falsche Richtung</strong> – ein deutlicher Hinweis erscheint, sobald das Kart länger in die verkehrte Richtung fährt.</li><li><strong>Anleitung</strong> – der Bereich „SO GEHT'S“ erklärt Steuerung, Items, Wertung und Rekorde.</li><li><strong>Ton</strong> – kurze Effekte für Countdown, Kisten, Items, Treffer, Runden und Ziel. Der Ton lässt sich im Hauptmenü abschalten.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.1.1</span><span class="date">31.12.2026</span><span class="change">Android: Pokal-Symbole auf der Sieger-Ergebnistafel mit Abstand zum Titel platziert</span></li><li><span class="version">0.1.0</span><span class="date">31.12.2026</span><span class="change">Android: Spielbalance und Itemverteilung verfeinert, Ergebnis- und Hilfelayout bereinigt, Zielgerät für den Build wählbar</span></li><li><span class="version">0.0.1</span><span class="date">31.12.2026</span><span class="change">Android: Erstversion mit Fahrkern, zwölf Strecken, KI, Items, Wertung, Rekorden und Pokalen</span></li></ol><p class="more"><a href="../rmp/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../rmp/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../rmp/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../rsp/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Remove Subscribe Popup</span></a><a class="pager-next" href="../rmr/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Repo Manager</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whack Zone · Das Archiv</title>
+<meta name="description" content="WhackZone ist ein Arcade-Spiel für Android im Hochformat, bei dem kleine Maulwürfe aus neun Erdlöchern auf einer sonnigen Wiese auftauchen und mit …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/whz/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Whack Zone</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 130</span><span class="badges"><span class="badge badge-platform">Android</span></span><span class="badges"><span class="badge badge-language">Kotlin</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/whz.png?v=706c2ff6" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Whack Zone</h1>
+        <p class="chapter-sub">Version 0.3.1 · Entstanden im Dezember 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>WhackZone ist ein Arcade-Spiel für Android im Hochformat, bei dem kleine Maulwürfe aus neun Erdlöchern auf einer sonnigen Wiese auftauchen und mit einem Hammer getroffen werden wollen. In sechzig Sekunden gilt es, so viele Treffer wie möglich zu landen und mit einer langen Kette bis zum Achter-Multiplikator zu punkten. Maskottchen Moppi mit Schutzhelm feuert am Spielfeldrand an, wirft bei einem Golden-Treffer Konfetti und die Maulwürfe blicken zum Hammer und zwinkern. Die Punkte stehen auf einem Holzschild, das im Rasen steckt, und leuchten dort in einer elektronischen Siebensegmentanzeige. Die lokale Rekordtafel mit drei Initialen lädt dazu ein, den eigenen Rekord zu brechen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Schlagen</strong> – Ein Tipp auf das Spielfeld lässt den Hammer an die getippte Stelle schwingen. Trifft der Hammerkopf ein Loch mit einem Maulwurf, zählt der Treffer. Ein Schlag auf ein leeres Loch oder auf den Rasen heißt „Hoppla“ und kostet die Kette.</li><li><strong>Wühler</strong> – Der türkise Standard-Maulwurf bleibt am längsten oben und bringt 100 Punkte.</li><li><strong>Flitzer</strong> – Der blaue Maulwurf zeigt sich nur kurz und bringt 150 Punkte.</li><li><strong>Dickkopf</strong> – Der pinke Maulwurf braucht zwei Schläge. Der erste Schlag zeigt sein verdutztes Gesicht, der zweite bringt 200 Punkte.</li><li><strong>Golden</strong> – Der goldene Maulwurf erscheint selten, bringt 500 Punkte und schenkt zwei Sekunden zusätzliche Spielzeit.</li><li><strong>Kette</strong> – Jeder Treffer erhöht den Multiplikator um eins, höchstens bis ×8. Ab Kette ×2 funkeln Sternchen neben der Kettenanzeige. Ein Schlag ins Leere oder ein Maulwurf, der ungetroffen verschwindet, setzt die Kette zurück.</li><li><strong>Tempo-Stufen</strong> – Die Runde steigert sich über fünf Stufen. Mit jeder Stufe verkürzt sich die Verweildauer, ab der zweiten Stufe kommen mehr Maulwürfe gleichzeitig und mit jeder Stufe die nächste Art hinzu. Die höheren Stufen bleiben so entspannt, dass gezielte Schläge möglich bleiben. Die Stufenanzeige „Tempo“ zeigt den Fortschritt.</li><li><strong>Runde</strong> – Nach einem Countdown von drei auf eins und „Los!“ laufen sechzig Sekunden. In den letzten fünf Sekunden tickert die Zeitanzeige und blinkt rot. Läuft die Zeit ab, endet die Runde mit einer Auswertung und einem aufmunternden Spruch.</li><li><strong>Wiese und Schild</strong> – Die Szene zeigt eine sonnige Wiese mit Himmel, Sonne, Regenbogen, Wolken, gemähten Streifen, Gänseblümchen und Schmetterlingen. Die Anzeige steckt als klassisches Holzschild im Rasen. Darauf stehen der Schriftzug, die Punkte, die Restzeit, die Kette und der Rekord in Siebensegmentanzeigen. Menüs und Dialoge erscheinen als helle Tafeln mit blauen und grünen Schaltflächen.</li><li><strong>Punkteanzeige</strong> – Bei jedem Treffer hüpft die große Punktzahl im Schild, der Golden-Bonus lässt die Zeitanzeige weiß aufleuchten. Bei neuem Rekord regnet Konfetti über den Bildschirm.</li><li><strong>Lichteffekte</strong> – Warme Sonnenstrahlen ziehen über die Wiese, jedes Loch hat seinen eigenen farbigen Leuchtring mit Lichtkreis, bunte Funken, Ringe und Punkte-Einblendungen begleiten die Treffer.</li><li><strong>Maulwürfe</strong> – Die Köpfe schauen zum Hammer, zwinkern zwischendurch und haben gerötete Bäckchen. Getroffene Maulwürfe werden platt gedrückt, der Dickkopf schaut nach dem ersten Schlag verdutzt mit X-Augen.</li><li><strong>Maskottchen Moppi</strong> – Der türkise Maulwurf mit gelbem Schutzhelm und Leuchtlampe sitzt auf dem Titelbild lächelnd in seinem Bau und plaudert in einer Sprechblase. Im Spiel steht er mit Abstand unter den Löchern am unteren Spielfeldrand, hüpft lachend bei Kette ×4 und ×8, wirft bei einem Golden-Treffer Konfetti und schüttelt bei einem Fehlschlag den Kopf. Er ist auch im Anzeigebild der App zu sehen.</li><li><strong>Aufmunternde Sprüche</strong> – Treffer werden mit „Klasse!“, „Super!“, „Spitze!“ oder „Autsch!“ kommentiert. Fehlschläge heißen „Hoppla!“, „Fast!“ oder „Daneben!“. Nach der Runde heißt es je nach Ergebnis „Neuer Rekord – super!“, „Riesen Runde!“, „Klasse Runde!“, „Gut gemacht!“, „Weiter so!“ oder „Das wird schon!“.</li><li><strong>Rekordtafel</strong> – Die fünf besten Läufe werden mit drei Initialen, Punkten und Treffern auf dem Gerät gespeichert. Bei einem neuen Eintrag werden die Initialen über Pfeiltasten gewählt, die zuletzt verwendeten sind vorbelegt. Ein neuer Spitzenwert heißt „Neuer Rekord“, jeder andere neue Eintrag „Neuer Eintrag“.</li><li><strong>Anleitung</strong> – Der Bereich „SO GEHT'S“ erklärt Schlagen, Kette, Tempo-Stufen und die vier Maulwurfarten.</li><li><strong>Pause</strong> – Der Knopf oben rechts, die Zurück-Taste oder ein Wechsel in den Hintergrund hält die Runde an. Im Pausenmenü lässt sich die Runde fortsetzen, neu starten oder verlassen, außerdem lassen sich Ton und Vibration schalten und zwischen den beiden Klangstilen wechseln.</li><li><strong>Klangstile</strong> – Der fröhliche Klang spielt eine helle Melodie mit Glöckchen, hellere Treffertöne und eine kleine Fanfare bei jedem zehnten Treffer. Der klassische Klang bringt eine flottere Chiptune-Melodie mit kräftigen Tönen. Umgeschaltet wird im Pausenmenü, auf dem Titelbild steht der Ton-Knopf als kleines Holzschild in der Wiese unten rechts.</li><li><strong>Grafik und Ton</strong> – Pixelgrafiken, das Titelbild mit Probierrunde, Partikel und die Meldungen begleiten das Spiel. Musik und Effekte werden im Projekt selbst erzeugt.</li><li><strong>Offline</strong> – Das Spiel benötigt keine Netzverbindung und enthält weder Werbung noch Käufe.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.3.1</span><span class="date">31.12.2026</span><span class="change">Beschriftungen auf dem Schild zwei Pixel tiefer, Startknöpfe zwischen den ersten beiden Lochreihen</span></li><li><span class="version">0.3.0</span><span class="date">31.12.2026</span><span class="change">Helle Menüflächen und Buttons in Blau und Grün, Titelblock höher in die Wiese gerückt, größeres Schild mit einfarbigem Schriftzug und mehr Abstand zu den Anzeigefeldern, fröhlicher Klang als Standard</span></li><li><span class="version">0.2.0</span><span class="date">31.12.2026</span><span class="change">Klassisches Schild ohne Girlande, Löcher weiter oben, lächelnder Moppi, neue Titelfarben, Ton-Knopf als Minischild unten rechts, zweiter fröhlicher Klang mit Umschalter im Pausenmenü, entschärfte Tempo-Stufen</span></li></ol><p class="more"><a href="../whz/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../whz/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../whz/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../whs/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Watch History</span></a><a class="pager-next" href="../wkt/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Workout Timer</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unicode Name Fixer · Das Archiv</title>
+<meta name="description" content="UnicodeNameFixer ist eine Konsolen-App, die Datei- und Ordnernamen auf eine einheitliche Unicode-Schreibweise normalisiert und zusätzlich die Inhalte …">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/unf/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Unicode Name Fixer</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 27</span><span class="badges"><span class="badge badge-platform">macOS</span><span class="badge badge-platform">Windows</span></span><span class="badges"><span class="badge badge-language">C#</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/unf.png?v=b1d52e1e" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Unicode Name Fixer</h1>
+        <p class="chapter-sub">Version 0.0.3 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>UnicodeNameFixer ist eine Konsolen-App, die Datei- und Ordnernamen auf eine einheitliche Unicode-Schreibweise normalisiert und zusätzlich die Inhalte von <code>movie.nfo</code>-Dateien prüft. Sie durchsucht einen angegebenen Ordner rekursiv und findet Einträge, die in zerlegter Unicode-Schreibweise gespeichert sind, optisch aber identisch aussehen. Solche Namen normalisiert die App auf die zusammengesetzte Form C. Ohne weitere Option zeigt sie nur an, was geändert würde, erst mit <code>--fix</code> führt sie Änderungen aus. Das ist besonders hilfreich, wenn Dateien zwischen macOS, Windows, Netzwerkfreigaben oder Medienservern wandern und Umlaute oder Sonderzeichen intern unterschiedlich gespeichert sind.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Ordnernamen</strong> – werden immer geprüft. Ein Ordner in zerlegter Schreibweise erscheint als Treffer mit Quell- und Zielpfad. Beim Ausführen werden die Ordner von unten nach oben umbenannt, damit verschachtelte Pfade gültig bleiben.</li><li><strong>Dateinamen</strong> – werden nur geprüft, wenn <code>--files</code> gesetzt ist oder die Prüfung in der INI eingeschaltet wurde. Ordnernamen und <code>movie.nfo</code> werden immer geprüft.</li><li><strong>movie.nfo-Inhalte</strong> – jede <code>movie.nfo</code> wird eingelesen und auf nicht normalisierte Unicode-Inhalte geprüft. Mit <code>--fix</code> wird der Inhalt normalisiert und zurückgeschrieben, optional mit UTF-8-BOM.</li><li><strong>Trockenlauf</strong> – ohne <code>--fix</code> ändert die App nichts und listet nur, was passieren würde. So lässt sich eine große Medienbibliothek gefahrlos prüfen.</li><li><strong>Kollisionsprüfung</strong> – existiert am Ziel schon ein Eintrag, der nicht normalisierungsgleich ist, wird die Umbenennung übersprungen. Ein Ziel wird nie überschrieben.</li><li><strong>Temporärer Name</strong> – sind Quelle und Ziel normalisierungsgleich, wird über einen temporären Namen umbenannt.</li><li><strong>Verifikation</strong> – nach jeder Umbenennung prüft die App, ob der neue Name wirklich normalisiert zurückkommt. Liefert das Dateisystem ihn weiter zerlegt, erscheint in der Zusammenfassung ein Hinweis.</li><li><strong>Fortschritt und Vorschau</strong> – während des Scans läuft eine Fortschrittszeile mit geprüften Ordnern, entdeckten Ordnern und Trefferzahlen. Die Detailliste ist über die INI begrenzbar, damit die Ausgabe bei großen Bibliotheken lesbar bleibt.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.0.3</span><span class="date">08.10.2026</span><span class="change">Mount-URL wird kodiert (Freigabe wird direkt eingehängt, kein Auswahlfenster), Meldung mit Ordnerliste wenn die Freigabe eingehängt ist aber der Ordner fehlt, Fortschritt beim Warten, neuer INI-Schlüssel AutoMount, fehlende INI-Schlüssel werden nachgetragen</span></li><li><span class="version">0.0.2</span><span class="date">07.10.2026</span><span class="change">Automatischer Mount der NAS-Freigabe unter macOS, neuer INI-Schlüssel NasHost</span></li><li><span class="version">0.0.1</span><span class="date">07.10.2026</span><span class="change">Erstversion: Normalisierung von Ordner- und Dateinamen sowie movie.nfo-Inhalten auf Unicode Form C, interaktives Menü, Dry-Run/Fix, INI-Autogenerierung, macOS-/Volumes-Ausnahme</span></li></ol><p class="more"><a href="../unf/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../unf/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../unf/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../twb/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Tweak Bar</span></a><a class="pager-next" href="../usb/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Userscript Bridge</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

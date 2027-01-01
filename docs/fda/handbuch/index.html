@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folder Audit – Handbuch · Das Archiv</title>
+<meta name="description" content="Folder Audit: Bedienung, Einstellungen und Voraussetzungen im Überblick.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/fda/handbuch/">
+<link rel="icon" href="../../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../../index.html" class="is-active">Inhalt</a>
+    <a href="../../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../../index.html">Inhalt</a><span>/</span><a href="../../fda/index.html">Folder Audit</a></nav>
+<div class="doc-layout">
+  <aside class="doc-toc">
+    <p class="kicker">Folder Audit</p>
+    <h2>Handbuch</h2>
+    <ol><li><a href="#bedienung">Bedienung</a></li><li><a href="#einstellungen">Einstellungen</a></li><li><a href="#voraussetzungen">Voraussetzungen</a></li><li><a href="#berechtigungen">Berechtigungen</a></li><li><a href="#technik">Technik</a></li><li><a href="#hinweise">Hinweise</a></li></ol>
+  </aside>
+  <article class="doc">
+    <header class="doc-head">
+      <p class="kicker">Kapitel 92</p>
+      <h1>Folder Audit</h1>
+      <p class="chapter-sub">Bedienung, Einstellungen, Voraussetzungen und Berechtigungen</p>
+    </header>
+    <h2 id="bedienung">Bedienung</h2>
+<div class="table-wrap"><table><thead><tr><th>Aktion</th><th>Weg</th></tr></thead><tbody><tr><td data-label="Aktion">Reiter wechseln</td><td data-label="Weg">Segment „App“ oder „Einstellungen“ in der Kopfzeile</td></tr><tr><td data-label="Aktion">Ordner wählen</td><td data-label="Weg">Feld in der Kopfzeile, <code>Ordner wählen</code> oder „Zuletzt verwendet“</td></tr><tr><td data-label="Aktion">Inventur starten</td><td data-label="Weg"><code>Inventur starten</code> oder ⌘D</td></tr><tr><td data-label="Aktion">Lauf abbrechen</td><td data-label="Weg"><code>Abbrechen</code> und im Dialog <code>Abbrechen</code> bestätigen</td></tr><tr><td data-label="Aktion">Zielordner wählen</td><td data-label="Weg"><code>Ablage wählen</code> in der Karte „Ausgabe“</td></tr><tr><td data-label="Aktion">Prüfsummen</td><td data-label="Weg">Schalter „SHA-256-Prüfsummen berechnen“</td></tr><tr><td data-label="Aktion">Filter setzen</td><td data-label="Weg">Felder für Endungen, Ordnernamen und Pfade sowie Regler „Mindestgröße“ und „Threads auf Netzlaufwerken“</td></tr><tr><td data-label="Aktion">Ergebnis öffnen</td><td data-label="Weg"><code>Öffnen</code> oder <code>Im Finder zeigen</code> in der Ergebniskarte</td></tr><tr><td data-label="Aktion">Protokoll leeren</td><td data-label="Weg"><code>Leeren</code> in der Protokollkarte</td></tr><tr><td data-label="Aktion">Beenden</td><td data-label="Weg">⌘Q oder <code>Beenden</code> im App-Menü</td></tr></tbody></table></div>
+<p><strong>Kommandozeile</strong></p>
+<p>Ohne <code>--scan</code> startet das Fenster. Für Automatisierung:</p>
+<pre><code>FolderAudit --scan &lt;Ordner&gt; [--hash] [--exclude &lt;Pfade&gt;] [--out &lt;Zielordner&gt;] [--format txt|csv|json|alle]</code></pre>
+<p><code>--exclude</code> nimmt Pfade relativ zum Startordner, mit Komma getrennt (etwa <code>Library/Containers,Library/Caches</code>). Ein Pfad gilt auch dann, wenn er tiefer im Baum liegt. Ohne Angabe gelten die Pfade aus den Einstellungen.</p>
+<p>Der Durchlauf meldet jede Phase und jeden Fünf-Prozent-Schritt auf der Standardausgabe. Am Ende stehen die Kennzahlen, der Verlaufsvergleich (falls ein früherer Stand existiert) und die Pfade der geschriebenen Dateien.</p>
+<h2 id="einstellungen">Einstellungen</h2>
+<div class="table-wrap"><table><thead><tr><th>Einstellung</th><th>Mögliche Werte</th><th>Standard</th></tr></thead><tbody><tr><td data-label="Einstellung">Erscheinungsbild</td><td data-label="Mögliche Werte">System, Hell, Dunkel</td><td data-label="Standard">System</td></tr><tr><td data-label="Einstellung">Akzentfarbe</td><td data-label="Mögliche Werte">8 Auswahlfarben oder eigene Farbe</td><td data-label="Standard"><code>#00BEFF</code></td></tr><tr><td data-label="Einstellung">Fensterbreite</td><td data-label="Mögliche Werte">560 pt bis Bildschirmbreite</td><td data-label="Standard">1120 pt</td></tr><tr><td data-label="Einstellung">Fensterhöhe</td><td data-label="Mögliche Werte">600 pt bis Bildschirmhöhe</td><td data-label="Standard">820 pt</td></tr><tr><td data-label="Einstellung">Fenster-Vorgabe</td><td data-label="Mögliche Werte">Desktop, Minimal, Standard</td><td data-label="Standard">Standard</td></tr><tr><td data-label="Einstellung">Protokollkarte eingeklappt</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Startordner</td><td data-label="Mögliche Werte">Ordnerauswahl oder Pfad</td><td data-label="Standard">Benutzerordner (<code>~</code>)</td></tr><tr><td data-label="Einstellung">SHA-256-Prüfsummen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">App-Pakete nur als ein Eintrag</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">App-Name und Version aus Info.plist</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr><tr><td data-label="Einstellung">Versteckte Dateien einschließen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">aus</td></tr><tr><td data-label="Einstellung">Endungsfilter</td><td data-label="Mögliche Werte">kommagetrennte Endungen, leer = alle</td><td data-label="Standard">leer</td></tr><tr><td data-label="Einstellung">Übersprungene Ordnernamen</td><td data-label="Mögliche Werte">kommagetrennte Namen</td><td data-label="Standard">leer</td></tr><tr><td data-label="Einstellung">Übersprungene Pfade</td><td data-label="Mögliche Werte">kommagetrennte Pfade relativ zum Startordner</td><td data-label="Standard">leer</td></tr><tr><td data-label="Einstellung">Verweis-Muster für Netzlaufwerke</td><td data-label="Mögliche Werte">kommagetrennte Muster, Platzhalter <code>*</code></td><td data-label="Standard"><code>Library/Containers/*/Data, Library/Containers/*/Data/Library</code></td></tr><tr><td data-label="Einstellung">Mindestgröße</td><td data-label="Mögliche Werte">0 bis 1024 MB</td><td data-label="Standard">0 MB</td></tr><tr><td data-label="Einstellung">Threads auf Netzlaufwerken</td><td data-label="Mögliche Werte">1 bis 16</td><td data-label="Standard">4</td></tr><tr><td data-label="Einstellung">Zielordner</td><td data-label="Mögliche Werte">Ordnerauswahl oder Pfad</td><td data-label="Standard">Schreibtisch (<code>~/Desktop</code>)</td></tr><tr><td data-label="Einstellung">Format</td><td data-label="Mögliche Werte">Text, CSV, JSON, alle</td><td data-label="Standard">Text</td></tr><tr><td data-label="Einstellung">Ergebnis nach dem Lauf öffnen</td><td data-label="Mögliche Werte">ein, aus</td><td data-label="Standard">ein</td></tr></tbody></table></div>
+<h2 id="voraussetzungen">Voraussetzungen</h2>
+<ul><li>macOS 12 Monterey oder neuer.</li><li>Apple Silicon (arm64) oder Intel (x86_64).</li><li>Windows 10 (64 Bit).</li><li>Für den Bau: Rust über <code>rustup</code> mit den Zielen <code>aarch64-apple-darwin</code>, <code>x86_64-apple-darwin</code> und <code>x86_64-pc-windows-gnu</code>, Xcode Command Line Tools für <code>lipo</code>, <code>sips</code>, <code>iconutil</code> und <code>codesign</code>, mingw-w64 sowie Python 3 mit Pillow für die Erzeugung der Windows-ICO aus der Icon-Quelle.</li></ul>
+<h2 id="berechtigungen">Berechtigungen</h2>
+<h3 id="macos">macOS</h3>
+<div class="table-wrap"><table><thead><tr><th>Berechtigung</th><th>Kennung</th><th>Wird benötigt für</th><th>Ohne Freigabe</th></tr></thead><tbody><tr><td data-label="Berechtigung">Ordner „Schreibtisch“</td><td data-label="Kennung"><code>kTCCServiceSystemPolicyDesktopFolder</code></td><td data-label="Wird benötigt für">Speichern der Inventurdatei im voreingestellten Zielordner auf dem Schreibtisch und Erfassen eines Startordners, der den Schreibtisch enthält</td><td data-label="Ohne Freigabe">Inventurdatei kann nicht im Schreibtisch gespeichert werden und der Schreibtisch wird beim Erfassen nicht gelesen, ein anderer Zielordner bleibt wählbar</td></tr><tr><td data-label="Berechtigung">Ordner „Dokumente“</td><td data-label="Kennung"><code>kTCCServiceSystemPolicyDocumentsFolder</code></td><td data-label="Wird benötigt für">Erfassen eines Startordners, der den Dokumentenordner enthält</td><td data-label="Ohne Freigabe">Inhalte des Dokumentenordners werden als Zugriffsfehler übersprungen</td></tr><tr><td data-label="Berechtigung">Ordner „Downloads“</td><td data-label="Kennung"><code>kTCCServiceSystemPolicyDownloadsFolder</code></td><td data-label="Wird benötigt für">Erfassen eines Startordners, der den Downloadordner enthält</td><td data-label="Ohne Freigabe">Inhalte des Downloadordners werden als Zugriffsfehler übersprungen</td></tr></tbody></table></div>
+<h3 id="windows">Windows</h3>
+<p>Keine besonderen Berechtigungen nötig.</p>
+<p>Es werden keine Netzwerkverbindungen aufgebaut. Gelesen wird nur der gewählte Ordner und seine Unterordner, geschrieben nur der gewählte Zielordner sowie der Anwendungsordner der App. Geschützte Ordner (etwa andere Benutzerkonten) erscheinen als Zugriffsfehler in der Fehlerkarte.</p>
+<h2 id="technik">Technik</h2>
+<ul><li>Umgesetzt mit Rust 2021 und eframe/egui 0.29.</li><li>Jeder Ordner wird genau einmal geöffnet und liefert Name, Objekttyp, Größe und Änderungsdatum gesammelt. Unter macOS geschieht das über <code>getattrlistbulk</code>, sonst über den Standardweg.</li><li>Auf Netzlaufwerken erkennt die App Verweise nur über ihre Wirkung anhand der Verweis-Muster. Eine Tiefenbegrenzung von 256 Ebenen fängt Verweisschleifen ab.</li><li>Dateiinhalte werden nur für Prüfsummen blockweise mit 1-MiB-Puffern in mehreren Threads gelesen.</li><li>Baumstatistik und Verlaufsvergleich arbeiten auf dem bereits erfassten Bestand. Der Verlauf wird atomar als kompaktes JSON mit höchstens 20 Ständen je Ordner gespeichert.</li><li>CSV wird mit <code>;</code> getrennt und bei Bedarf in Anführungszeichen gesetzt. JSON wird gestreamt, ohne den gesamten Bestand im Speicher zu halten.</li></ul>
+<h2 id="hinweise">Hinweise</h2>
+<ul><li>Beim ersten Lauf gibt es noch keinen Verlauf. Der Balken läuft dann unbestimmt und die Zahl der gefundenen Dateien zählt hoch.</li><li>Die Gesamtgröße ist die Summe der Dateigrößen je Pfad. Echte Kopien zählen voll mit, auch wenn die Anzeige eines Netzlaufwerks weniger zeigt. Aufgelöste Verweise erkennt die App nur dort, wo ein Verweis-Muster greift. Die Zahl der übersprungenen Ordner steht im Fortschritt und in der Zusammenfassung.</li><li>Ohne Prüfsummen bleibt der Lauf reine Metadatenarbeit. Prüfsummen lohnen sich für Sicherungen und Dublettenprüfung, nicht für reine Übersichten.</li><li>Auf Netzlaufwerken kostet jeder einzelne Dateizugriff ein Vielfaches eines lokalen Zugriffs. Deshalb lohnt es sich, tiefe Systemordner wie <code>Library/Containers</code> oder <code>Library/Caches</code> über „Pfade überspringen“ auszulassen, Prüfsummen auszuschalten und die Thread-Zahl klein zu halten.</li><li>Der Verlaufsvergleich erkennt Änderungen an Größe und Änderungszeit, mit Prüfsummen zusätzlich an gleicher Größe und gleicher Zeit. Ist beim vorigen Lauf kein Hash berechnet worden, entscheiden Größe und Zeit.</li><li>App-Pakete werden nicht durchlaufen, solange „App-Pakete (.app) nur als ein Eintrag erfassen“ aktiv ist. Das hält die Ausgabe lesbar und vermeidet zehntausende Innendateien. „App-Name und Version aus Info.plist lesen“ lässt sich getrennt abschalten.</li><li>Der Verlauf liegt im Anwendungsordner der App unter <code>Verlauf/&lt;Ordnername&gt;_&lt;Kennung&gt;/</code> (macOS: <code>~/Library/Application Support/FolderAudit</code>, Windows: <code>%APPDATA%\FolderAudit</code>). Pro Ordner bleiben die letzten 20 Stände erhalten. Wer ohne Verlauf arbeiten möchte, löscht den Ordner <code>Verlauf</code>. Die App legt ihn beim nächsten erfolgreichen Lauf neu an.</li><li>Bei sehr großen Bäumen wächst die Inventurdatei entsprechend. JSON ist für die Weiterverarbeitung gedacht, Text für das Lesen, CSV für Tabellen.</li><li>Die Ergebniskarte hält nur die Kennzahlen und die zehn größten Dateien im Speicher. Der gesamte Bestand wird direkt beim Schreiben verarbeitet.</li><li>Das Protokoll bleibt auf 400 Zeilen begrenzt, ältere Zeilen werden von oben entfernt.</li></ul>
+    <p class="back"><a href="../../fda/index.html">← Zurück zum Kapitel</a></p>
+  </article>
+</div>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>

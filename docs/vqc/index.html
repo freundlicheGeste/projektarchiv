@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Quality Check · Das Archiv</title>
+<meta name="description" content="VideoQualityCheck prüft die Qualität einer konvertierten Videodatei im Vergleich zum Original.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://freundlichegeste.github.io/projektarchiv/vqc/">
+<link rel="icon" href="../assets/img/favicon.svg?v=388e0dd3" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Das Archiv – RSS-Feed" href="../feed.xml">
+<script>try{var arcTheme=localStorage.getItem("arc-theme");if(arcTheme==="light"||arcTheme==="dark")document.documentElement.setAttribute("data-theme",arcTheme);}catch(e){}</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=dba2d681">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt</a>
+<header class="site-head">
+  <a class="brand" href="../index.html"><span class="brand-mark">fg</span><span class="brand-name">Das Archiv</span></a>
+  <nav class="site-nav">
+    <a href="../index.html" class="is-active">Inhalt</a>
+    <a href="../chronik/index.html">Chronik</a>
+    <button type="button" class="theme-toggle" data-mode="auto" aria-label="Darstellung: Automatisch" title="Darstellung: Automatisch">
+      <svg class="icon icon-auto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
+      <svg class="icon icon-light" viewBox="0 0 16 16" aria-hidden="true" hidden><circle cx="8" cy="8" r="3.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.1 3.1l1.4 1.4M11.5 11.5l1.4 1.4M12.9 3.1l-1.4 1.4M4.5 11.5l-1.4 1.4"/></g></svg>
+      <svg class="icon icon-dark" viewBox="0 0 16 16" aria-hidden="true" hidden><path d="M13 9.6A5.8 5.8 0 0 1 6.4 3 5.7 5.7 0 1 0 13 9.6z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+
+<nav class="crumbs"><a href="../index.html">Inhalt</a><span>/</span><span>Video Quality Check</span></nav>
+<article class="chapter">
+  <header class="chapter-head">
+    <p class="kicker"><span class="kicker-project">Kapitel 45</span><span class="badges"><span class="badge badge-platform">macOS</span></span><span class="badges"><span class="badge badge-language">Swift</span></span></p>
+    <div class="chapter-head-body">
+      <span class="tile tile-large tile-icon"><img src="../assets/icons/vqc.png?v=3a589978" alt=""></span>
+      <div class="chapter-head-text">
+        <h1>Video Quality Check</h1>
+        <p class="chapter-sub">Version 0.7.7 · Entstanden im Oktober 2026</p>
+      </div>
+    </div>
+  </header>
+  <div class="lead"><p>VideoQualityCheck prüft die Qualität einer konvertierten Videodatei im Vergleich zum Original. Die App berechnet die objektiven Bildqualitätsmaße SSIM und VMAF, erzeugt sechs Bildvergleiche und drei kurze Videoclips (je 15 Sekunden) zum direkten Augenschein-Vergleich. Gemessen wird wahlweise über die ganze Datei oder als Stichprobe aus vier Abschnitten. Deinterlacing und Bildversatz zwischen Original und Kopie werden vor der Messung automatisch ausgeglichen, damit die Werte vergleichbar bleiben. Ein Bericht fasst alle Messwerte samt Verlauf je Abschnitt zusammen.</p></div>
+  
+  
+  <div class="features"><h2 id="funktionen">Funktionen</h2>
+<ul><li><strong>Messumfang</strong> – wahlweise über die ganze Datei oder als Stichprobe. „Gesamt“ misst jedes Bild in Abschnitten von 120 Sekunden und ist langsam, aber vollständig. Die Stichprobe nutzt vier Abschnitte bei 10 %, 35 %, 60 % und 85 % der Laufzeit mit je 60 Sekunden, bei kurzen Dateien entsprechend kürzer.</li><li><strong>Gewichtung</strong> – die Werte der Abschnitte werden nach Frame-Anzahl gewichtet gemittelt. Liefert ein Abschnitt keine brauchbaren Werte, etwa bei einer beschädigten letzten Sekunde, wird er ohne die letzte Sekunde wiederholt. Bleibt er unbrauchbar, wird er übersprungen und im Protokoll vermerkt.</li><li><strong>Interlaced Quellen</strong> – enthält eine Datei Halbbilder, etwa typisch bei DVD- und TV-Material, trägt ein Frame zwei Halbbilder aus zwei verschiedenen Zeitpunkten. Ein Vergleich gegen eine progressive, deinterlaced konvertierte Fassung zeigt dann scheinbar andere Bewegungsphasen und würde durch Kamm-Artefakte dauerhaft schlechter bewertet. Die Abtastung wird je Datei automatisch über <code>field_order</code> und bei unklarer Angabe über kurze <code>idet</code>-Proben bestimmt. Bleibt das Ergebnis unklar, gilt die Datei als „unbekannt“ und wird nicht verändert. Ist eine Seite interlaced, wird nur diese Seite für Messung, Einzelbilder und Videoclips mit <code>bwdif</code> deinterlaced. Progressives Material bleibt unverändert. Erkennung und Ergebnis stehen im Protokoll, im Bericht und in der Karte „Dateien“. Der Encoder kann einen anderen Deinterlacer verwendet haben, ein kleiner Restunterschied bleibt deshalb möglich.</li><li><strong>Bildvergleiche</strong> – sechs Einzelbilder bei 10 %, 25 %, 40 %, 55 %, 70 % und 85 % der Laufzeit, jeweils aus beiden Fassungen bei identischem Zeitpunkt. „Geteilt“ zeigt links das Original und rechts die konvertierte Fassung mit verschiebbarer Trennlinie, „Differenz“ die verstärkt dargestellte Abweichung beider Bilder. Dunkel heißt nahezu identisch.</li><li><strong>Balken und Bildausschnitt</strong> – schwarze Balken werden je Datei an sechs Stellen der Laufzeit mit <code>cropdetect</code> erkannt. Die echte Bildfläche ist die Vereinigungsfläche aller Proben eines Formats, eine Plausibilitätsprüfung verwirft unbrauchbare Treffer. Die Balken werden abgeschnitten, dabei gilt das breitere der beiden Seitenformate als gemeinsamer Ausschnitt und das schmalere Bild wird beschnitten, nie vergrößert. Vor der Messung wird an kurzen Proben der bestpassende Pixelversatz bestimmt und auf das Original angewendet. Beide Fassungen werden seitenformatgerecht auf dieselbe Vergleichsgröße gebracht, bei UHD-Material bis 2160 Zeilen, sonst höchstens 1080 Zeilen und bei den Videoclips 720 Zeilen, ohne Verzerrung und ohne schwarze Ränder.</li><li><strong>Zeitversatz</strong> – konvertierte Fassungen können gegenüber dem Original um ein oder mehrere Bilder versetzt sein. Die App prüft deshalb Versätze von −3 bis +3 Bildern mit kurzen SSIM-Proben an 20 %, 50 % und 80 % der Laufzeit und wendet den bestpassenden Versatz auf das Original an, in der Messung, bei den Einzelbildern und bei den Videoclips. Im Bericht steht etwa „Zeitausrichtung: Original 1 Bild später“ oder „keine Verschiebung nötig“.</li><li><strong>Wechselndes Bildformat</strong> – manche Filme wechseln mitten im Film das Bildformat, etwa zwischen 2,40:1 mit Balken und vollen 16:9-Szenen aus IMAX-Kameras. Der 16:9-Container bleibt gleich, nur der Bildinhalt wechselt zwischen „mit Balken“ und „randlos“. Die Proben werden nach Seitenformat gruppiert, die häufigste Gruppe bestimmt den Hauptbereich, die übrigen bleiben als Alternativen erhalten. Verglichen wird der gemeinsame Ausschnitt beider Fassungen, also das breitere Format. Verliert die konvertierte Fassung in den höheren Szenen Bildzeilen, erscheint im Bericht ein Hinweis. SSIM und VMAF bewerten den gemeinsam sichtbaren Ausschnitt.</li><li><strong>Videoclips</strong> – drei Ausschnitte bei 15 %, 50 % und 80 % der Laufzeit, je 15 Sekunden, als nebeneinanderliegendes Video mit Original links, konvertierter Fassung rechts und eingeblendeten Bezeichnungen. Wiedergabe direkt in der App mit Abspielen/Pause, Fortschrittsbalken und Wiederholen.</li><li><strong>Kennzahlen</strong> – VMAF als wahrnehmungsbasierter Wert von 0 bis 100 (Standardmodell, ab 1700 px Höhe das 4K-Modell von libvmaf), SSIM als Strukturähnlichkeit aus dem ffmpeg-Filter <code>ssim</code> (Mittelwert „All“ über alle Frames), Anzahl der verglichenen Frames und Dauer der Analyse. Beurteilung VMAF: ab 93 sehr gut, 80 bis 92 gut, 60 bis 79 sichtbare Unterschiede, darunter deutlich schlechter. SSIM: ab 0,98 sehr gut, 0,95 bis 0,98 gut, 0,90 bis 0,95 sichtbar.</li></ul></div>
+  <section class="recent"><h2>Neueste Änderungen</h2><ol class="timeline timeline-compact"><li><span class="version">0.7.7</span><span class="date">09.12.2026</span><span class="change">Dropdown übernimmt die Auswahl zuverlässig; Klick außerhalb schließt erst nach dem Loslassen</span></li><li><span class="version">0.7.6</span><span class="date">10.11.2026</span><span class="change">Kit-Sync: Auswahlmenüs heben nur die offene Zeile an (<code>AppDropdownRow</code>) – die Liste lag hinter der folgenden Zeile, wenn mehrere Dropdowns in einer Karte standen</span></li><li><span class="version">0.7.5</span><span class="date">07.11.2026</span><span class="change">Kit-Sync mit der Referenz: Dropdown-Z-Ebene korrigiert (Zeile <code>.appDropdownRow()</code>, Liste 9999, Karte 100) – Auswahllisten lagen hinter der folgenden Zeile bzw. wurden vom Kartenradius abgeschnitten</span></li></ol><p class="more"><a href="../vqc/changelog/index.html">Alle Versionen ansehen</a></p></section>
+  <nav class="chapter-links">
+    <a class="book-link" href="../vqc/handbuch/index.html"><span>Handbuch</span><span class="arrow">→</span></a>
+    <a class="book-link" href="../vqc/changelog/index.html"><span>Versionshistorie</span><span class="arrow">→</span></a>
+  </nav>
+</article>
+<nav class="pager" aria-label="Kapitel blättern"><a class="pager-prev" href="../vin/index.html"><span class="pager-label">Voriges Kapitel</span><span class="pager-name">Video Inspector</span></a><a class="pager-next" href="../whs/index.html"><span class="pager-label">Nächstes Kapitel</span><span class="pager-name">Watch History</span></a></nav>
+
+</main>
+<dialog class="lightbox" aria-label="Bildansicht">
+  <button type="button" class="close" aria-label="Schließen">×</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</dialog>
+<footer class="site-foot">
+  <p>Das Archiv · freundlicheGeste · <span class="foot-note">Stand 01.01.2027</span> · <a href="../feed.xml">RSS-Feed</a></p>
+</footer>
+<script src="../assets/js/site.js?v=dba2d681" defer></script>
+</body>
+</html>
